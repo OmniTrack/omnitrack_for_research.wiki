@@ -1,2 +1,2 @@
 # OmniTrack Research Kit
-## User Guide
+## [Installation Guide](/Installation_guide)
