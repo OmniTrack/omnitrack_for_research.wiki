@@ -1,2 +1,2 @@
 # OmniTrack Research Kit
-## [[Installation Guide|Installation_Guide]]
+## [[Installation Guide|Installation-Guide]]
