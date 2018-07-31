@@ -17,3 +17,57 @@
     * Recommended way: use a package manager.
       * [Ubuntu](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
       * [MacOS](https://nodejs.org/en/download/package-manager/#macos) 
+
+* **Angular CLI**
+
+  Ubuntu/MacOS:
+  ```
+  sudo npm install -g @angular/cli
+  ```
+
+  Windows:
+  ```
+  npm install -g @angular/cli
+  ```
+
+* **(Windows / MacOS only) ImageMagick** 
+
+    * [Windows](http://imagemagick.sourceforge.net/http/www/archives.html)
+    * **Mac OS** - Using Homebrew:
+      ```
+      brew install imagemagick
+      ```
+* **(Windows / MacOS only) Java Development Kit (JDK)** 
+
+    [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+
+## Step 2 - Setup a backend server
+
+#### 1. Clone or download and extract a zip file of the source code of _The OmniTrack backend server_.
+
+  The clone case (Ubuntu/MacOS):
+  ```
+  git clone https://github.com/muclipse/omnitrack_backend_server
+  cd omnitrack_backend_server
+  ```
+
+#### 2. (Ubuntu only) Run setup in the repository directory
+
+Ubuntu:
+```
+sh ./setup-ubuntu.sh
+```
+
+#### 3. Install Node dependencies
+```
+npm install
+```
+This process may take some time.
+
+#### 4. Build a web application (Angular)
+
+```
+ng build --aot --prod
+```
+
+## Step 3 - Run server
