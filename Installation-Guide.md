@@ -53,7 +53,6 @@
 
 #### 2. (Ubuntu only) Run setup in the repository directory
 
-Ubuntu:
 ```
 sh ./setup-ubuntu.sh
 ```
@@ -70,4 +69,13 @@ This process may take some time.
 ng build --aot --prod
 ```
 
-## Step 3 - Run server
+#### 5. Publish the web application
+After building the source, the research kit web application is built in _/dist_ folder.
+This is a set of pure HTML, CSS, and Javascript file which can be published via diverse web server.
+
+Setup an HTTP server on the system to publish the code in /dist via 80 port.
+
+One recommended server solution is **Apache** - 
+[A tutorial for installing and configuring Apache on Ubuntu](https://tutorials.ubuntu.com/tutorial/install-and-configure-apache#0)
+
+## Step 3 - Run the API server
