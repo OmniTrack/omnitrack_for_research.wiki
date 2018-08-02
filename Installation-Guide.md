@@ -79,3 +79,7 @@ One recommended server solution is **Apache** -
 [A tutorial for installing and configuring Apache on Ubuntu](https://tutorials.ubuntu.com/tutorial/install-and-configure-apache#0)
 
 ## Step 3 - Run the API server
+
+## Step 4 - Complete an installation wizard
+
+## Step 5 - Register as a super user
