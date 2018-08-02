@@ -2,4 +2,4 @@
 
 ## Guides
 ### [[Installation Guide|Installation-Guide]]
-### [[Sharing the Platform with Other Researchers|using_]]
+### [[Sharing the Platform with Other Researchers|Using-research-kit-with-other-researchers]]
