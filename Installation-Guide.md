@@ -1,8 +1,11 @@
 ## Prerequisite
 
 * **A Live server with a public IP** (OmniTrack backend server is tested on Windows, Mac OS, and Ubuntu. But we recommend to use **Ubuntu** as a live server OS.)
+  
+* (Optional) We strongly recommend encrypting the communication using **_HTTPS_**, because your server will receive critical credential information of researchers and study participants. <br>There are popular services that provide free HTTPS certificate, such as LetsEncrypt ([https://letsencrypt.org/](https://letsencrypt.org/)).
 
-## Step 1 - Install required softwares on server
+
+## Step 1 - Install platform dependencies on the server
 
 * **MongoDB** - Install the latest version of MongoDB community edition.
 
