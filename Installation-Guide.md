@@ -81,6 +81,46 @@ Setup an HTTP server on the system to publish the code in /dist via 80 port.
 One recommended server solution is **Apache** - 
 [A tutorial for installing and configuring Apache on Ubuntu](https://tutorials.ubuntu.com/tutorial/install-and-configure-apache#0)
 
+**(Ubuntu)**
+Install Apache2:
+```
+  sudo apt-get update
+  sudo apt-get install apache2
+```
+
+In the ordinary cases, you will configure your server in /etc/apache2/sites-available/000-default.conf
+
+To edit the file:
+```
+vi /etc/apache2/sites-available/000-default.conf
+```
+
+Overwrite the virtualhost. Replace all the **[YOUR_USERNAME]** with user Linux username in the directory path.
+
+```
+<VirtualHost *:80>
+  ServerAdmin webmaster@localhost
+  DocumentRoot /home/[YOUR_USERNAME]/omnitrack_backend_server/dist/public
+
+  <Directory /home/[YOUR_USERNAME]/omnitrack_backend_server/dist/public>
+    AllowOverride all
+    Allow from all
+    Require all granted
+    RewriteEngine On
+    RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI} -f [OR]
+    RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI} -d
+    RewriteRule ^ - [L]
+    
+    RewriteCond %{REQUEST_URI} !^/auth/(.*)$
+    RewriteCond %{REQUEST_URI} !^/api/(.*)$
+    RewriteRule ^ /index.html
+  </Directory>
+  ProxyPass /api http://localhost:3000/api
+</VirtualHost>
+```
+
+
+
 ## Step 3 - Run the API server
 
 ## Step 4 - Complete an installation wizard
