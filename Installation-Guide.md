@@ -119,7 +119,10 @@ Overwrite the virtualhost. Replace all the **[YOUR_USERNAME]** with user Linux u
 </VirtualHost>
 ```
 
-
+Restart apache2 to apply changes:
+```
+sudo service restart apache2
+```
 
 ## Step 3 - Run the API server
 
