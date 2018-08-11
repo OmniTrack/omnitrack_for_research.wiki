@@ -23,18 +23,6 @@
       * [Ubuntu](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
       * [MacOS](https://nodejs.org/en/download/package-manager/#macos) 
 
-* **Angular CLI**
-
-  Ubuntu/MacOS:
-  ```
-  sudo npm install -g @angular/cli
-  ```
-
-  Windows:
-  ```
-  npm install -g @angular/cli
-  ```
-
 * **(Windows / MacOS only) ImageMagick** 
 
     * [Windows](http://imagemagick.sourceforge.net/http/www/archives.html)
@@ -68,13 +56,25 @@ npm install
 ```
 This process may take some time.
 
-#### 4. Build a web application (Angular)
+#### 4. Publish the Angular frontend
 
-```
-ng build --aot --prod
-```
+- Using a distributed version:
+  1. Download the latest release
 
-#### 5. Publish the web application
+
+- Building a source code:
+  1. Install Angular CLI
+  
+    ```
+    sudo npm install -g @angular/cli
+    ```
+
+  2. Build the Angular frontend
+
+    ```
+    ng build --aot --prod
+    ```
+
 After building the source, the research kit web application is built in _/dist_ folder.
 This is a set of pure HTML, CSS, and Javascript file which can be published via diverse web server.
 
