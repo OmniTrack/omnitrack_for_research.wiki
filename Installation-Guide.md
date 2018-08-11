@@ -34,7 +34,7 @@
 
     [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
-## Step 2 - Setup a backend server
+## Step 2 - Setup a backend server and web frontend
 
 #### 1. Clone or download and extract a zip file of the source code of _The OmniTrack backend server_.
 
