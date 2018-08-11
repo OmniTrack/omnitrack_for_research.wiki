@@ -1,6 +1,8 @@
 ## Prerequisite
 
 * **A Live server with a public IP** (OmniTrack backend server is tested on Windows, Mac OS, and Ubuntu. But we recommend to use **Ubuntu** as a live server OS.)
+
+* Make sure your server receives port **_80_** and **_3000_**. They are used by a frontend Angular and a backend API server, respectively.
   
 * (Optional) We strongly recommend encrypting the communication using **_HTTPS_**, because your server will receive critical credential information of researchers and study participants. <br>There are popular services that provide free HTTPS certificate, such as LetsEncrypt ([https://letsencrypt.org/](https://letsencrypt.org/)).
 
@@ -125,6 +127,26 @@ sudo service restart apache2
 ```
 
 ## Step 3 - Run the API server
+
+Along with the frontend Angular, you should keep the API backend server running. (e.g., automatically restart when the machine is rebooted.)
+
+The backend API server is a Node.js app built with [Express.js](http://expressjs.com/), which officially provides several ways (Forever.js, PM2, and SystemD) to keep the server alive.
+
+Here we provide a guide to setup **PM2**.
+
+1. Install **PM2** using _NPM_.
+  ```
+    sudo npm i -g pm2
+  ```
+
+2. Run this command to start (or restart) a deamon.
+  ```
+    npm run backend-pm2
+  ```
+
+3. If a deamon successfully started, you should see something like this:
+<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/screenshot-pm2-ran.png">
+
 
 ## Step 4 - Complete an installation wizard
 
