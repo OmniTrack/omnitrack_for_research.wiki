@@ -50,6 +50,13 @@
 sh ./setup-ubuntu.sh
 ```
 
+To use a server-side build feature of the research platform, setup an **Android SDK** on the server.
+
+```
+sh ./setup_android_sdk_ubuntu.sh
+```
+
+
 #### 3. Install Node dependencies
 ```
 npm install
