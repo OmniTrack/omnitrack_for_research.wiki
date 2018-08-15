@@ -6,9 +6,16 @@
 
   * Recommended system specification
     
-    | **RAM** | >= 1~2Gb |
-    | --- | --- |
-    | **HDD/SSD** | >= 20Gb |
+    <table>
+      <tr>
+        <th>RAM</th>
+        <td> >= 1Gb </td>
+      </tr>
+      <tr>
+        <th>HDD/SSD</th>
+        <td> >= 20Gb </td>
+      </tr>
+    </table>
 
   * Make sure your server receives port **_80_** and **_3000_**. They are used by a frontend Angular and a backend API server, respectively.
   
