@@ -27,38 +27,42 @@
 
     * [Windows](http://imagemagick.sourceforge.net/http/www/archives.html)
     * **Mac OS** - Using Homebrew:
-      ```
+      ```console
       brew install imagemagick
       ```
-* **(Windows / MacOS only) Java Development Kit (JDK)** 
+* **(Windows / MacOS only) Java Development Kit (JDK)**
 
     [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
 ## Step 2 - Setup a backend server and web frontend
 
-#### 1. Clone or download and extract a zip file of the source code of _The OmniTrack backend server_.
+#### 1. Clone _The OmniTrack backend server_ source code.
 
   The clone case (Ubuntu/MacOS):
-  ```
+  ```sh
+  cd ~/
   git clone https://github.com/muclipse/omnitrack_backend_server
   cd omnitrack_backend_server
   ```
 
 #### 2. (Ubuntu only) Run setup in the repository directory
 
-```
-sh ./setup-ubuntu.sh
+```sh
+sh ./_setup-ubuntu.sh
 ```
 
 To use a server-side build feature of the research platform, setup an **Android SDK** on the server.
 
-```
-sh ./setup_android_sdk_ubuntu.sh
-```
+  ```sh
+  sh ./_setup-android-sdk-ubuntu.sh
+  ```
+  During the process, the console may ask you to choose one of the Java development kit version from the installed list. Insert the index of **Java 8**.
+
+  <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/choose-jdk-version.png">
 
 
 #### 3. Install Node dependencies
-```
+```console
 npm install
 ```
 This process may take some time.
@@ -66,21 +70,30 @@ This process may take some time.
 #### 4. Publish the Angular frontend
 
 - Using a distributed version:
-  1. Download the latest release
-
+  
+    ```sh
+    cd ~/
+    wget https://github.com/OmniTrack/omnitrack_research_kit/releases/download/v1.0/omnitrack_research_kit_frontend.zip
+    unzip omnitrack_research_kit_frontend.zip -d omnitrack_research_kit_frontend
+    ```
+    
+    **Your directory path to publish the frontend is _$HOME/omnitrack_research_kit_frontend_**
 
 - Building a source code:
   1. Install Angular CLI
   
-    ```
+    ```sh
     sudo npm install -g @angular/cli
     ```
 
   2. Build the Angular frontend
 
-    ```
+    ```sh
     ng build --aot --prod
     ```
+    This process may take tens of minutes by hanging on 92% (UglyfyJsPlugin). Please wait with patience:)
+  
+    **Your directory path to publish the frontend is _$HOME/omnitrack_backend_server/dist/public_**
 
 After building the source, the research kit web application is built in _/dist_ folder.
 This is a set of pure HTML, CSS, and Javascript file which can be published via diverse web server.
@@ -92,7 +105,7 @@ One recommended server solution is **Apache** -
 
 **(Ubuntu)**
 Install Apache2:
-```
+```sh
   sudo apt-get update
   sudo apt-get install apache2
 ```
@@ -100,18 +113,25 @@ Install Apache2:
 In the ordinary cases, you will configure your server in /etc/apache2/sites-available/000-default.conf
 
 To edit the file:
-```
+```sh
 vi /etc/apache2/sites-available/000-default.conf
 ```
 
-Overwrite the virtualhost. Replace all the **[YOUR_USERNAME]** with user Linux username in the directory path.
+Overwrite the virtualhost. Replace all the **[DIRECTORY_PATH]** with your frontend directory path: for example, 
 
-```
+
+  > DocumentRoot [DIRECTORY_PATH]_ => DocumentRoot $HOME/omnitrack_research_kit_frontend
+
+  > <Directory [DIRECTORY_PATH]> => <Directory $HOME/omnitrack_research_kit_frontend>
+
+
+
+```conf
 <VirtualHost *:80>
   ServerAdmin webmaster@localhost
-  DocumentRoot /home/[YOUR_USERNAME]/omnitrack_backend_server/dist/public
+  DocumentRoot [DIRECTORY_PATH]
 
-  <Directory /home/[YOUR_USERNAME]/omnitrack_backend_server/dist/public>
+  <Directory [DIRECTORY_PATH]>
     AllowOverride all
     Allow from all
     Require all granted
@@ -129,7 +149,7 @@ Overwrite the virtualhost. Replace all the **[YOUR_USERNAME]** with user Linux u
 ```
 
 Restart apache2 to apply changes:
-```
+```sh
 sudo service restart apache2
 ```
 
@@ -142,12 +162,12 @@ The backend API server is a Node.js app built with [Express.js](http://expressjs
 Here we provide a guide to setup **PM2**.
 
 1. Install **PM2** using _NPM_.
-  ```
+  ```console
     sudo npm i -g pm2
   ```
 
 2. Run this command to start (or restart) a deamon.
-  ```
+  ```console
     npm run backend-pm2
   ```
 
@@ -156,5 +176,11 @@ Here we provide a guide to setup **PM2**.
 
 
 ## Step 4 - Complete an installation wizard
+
+On your web browser, connect to
+```web
+[SERVER_ADDRESS]/install
+```
+
 
 ## Step 5 - Register as a super user
