@@ -1,11 +1,20 @@
 ## Prerequisite
 
-* **A Live server with a public IP** (OmniTrack backend server is tested on Windows, Mac OS, and Ubuntu. But we recommend to use **Ubuntu** as a live server OS.)
+* **A Live server with a public IP** 
 
-* Make sure your server receives port **_80_** and **_3000_**. They are used by a frontend Angular and a backend API server, respectively.
+  OmniTrack backend server is tested on Windows, Mac OS, and Ubuntu. But we recommend to use **Ubuntu** as a live server OS.
+
+  * Make sure your server receives port **_80_** and **_3000_**. They are used by a frontend Angular and a backend API server, respectively.
   
-* (Optional) We strongly recommend encrypting the communication using **_HTTPS_**, because your server will receive critical credential information of researchers and study participants. <br>There are popular services that provide free HTTPS certificate, such as LetsEncrypt ([https://letsencrypt.org/](https://letsencrypt.org/)).
+  * (Optional) We strongly recommend encrypting the communication using **_HTTPS_**, because your server will receive critical credential information of researchers and study participants. <br>There are popular services that provide free HTTPS certificate, such as LetsEncrypt ([https://letsencrypt.org/](https://letsencrypt.org/)).
 
+* **A Google Firebase Project** to be paired to your backend
+  
+  The research kit make uses **Google Firebase authentication** for signing up study participants.
+
+  Make a project in https://console.firebase.google.com 
+  
+  You will need to visit the project page in the [Installation Wizard section](#step-4---complete-an-installation-wizard).
 
 ## Step 1 - Install platform dependencies on the server
 
@@ -126,7 +135,7 @@ Overwrite the virtualhost. Replace all the **[DIRECTORY_PATH]** with your fronte
 
 
 
-```conf
+```apache
 <VirtualHost *:80>
   ServerAdmin webmaster@localhost
   DocumentRoot [DIRECTORY_PATH]
