@@ -9,15 +9,24 @@
     <table>
       <tr>
         <th>RAM</th>
-        <td> >= 1Gb </td>
+        <td> >= 2Gb </td>
       </tr>
       <tr>
         <th>HDD/SSD</th>
         <td> >= 20Gb </td>
       </tr>
+      <tr>
+        <th>OS</th>
+        <td> >= Ubuntu Linux 14.08 LTS </td>
+      </tr>
     </table>
 
-  * Make sure your server receives port **_80_** and **_3000_**. They are used by a frontend Angular and a backend API server, respectively.
+  * Make sure the ports are permitted to be accessed from outside:
+    
+    | Usage | Port |
+    | ----- | ---- |
+    | API Backend (Node.js) | 3000 |
+    | Frontend Web (Angular) | 80 is used by default, but you can use any arbitrary port if you cannot get approval to open the port 80. |
   
   * (Optional) We strongly recommend encrypting the communication using **_HTTPS_**, because your server will receive critical credential information of researchers and study participants. <br>There are popular services that provide free HTTPS certificate, such as LetsEncrypt ([https://letsencrypt.org/](https://letsencrypt.org/)).
 
@@ -146,7 +155,7 @@ Overwrite the virtualhost. Replace all the **[DIRECTORY_PATH]** with your fronte
 
   > <Directory [DIRECTORY_PATH]> => <Directory $HOME/omnitrack_research_kit_frontend>
 
-
+  If you cannot open the port 80, use another one.
 
 ```apache
 <VirtualHost *:80>
