@@ -4,6 +4,17 @@
 
   OmniTrack backend server is tested on Windows, Mac OS, and Ubuntu. But we recommend to use **Ubuntu** as a live server OS.
 
+  * As a server machine, there are several choices you can choose:
+
+    **Option 1: Use your own facility (desktop or server computer) connected to the internet**<br>You can run the server on your own computer or one provided by your institute. However, make sure that you can keep the machine turned on 24/7, and the machine has a publicly available IP address. 
+   
+    **Option 2: Use a commercial cloud computing platform**<br>You can use commercial cloud computing platforms which provide a server instance that can be accessed remotely. 
+    
+      1. Microsoft Azure (https://azure.microsoft.com/ko-kr/services/virtual-machines/linux-and-open/)
+      1. Amazon AWS (https://aws.amazon.com/ec2/)
+      1. Google Cloud Platform (https://cloud.google.com/compute/)
+      1. DigitalOcean (https://www.digitalocean.com) 
+
   * Recommended system specification
     
     <table>
@@ -38,6 +49,8 @@
   
   You will need to visit the project page in the [Installation Wizard section](#step-4---complete-an-installation-wizard).
 
+---
+
 ## Step 1 - Install platform dependencies on the server
 
 * **MongoDB** - Install the latest version of MongoDB community edition.
@@ -64,6 +77,8 @@
 * **(Windows / MacOS only) Java Development Kit (JDK)**
 
     [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+
+---
 
 ## Step 2 - Setup a backend server and web frontend
 
@@ -184,6 +199,8 @@ Restart apache2 to apply changes:
 sudo service restart apache2
 ```
 
+---
+
 ## Step 3 - Run the API server
 
 Along with the frontend Angular, you should keep the API backend server running. (e.g., automatically restart when the machine is rebooted.)
@@ -205,6 +222,7 @@ Here we provide a guide to setup **PM2**.
 3. If a deamon successfully started, you should see something like this:
 <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/screenshot-pm2-ran.png">
 
+---
 
 ## Step 4 - Complete an installation wizard
 
