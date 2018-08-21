@@ -106,6 +106,10 @@ To use a server-side build feature of the research platform, setup an **Android 
 
   <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/choose-jdk-version.png">
 
+  Finally, run **source** command as the prompt says:
+  ```sh
+  source ~/.bashrc
+  ```
 
 #### 3. Install Node dependencies
 ```console
