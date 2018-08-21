@@ -200,7 +200,7 @@ assuming that _YOUR_USERNAME_ is _yhkim_,
 
 Reload apache2 to apply changes:
 ```sh
-sudo a2enmod rewrite && sudo a2enmod proxy && sudo a2enmod mod_proxy && sudo a2enmod mod_proxy_http
+sudo a2enmod rewrite && sudo a2enmod proxy && sudo a2enmod proxy_http
 service apache2 reload
 ```
 
