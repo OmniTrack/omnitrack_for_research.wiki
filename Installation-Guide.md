@@ -119,17 +119,7 @@ This process may take some time.
 
 #### 4. Publish the Angular frontend
 
-- Using a distributed version:
-  
-    ```sh
-    cd ~/
-    wget https://github.com/OmniTrack/omnitrack_research_kit/releases/download/v1.0/omnitrack_research_kit_frontend.zip
-    unzip omnitrack_research_kit_frontend.zip -d omnitrack_research_kit_frontend
-    ```
-    
-    **Your directory path to publish the frontend is _$HOME/omnitrack_research_kit_frontend_**
-
-- Building a source code:
+- Building a source code (Recommended):
   1. Install Angular CLI
   
     ```sh
@@ -143,9 +133,19 @@ This process may take some time.
     ```
     This process may take tens of minutes by hanging on 92% (UglyfyJsPlugin). Please wait with patience:)
   
-    **Your directory path to publish the frontend is _$HOME/omnitrack_backend_server/dist/public_**
+    **Your directory path to publish the frontend is _/home/YOUR_USERNAME/omnitrack_backend_server/dist/public_**
 
-After building the source, the research kit web application is built in _/dist_ folder.
+- Using a distributed version:
+  
+    ```sh
+    cd ~/
+    wget https://github.com/OmniTrack/omnitrack_research_kit/releases/download/v1.0/omnitrack_research_kit_frontend.zip
+    unzip omnitrack_research_kit_frontend.zip -d omnitrack_research_kit_frontend
+    ```
+    
+    **Your directory path to publish the frontend is _/home/YOUR_USERNAME/omnitrack_research_kit_frontend_**
+
+
 This is a set of pure HTML, CSS, and Javascript file which can be published via diverse web server.
 
 Setup an HTTP server on the system to publish the code in /dist via 80 port.
@@ -167,12 +167,12 @@ To edit the file:
 vi /etc/apache2/sites-available/000-default.conf
 ```
 
-Overwrite the virtualhost. Replace all the **[DIRECTORY_PATH]** with your frontend directory path: for example, 
+Overwrite the virtualhost. Replace all the **[DIRECTORY_PATH]** with your frontend directory path: <br>for example, 
+assuming that _YOUR_USERNAME_ is _yhkim_,
 
+  > DocumentRoot [DIRECTORY_PATH]_ => DocumentRoot /home/yhkim/omnitrack_research_kit_frontend
 
-  > DocumentRoot [DIRECTORY_PATH]_ => DocumentRoot $HOME/omnitrack_research_kit_frontend
-
-  > <Directory [DIRECTORY_PATH]> => <Directory $HOME/omnitrack_research_kit_frontend>
+  > <Directory [DIRECTORY_PATH]> => <Directory /home/yhkim/omnitrack_research_kit_frontend>
 
   If you cannot open the port 80, use another one.
 
@@ -198,9 +198,10 @@ Overwrite the virtualhost. Replace all the **[DIRECTORY_PATH]** with your fronte
 </VirtualHost>
 ```
 
-Restart apache2 to apply changes:
+Reload apache2 to apply changes:
 ```sh
-sudo service restart apache2
+sudo a2enmod rewrite && sudo a2enmod proxy
+service apache2 reload
 ```
 
 ---
