@@ -78,3 +78,24 @@ This page describes a step-by-step guide to setup a cloud server on **Microsoft 
 
     When you run the OmniTrack server, this address will be used on the web browser.
     
+9. Connect to the server via SSH
+
+    Using an arbitrary SSH application to connect the server you created.
+    
+    <table>
+      <tr><th>IP Address</th><td>The __public IP address__ in Section 8</td></tr>
+      <tr><th>Username</th><td>The username you configured in Section 4</td></tr>
+      <tr><th>Password or Public key</th><td>The password or SSH public key you configured in Serction 4</td></tr>
+    </table> 
+   
+    - **Windows**: use **Putty** ([Putty Download page](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html))
+    - **Mac OS**: use a built-in **Terminal** app.
+
+        On terminal, use **ssh [username]@[address]** command to connect to the server:
+        ```ssh
+        > ssh yhkim@123.45.678.90
+        ```
+---
+
+### Now you are done with Azure!
+Go Back to [The installation guide](../Installation-Guide) to proceed installation.
