@@ -15,7 +15,7 @@ For each experiment, you build an independent OmniTrack client app tailored to a
 
 For your OmniTrack server, you configure a Firebase project which is semantically paired to your server. 
 
-To make your client apps independent each other (i.e., let the client device recognize them as different apps if installed on the same device), you need multiple **Firebase Apps**, each of which has a **unique package name**, defined in the Firebase project. 
+To make your client apps independent each other (i.e., let the client device recognize them as different apps if installed on the same device), you need multiple **Firebase Apps** (blue rectangles), each of which has a **unique package name**, defined in the Firebase project. 
 
 ### Initial Configuration of Firebase Project
 
