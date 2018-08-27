@@ -1,0 +1,1 @@
+This page describes how to manage Google Firebase Project paired with your OmniTrack backend server.
