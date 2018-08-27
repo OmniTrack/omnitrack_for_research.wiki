@@ -237,3 +237,5 @@ On your web browser, connect to
 
 
 ## Step 5 - Register as a super user
+
+Use one of the super user emails you entered in the installation wizard.
