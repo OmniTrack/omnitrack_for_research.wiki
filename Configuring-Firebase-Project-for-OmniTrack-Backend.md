@@ -18,3 +18,56 @@ For your OmniTrack server, you configure a Firebase project which is semanticall
 To make your client apps independent each other (i.e., let the client device recognize them as different apps if installed on the same device), you need multiple **Firebase Apps**, each of which has a **unique package name**, defined in the Firebase project. 
 
 ### Initial Configuration of Firebase Project
+
+1. Create new Firebase project at https://console.firebase.google.com
+
+1. Go the the **Authentication** menu, and click **Set up sign-in method**.
+
+    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_001.png"/><br><br>
+
+1. Currently, OmniTrack Android app supports Google sign-in only. **Choose Google** as a sign-in provider.
+
+    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_002.png"/><br><br>
+
+
+1. (1) Enable the provider, (2) select your email, (3) and save.
+
+    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_003.png"/><br><br>
+
+1. Now click the cog button beside the Project Overview, and go to **Project settings**.
+
+    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_008.png"/><br><br>
+
+1. Go to **Service accounts** -> **Firebase Admin SDK** tab -> and click **Generate new private key**.
+
+    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_009.png"/><br>
+
+    The browser will ask you to download a JSON file. Store the file in your private folder and archive it.<br>**You will need it on the _installation wizard_ of the OmniTrack backend server later.**
+
+---
+
+### Adding A Client App For New Experiment
+
+**You should repeat this step whenever you need to conduct new experiment.**
+
+#### Android:
+    
+1. On the _Project Overview_ page, Click **Add Firebase to your Android App**.<br>If you already have other apps, there is a **Add another app** button.
+
+    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_004.png"/><br><br>
+
+1. On the _Register app_ step, configure **package name**.<br>Note the the package name is a **unique key** that the Android OS distinguishes the apps.
+<br>The convention is to **reverse the domain of an website of you or your affiliation**, and append the app-specific suffixes. For example, if your affiliation is _hcil.snu.ac.kr_ and your experiment nickname is _ilikecoffee_, _**kr.ac.snu.hcil.omnitrack.ilikecoffee**_ would be reasonable unique package name.
+<br><br>Use the same package name for _client app settings_ in the corresponding OmniTrack experiment.
+
+    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_005.png"/><br><br>
+
+1. On the _Download config file_ step, click **Download google-services.json**. Keep the file on a safe place.<br>**You will need this file on the _Client app settings_ in the corresponding OmniTrack experiment**.
+
+    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_006.png"/><br><br>
+   
+    Ignore the description about putting the file in the Android source code directory.
+
+1. Skip step 3 and 4. The OmniTrack backend will handle this under the hood.
+
+    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_007.png"/><br><br>
