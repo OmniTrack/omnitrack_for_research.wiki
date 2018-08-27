@@ -44,6 +44,11 @@ To make your client apps independent each other (i.e., let the client device rec
 
     The browser will ask you to download a JSON file. Store the file in your private folder and archive it.<br>**You will need it on the _installation wizard_ of the OmniTrack backend server later.**
 
+
+
+> #### Wrap up: After you complete the above steps, **you should have a JSON file downloaded from the Admin SDK section.**
+
+
 ---
 
 ### Adding A Client App For New Experiment
@@ -71,3 +76,9 @@ To make your client apps independent each other (i.e., let the client device rec
 1. Skip step 3 and 4. The OmniTrack backend will handle this under the hood.
 
     <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_007.png"/><br><br>
+
+> #### Wrap up: After you completed the above steps, you should keep two things:
+  * The package name
+  * A google-services.json file
+
+  Both will be used for _Client app settings_ in the OmniTrack experiment.
