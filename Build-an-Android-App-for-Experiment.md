@@ -70,5 +70,10 @@ One important API key you should add in most case is **Google Maps API key**, as
 
 After you built your first app, go to **Server Settings** page.<br>
 On the **Certified Client Signatures** panel, you can find an entry with the **package name** of your experiment.<br>
+
+<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/experiment_003.png">
+
+
+
 **Copy the _Fingerprint_ string to the clipboard.**
 
