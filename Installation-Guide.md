@@ -46,9 +46,7 @@
   
   The research kit make uses **Google Firebase authentication** for signing up study participants.
 
-  [[See a detailed guide | ]]
-  
-  You will need to visit the project page in the [Installation Wizard section](#step-4---complete-an-installation-wizard).
+  [[Follow this detailed guide | Configuring-Firebase-Project-for-OmniTrack-Backend]]
 
 ---
 
