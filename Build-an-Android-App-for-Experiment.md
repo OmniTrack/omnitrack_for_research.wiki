@@ -69,11 +69,23 @@ One important API key you should add in most case is **Google Maps API key**, as
 # Registering the App Signature to Firebase app
 
 After you built your first app, go to **Server Settings** page.<br>
-On the **Certified Client Signatures** panel, you can find an entry with the **package name** of your experiment.<br>
 
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/experiment_003.png">
+1. On the **Certified Client Signatures** panel, you can find an entry with the **package name** of your experiment.<br>
+
+    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/experiment_003.png"><br>
+
+    **Copy the _Fingerprint_ string to the clipboard.**<br>
 
 
+1. In your Firebase project, go to **Project Settings** and find the app for this experiment.<br>
+ There is a _SHA certificate fingerprints_ section. Click **Add Fingerprint**.
 
-**Copy the _Fingerprint_ string to the clipboard.**
+    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/experiment_004.png"><br><br>
 
+1. Paste the fingerprint copied in **1**, and save.
+
+   <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/experiment_005.png"><br><br>
+    
+---
+
+To test the OmniTrack App is successfully connected to Firebase, install the app on your Android device and try signing in with Google. If it succeeds, the Firebase app is allowing your app to use the Google sign-in feature.
