@@ -239,3 +239,7 @@ On your web browser, connect to
 ## Step 5 - Register as a super user
 
 Use one of the super user emails you entered in the installation wizard.
+
+---
+
+> Now you are done with the installation. Refer to [[Starting New Experiment|Starting-New-Experiment]] to start your first experiment with OmniTrack!
