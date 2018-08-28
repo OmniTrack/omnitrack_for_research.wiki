@@ -232,13 +232,15 @@ Here we provide a guide to setup **PM2**.
 
 On your web browser, connect to
 ```web
-[SERVER_ADDRESS]/install
+[SERVER_ADDRESS]
 ```
 
+If everything was successful, you will see this screen:
 
-## Step 5 - Register as a super user
+<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/installation_wizard.jpg"/>
 
-Use one of the super user emails you entered in the installation wizard.
+
+Now follow the steps on the server initialization panel.
 
 ---
 
