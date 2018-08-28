@@ -36,9 +36,9 @@ If the console says **_Already up to date._** and nothing is downloaded, it mean
   When the build process finishes, the console may ask you to enter your password to restart Apache2.
 
 
-#### 5. Refresh the back-end server
+#### 5. Refresh the API server
 
-  Run the NPM command to rebuild the server code and restart the service.
+  Run the NPM command to rebuild the API server code and restart the service.
 
   - **PM2** (default in our guide):
     ```sh
