@@ -6,6 +6,9 @@
     1. Appendix: Setting up cloud platform services for your server
         1. [[Configuring Microsoft Azure VM as a server|Setting-up-an-Azure-server]]
 
+1. Managing the Server
+    1. [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
+
 1. [[Sharing the platform with other researchers|Using-research-kit-with-other-researchers]]
 1. [[Starting New Experiment|Starting-New-Experiment]]
     1. [[Build and Android Client for Experiment|Build-an-Android-App-for-Experiment]]
