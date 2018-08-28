@@ -118,32 +118,29 @@ This process may take some time.
 
 #### 4. Publish the Angular frontend
 
-- Building a source code (Recommended):
+
+- Using the latest release version (Recommended, a quick way):
+  
+    Run the shell script in the repository directory: 
+    ```sh
+    > sh _refresh-frontend-release.sh
+    ```
+
+- Building a source code:
   1. Install Angular CLI
   
     ```sh
-    sudo npm install -g @angular/cli
+    > sudo npm install -g @angular/cli
     ```
 
   2. Build the Angular frontend
 
     ```sh
-    ng build --aot --prod
+    > ng build --aot --prod
     ```
     This process may take tens of minutes by hanging on 92% (UglyfyJsPlugin). Please wait with patience:)
-  
-    **Your directory path to publish the frontend is _/home/YOUR_USERNAME/omnitrack_backend_server/dist/public_**
 
-- Using a distributed version:
-  
-    ```sh
-    cd ~/
-    wget https://github.com/OmniTrack/omnitrack_research_kit/releases/download/v1.0/omnitrack_research_kit_frontend.zip
-    unzip omnitrack_research_kit_frontend.zip -d omnitrack_research_kit_frontend
-    ```
-    
-    **Your directory path to publish the frontend is _/home/YOUR_USERNAME/omnitrack_research_kit_frontend_**
-
+**Your directory path to publish the frontend is _/home/YOUR_USERNAME/omnitrack_backend_server/dist/public_** 
 
 This is a set of pure HTML, CSS, and Javascript file which can be published via diverse web server.
 
@@ -169,9 +166,9 @@ vi /etc/apache2/sites-available/000-default.conf
 Overwrite the virtualhost. Replace all the **[DIRECTORY_PATH]** with your frontend directory path: <br>for example, 
 assuming that _YOUR_USERNAME_ is _yhkim_,
 
-  > DocumentRoot [DIRECTORY_PATH]_ => DocumentRoot /home/yhkim/omnitrack_research_kit_frontend
+  > DocumentRoot [DIRECTORY_PATH]_ => DocumentRoot /home/yhkim/omnitrack_backend_server/dist/public
 
-  > <Directory [DIRECTORY_PATH]> => <Directory /home/yhkim/omnitrack_research_kit_frontend>
+  > <Directory [DIRECTORY_PATH]> => <Directory /home/yhkim/omnitrack_backend_server/dist/public>
 
   If you cannot open the port 80, use another one.
 
