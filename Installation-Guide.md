@@ -1,6 +1,19 @@
-## Prerequisite
+## Overview
 
-* **A live server with a public IP** 
+### Service Sctructure 
+
+<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_services.png"/>
+
+
+### Semantic Architecture
+
+<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/omnitrack_research_structure.png"/>
+
+
+
+---
+
+## Step 1 - Prepare a server machine with a public IP 
 
   OmniTrack backend server is tested on Windows, Mac OS, and Ubuntu. But we recommend to use **Ubuntu** as a live server OS.
 
@@ -44,7 +57,7 @@
 
 ---
 
-## Step 1 - Install platform dependencies on the server
+## Step 2 - Install platform dependencies on the server
 
 * **MongoDB** - Install the latest version of MongoDB community edition.
 
@@ -73,9 +86,9 @@
 
 ---
 
-## Step 2 - Setup a backend server and web frontend
+## Step 3 - Setup a backend server and web frontend
 
-#### 1. Clone _The OmniTrack backend server_ source code.
+#### 3-1. Clone _The OmniTrack backend server_ source code.
 
   The clone case (Ubuntu/MacOS):
   ```sh
@@ -84,7 +97,7 @@
   > cd omnitrack_backend_server
   ```
 
-#### 2. (Ubuntu only) Run setup in the repository directory
+#### 3-2. (Ubuntu only) Run setup in the repository directory
 
 ```sh
 > sh ./_setup-ubuntu.sh
@@ -104,13 +117,13 @@ To use a server-side build feature of the research platform, setup an **Android 
   > source ~/.bashrc
   ```
 
-#### 3. Install Node dependencies
+#### 3-3. Install Node dependencies
 ```console
 > npm install
 ```
 This process may take some time.
 
-#### 4. Publish the Angular frontend
+#### 3-4. Publish the Angular frontend
 
 
 - Using the latest release version (Recommended, a quick way):
@@ -132,7 +145,7 @@ This process may take some time.
     ```sh
     > ng build --aot --prod
     ```
-    This process may take tens of minutes by hanging on 92% (UglyfyJsPlugin). While waiting for the completion, you can go through **Step 4** in advance to save your time.
+    This process may take tens of minutes by hanging on 92% (UglyfyJsPlugin). While waiting for the completion, you can go through **Step 5** in advance to save your time.
 
 **Your directory path to publish the frontend is _/home/YOUR_USERNAME/omnitrack_backend_server/dist/public_** 
 
@@ -196,7 +209,7 @@ Reload apache2 to apply changes:
 
 ---
 
-## Step 3 - Run the API server
+## Step 4 - Run the API server
 
 Along with the frontend Angular, you should keep the API backend server running. (e.g., automatically restart when the machine is rebooted.)
 
@@ -219,16 +232,16 @@ Here we provide a guide to setup **PM2**.
 
 ---
 
-## Step 4 - Configure a Firebase Project
+## Step 5 - Configure a Firebase Project
   
-In **Step 5**, you will be asked to upload the **Firebase Admin SDK certificate file**.
+In **Step 6**, you will be asked to upload the **Firebase Admin SDK certificate file**.
 
 [[Follow this detailed guide | Configuring-Firebase-Project-for-OmniTrack-Backend]]
 
 
 ---
 
-## Step 5 - Complete an installation wizard
+## Step 6 - Complete an installation wizard
 
 On your web browser, connect to
 ```web
