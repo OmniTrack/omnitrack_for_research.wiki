@@ -88,7 +88,7 @@ This page describes a step-by-step guide to setup a cloud server on **Microsoft 
       <tr><th>Password or Public key</th><td>The password or SSH public key you configured in Serction 4</td></tr>
     </table> 
    
-    - **Windows**: use **Putty** ([Putty Download page](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html))
+    - **Windows**: use a built-in **PowerShell**.
     - **Mac OS**: use a built-in **Terminal** app.
 
         On terminal, use **ssh [username]@[address]** command to connect to the server:
