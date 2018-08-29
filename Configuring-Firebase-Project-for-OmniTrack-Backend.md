@@ -47,38 +47,3 @@ To make your client apps independent each other (i.e., let the client device rec
 
 
 > #### Wrap up: After you complete the above steps, **you should have a JSON file downloaded from the Admin SDK section.**
-
-
----
-
-### Adding A Client App For New Experiment
-
-**You should repeat this step whenever you need to conduct new experiment.**
-
-#### Android:
-    
-1. On the _Project Overview_ page, Click **Add Firebase to your Android App**.<br>If you already have other apps, there is a **Add another app** button.
-
-    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_004.png"/><br><br>
-
-1. On the _Register app_ step, configure **package name**.<br>Note the the package name is a **unique key** that the Android OS distinguishes the apps.
-<br>The convention is to **reverse the domain of an website of you or your affiliation**, and append the app-specific suffixes. For example, if your affiliation is _hcil.snu.ac.kr_ and your experiment nickname is _ilikecoffee_, _**kr.ac.snu.hcil.omnitrack.ilikecoffee**_ would be reasonable unique package name.
-<br><br>Use the same package name for _client app settings_ in the corresponding OmniTrack experiment.
-
-    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_005.png"/><br><br>
-
-1. On the _Download config file_ step, click **Download google-services.json**. Keep the file on a safe place.<br>**You will need this file on the _Client app settings_ in the corresponding OmniTrack experiment**.
-
-    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_006.png"/><br><br>
-   
-    Ignore the description about putting the file in the Android source code directory.
-
-1. Skip step 3 and 4. The OmniTrack backend will handle this under the hood.
-
-    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_007.png"/><br><br>
-
-> #### Wrap up: After you completed the above steps, you should keep two things:
-  * The package name
-  * A google-services.json file
-
-  Both will be used for _Client app settings_ in the OmniTrack experiment.
