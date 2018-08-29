@@ -10,7 +10,7 @@
    
     **Option 2: Use a commercial cloud computing platform**<br>You can use commercial cloud computing platforms which provide a server instance that can be accessed remotely. 
     
-      1. Microsoft Azure (https://azure.microsoft.com/ko-kr/services/virtual-machines/linux-and-open/) <br>[Azure settings guide page](../Setting-up-an-Azure-server)
+      1. Microsoft Azure (https://azure.microsoft.com/services/virtual-machines/linux-and-open/) <br>[[Azure settings guide page|Setting-up-an-Azure-server]]
 
       1. Amazon AWS (https://aws.amazon.com/ec2/)
       1. Google Cloud Platform (https://cloud.google.com/compute/)
