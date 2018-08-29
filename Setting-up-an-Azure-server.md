@@ -70,6 +70,8 @@ This page describes a step-by-step guide to setup a cloud server on **Microsoft 
     <br>Press **OK** to apply the change.
 ---
 
+8. Click **Next** for the next steps.
+
 8. Complete the VM creation. 
 
     Write down the **Public IP address** somewhere. It is the **address of your server**.
@@ -92,7 +94,7 @@ This page describes a step-by-step guide to setup a cloud server on **Microsoft 
     - **Mac OS**: use a built-in **Terminal** app.
 
         On terminal, use **ssh [username]@[address]** command to connect to the server:
-        ```ssh
+        ```sh
         > ssh yhkim@123.45.678.90
         ```
 ---
