@@ -107,16 +107,18 @@ For each experiment, the research kit yields (builds) an independent client app 
         > brew install node
         ```
 
-* **(Windows / MacOS only) ImageMagick** 
+**2-3. (Windows / MacOS only) ImageMagick** 
 
-    * [Windows](http://imagemagick.sourceforge.net/http/www/archives.html)
-    * **Mac OS** - Using Homebrew:
-      ```console
-      brew install imagemagick
-      ```
-* **(Windows / MacOS only) Java Development Kit (JDK)**
+  * [Windows](http://imagemagick.sourceforge.net/http/www/archives.html)
+    
+  * **Mac OS** - Using Homebrew:
+    ```sh
+    brew install imagemagick
+    ```
 
-    [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+**2-4. (Windows / MacOS only) Java Development Kit (JDK)**
+
+  [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
 ---
 
