@@ -8,6 +8,7 @@ Before start guiding the installation, we first illustrate an overview of the Om
 The OmniTrack Research Kit is installed on your server machine (or a _virtual machine_).
 Once you installed the research kit, **you can conduct multiple experiments** on a single platform.
 
+For each experiment, the research kit yields (builds) an independent client app which is based on the OmniTrack mobile code, tailored to the experiment's configuration.
 
 ### Technical Architecture 
 
@@ -93,7 +94,6 @@ Once you installed the research kit, **you can conduct multiple experiments** on
 
 #### 3-1. Clone _The OmniTrack backend server_ source code.
 
-  The clone case (Ubuntu/MacOS):
   ```sh
   > cd ~/
   > git clone https://github.com/muclipse/omnitrack_backend_server
@@ -124,9 +124,34 @@ To use a server-side build feature of the research platform, setup an **Android 
 ```console
 > npm install
 ```
-This process may take some time.
 
-#### 3-4. Publish the Angular frontend
+---
+
+## Step 4 - Run the API server
+
+Along with the frontend Angular, you should keep the API backend server running. (e.g., automatically restart when the machine is rebooted.)
+
+The backend API server is a Node.js app built with [Express.js](http://expressjs.com/), which officially provides several ways (Forever.js, PM2, and SystemD) to keep the server alive.
+
+Here we provide a guide to setup **PM2**.
+
+1. Install **PM2** using _NPM_.
+  ```sh
+  > sudo npm i -g pm2
+  ```
+
+2. Run this command to start (or restart) a deamon.
+  ```sh
+  > npm run backend-pm2
+  ```
+
+3. If a deamon successfully started, you should see something like this:
+<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/screenshot-pm2-ran.png">
+
+---
+
+
+### Step 5 - Publish the Angular front-end
 
 
 - Using the latest release version (Recommended, a quick way):
@@ -148,7 +173,7 @@ This process may take some time.
     ```sh
     > ng build --aot --prod
     ```
-    This process may take tens of minutes by hanging on 92% (UglyfyJsPlugin). While waiting for the completion, you can go through **Step 5** in advance to save your time.
+    This process may take tens of minutes by hanging on 92% (UglyfyJsPlugin). While waiting for the completion, you can go through **Step 6** in advance to save your time.
 
 **Your directory path to publish the frontend is _/home/YOUR_USERNAME/omnitrack_backend_server/dist/public_** 
 
@@ -210,41 +235,19 @@ Reload apache2 to apply changes:
 > service apache2 reload
 ```
 
----
-
-## Step 4 - Run the API server
-
-Along with the frontend Angular, you should keep the API backend server running. (e.g., automatically restart when the machine is rebooted.)
-
-The backend API server is a Node.js app built with [Express.js](http://expressjs.com/), which officially provides several ways (Forever.js, PM2, and SystemD) to keep the server alive.
-
-Here we provide a guide to setup **PM2**.
-
-1. Install **PM2** using _NPM_.
-  ```sh
-  > sudo npm i -g pm2
-  ```
-
-2. Run this command to start (or restart) a deamon.
-  ```sh
-  > npm run backend-pm2
-  ```
-
-3. If a deamon successfully started, you should see something like this:
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/screenshot-pm2-ran.png">
 
 ---
 
-## Step 5 - Configure a Firebase Project
+## Step 6 - Configure a Firebase Project
   
-In **Step 6**, you will be asked to upload the **Firebase Admin SDK certificate file**.
+In **Step 7**, you will be asked to upload the **Firebase Admin SDK certificate file**.
 
 [[Follow this detailed guide | Configuring-Firebase-Project-for-OmniTrack-Backend]]
 
 
 ---
 
-## Step 6 - Complete an installation wizard
+## Step 7 - Complete an installation wizard
 
 On your web browser, connect to
 ```web
