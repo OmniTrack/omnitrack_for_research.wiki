@@ -42,12 +42,6 @@
   
   * (Optional) We strongly recommend encrypting the communication using **_HTTPS_**, because your server will receive critical credential information of researchers and study participants. <br>There are popular services that provide free HTTPS certificate, such as LetsEncrypt ([https://letsencrypt.org/](https://letsencrypt.org/)).
 
-* **A Google Firebase Project** to be paired to your backend
-  
-  The research kit make uses **Google Firebase authentication** for signing up study participants.
-
-  [[Follow this detailed guide | Configuring-Firebase-Project-for-OmniTrack-Backend]]
-
 ---
 
 ## Step 1 - Install platform dependencies on the server
@@ -85,21 +79,21 @@
 
   The clone case (Ubuntu/MacOS):
   ```sh
-  cd ~/
-  git clone https://github.com/muclipse/omnitrack_backend_server
-  cd omnitrack_backend_server
+  > cd ~/
+  > git clone https://github.com/muclipse/omnitrack_backend_server
+  > cd omnitrack_backend_server
   ```
 
 #### 2. (Ubuntu only) Run setup in the repository directory
 
 ```sh
-sh ./_setup-ubuntu.sh
+> sh ./_setup-ubuntu.sh
 ```
 
 To use a server-side build feature of the research platform, setup an **Android SDK** on the server.
 
   ```sh
-  sh ./_setup-android-sdk-ubuntu.sh
+  > sh ./_setup-android-sdk-ubuntu.sh
   ```
   During the process, the console may ask you to choose one of the Java development kit version from the installed list. Insert the index of **Java 8**.
 
@@ -107,12 +101,12 @@ To use a server-side build feature of the research platform, setup an **Android 
 
   Finally, run **source** command as the prompt says:
   ```sh
-  source ~/.bashrc
+  > source ~/.bashrc
   ```
 
 #### 3. Install Node dependencies
 ```console
-npm install
+> npm install
 ```
 This process may take some time.
 
@@ -138,7 +132,7 @@ This process may take some time.
     ```sh
     > ng build --aot --prod
     ```
-    This process may take tens of minutes by hanging on 92% (UglyfyJsPlugin). Please wait with patience:)
+    This process may take tens of minutes by hanging on 92% (UglyfyJsPlugin). While waiting for the completion, you can go through **Step 4** in advance to save your time.
 
 **Your directory path to publish the frontend is _/home/YOUR_USERNAME/omnitrack_backend_server/dist/public_** 
 
@@ -152,15 +146,15 @@ One recommended server solution is **Apache** -
 **(Ubuntu)**
 Install Apache2:
 ```sh
-  sudo apt-get update
-  sudo apt-get install apache2
+  > sudo apt-get update
+  > sudo apt-get install apache2
 ```
 
 In the ordinary cases, you will configure your server in /etc/apache2/sites-available/000-default.conf
 
 To edit the file:
 ```sh
-vi /etc/apache2/sites-available/000-default.conf
+> vi /etc/apache2/sites-available/000-default.conf
 ```
 
 Overwrite the virtualhost. Replace all the **[DIRECTORY_PATH]** with your frontend directory path: <br>for example, 
@@ -196,8 +190,8 @@ assuming that _YOUR_USERNAME_ is _yhkim_,
 
 Reload apache2 to apply changes:
 ```sh
-sudo a2enmod rewrite && sudo a2enmod proxy && sudo a2enmod proxy_http
-service apache2 reload
+> sudo a2enmod rewrite && sudo a2enmod proxy && sudo a2enmod proxy_http
+> service apache2 reload
 ```
 
 ---
@@ -211,13 +205,13 @@ The backend API server is a Node.js app built with [Express.js](http://expressjs
 Here we provide a guide to setup **PM2**.
 
 1. Install **PM2** using _NPM_.
-  ```console
-    sudo npm i -g pm2
+  ```sh
+  > sudo npm i -g pm2
   ```
 
 2. Run this command to start (or restart) a deamon.
-  ```console
-    npm run backend-pm2
+  ```sh
+  > npm run backend-pm2
   ```
 
 3. If a deamon successfully started, you should see something like this:
@@ -225,7 +219,16 @@ Here we provide a guide to setup **PM2**.
 
 ---
 
-## Step 4 - Complete an installation wizard
+## Step 4 - Configure a Firebase Project
+  
+In **Step 5**, you will be asked to upload the **Firebase Admin SDK certificate file**.
+
+[[Follow this detailed guide | Configuring-Firebase-Project-for-OmniTrack-Backend]]
+
+
+---
+
+## Step 5 - Complete an installation wizard
 
 On your web browser, connect to
 ```web
