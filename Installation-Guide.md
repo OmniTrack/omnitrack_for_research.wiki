@@ -63,19 +63,49 @@ For each experiment, the research kit yields (builds) an independent client app 
 
 ## Step 2 - Install platform dependencies on the server
 
-* **MongoDB** - Install the latest version of MongoDB community edition.
+**2-1. MongoDB** - Install the latest version of MongoDB community edition.
 
   * If you are using the GUI version of OS, visit [here](https://www.mongodb.com/download-center#community).
-  * Recommended way: use a package manager.
-    * Ubuntu : [Using Apt-get](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/#install-mongodb-community-edition)
-    * MacOS : [Using Homebrew](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/) 
+  * Ubuntu : [Using Apt-get](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/#install-mongodb-community-edition)
+
+      Installing MongoDB 3.6 on Ubuntu >=16.04 (Works on 18.x)
+       
+      ```sh
+      > sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 2930ADAE8CAF5059EE73BB4B58712A2291FA4AD5
+      > echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu xenial/mongodb-org/3.6 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.6.list
+      > sudo apt-get update
+      > sudo apt-get install -y mongodb-org
+      ```
+     
+      Then, run MongoDB service:
+      ```sh
+      > sudo service mongod start
+      ```
+
+      Also, register MongoDB to restart on reboot:
+      ```sh
+      > sudo systemctl start mongod
+      ```
 
 
-* **Node.js** - Install Node.js.
+  * MacOS : [Using Homebrew](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/) 
+
+
+**2-2. Node.js** - Install Node.js.
   * If you are using the GUI version of OS, visit [here](https://nodejs.org/en/download/).
     * Recommended way: use a package manager.
       * [Ubuntu](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
+        
+        ```sh
+        > curl -sL https://deb.nodesource.com/setup_8.11.4 | sudo -E bash -
+        > sudo apt-get install -y nodejs
+        ```
+
       * [MacOS](https://nodejs.org/en/download/package-manager/#macos) 
+
+        ```sh
+        > brew install node
+        ```
 
 * **(Windows / MacOS only) ImageMagick** 
 
