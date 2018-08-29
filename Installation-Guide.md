@@ -1,14 +1,17 @@
 ## Overview
-
-### Service Sctructure 
-
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_services.png"/>
-
+Before start guiding the installation, we first illustrate an overview of the OmniTrack Research Kit.
 
 ### Semantic Architecture
 
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/omnitrack_research_structure.png"/>
+<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/omnitrack_research_structure.png"/><br>
 
+The OmniTrack Research Kit is installed on your server machine (or a _virtual machine_).
+Once you installed the research kit, **you can conduct multiple experiments** on a single platform.
+
+
+### Technical Architecture 
+
+<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_services.png"/>
 
 
 ---
