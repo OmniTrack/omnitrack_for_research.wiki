@@ -290,8 +290,29 @@ If everything was successful, you will see this screen:
 
 <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/installation_wizard.jpg"/>
 
+Follow and complete the steps on the server initialization panel.
 
-Now follow the steps on the server initialization panel.
+---
+
+## Step 8 (Optional) - Building a master version of the OmniTrack App
+
+Using the Research Kit web, you can build and use your own OmniTrack app, connected to your server.
+
+This is the master version of OmniTrack, where the full functionalities are unlocked, and exclusive to researchers.
+
+with the master version of the OmniTrack app, you can do the following things:
+
+  1. You can use every features in OmniTrack.
+  2. You can participate in an arbitrary experiment with an invitation code for debugging purpose.
+  3. You can export the tracking entities designed in the app as a template, and use it for the experiment design to deploy the same tracking entities to the study participants. 
+
+  **8-1. Go to server settings**
+
+  After signing in the Research website, go to **Settings** on the top navigation bar.
+
+  **8-2. Configure build settings** 
+
+
 
 ---
 
