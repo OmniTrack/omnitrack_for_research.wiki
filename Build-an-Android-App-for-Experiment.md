@@ -12,6 +12,12 @@ When you initialize the Android configuration on _Client Apps_ page, you can see
 
     The unique package name for your experiment app. **Insert the package name you set for the Firebase app**.
 
+    The package name must follow below rules:
+    - It must have at least two segments (one or more dots).
+    - Each segment must start with a letter.
+    - All characters must be alphanumeric or an underscore [a-zA-Z0-9_].
+
+
 - **Source code**:
     
     Configure the source code you will use to build an app. The default setting is configured to use the latest code in the _master_ branch of the official repository (https://github.com/muclipse/omnitrack_android).
