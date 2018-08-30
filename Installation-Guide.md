@@ -404,8 +404,22 @@ Register the API keys in the _Third-party service credentials_ pane:
 
 After you finished configuration, click **Start Build** button on the bottom of the panel.
 
-The build process will take about 10 ~ 15 minutes depending on the performance of the server machine.
+The build process will take about 10 ~ 15 minutes depending on the performance of the server machine. The build process is done asynchronously in the server, so turning off the browser won't hurt the process.
 
+On the panel, you can check whether the build process is ongoing or not:
+
+<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/building-master/building-master-009.png"/><br><br>
+<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/building-master/building-master-010.png"/><br><br> 
+
+### **8-10. Download the Master App and Test on Your Device**
+
+After the build process finishes, you can see the client information on the _Client Binaries_ list:
+
+<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/building-master/building-master-008.png"/><br><br> 
+
+You can directly download the installation file, or copy a shortened URL to share it to you or colleagues.
+
+#### Do NOT share the master version of the OmniTrack app to study participants. When you conduct an experiment, you will build the experiment-specific version of the OmniTrack app and deploy it to your study participants.
 ---
 
 > Now you are done with the installation. Refer to [[Starting New Experiment|Starting-New-Experiment]] to start your first experiment with OmniTrack!
