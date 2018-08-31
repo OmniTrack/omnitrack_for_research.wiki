@@ -100,6 +100,10 @@ For each experiment, the research kit yields (builds) an independent client app 
         > curl -sL https://deb.nodesource.com/setup_8.11.4 | sudo -E bash -
         > sudo apt-get install -y nodejs
         ```
+        Make sure you are using the latest version of NPM (Node Package Manager)
+        ```sh
+        > sudo npm i -g npm
+        ```
 
       * [MacOS](https://nodejs.org/en/download/package-manager/#macos) 
 
