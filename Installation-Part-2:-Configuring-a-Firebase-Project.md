@@ -60,6 +60,6 @@ Follow and complete the steps on the server initialization panel.
 
 On the panel, you should use the JSON file you downloaded from the Firebase Admin SDK settings.
 
-===
+---
 
 ### Next: [[Part 3: Building a master app|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App]]
