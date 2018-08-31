@@ -1,17 +1,19 @@
 ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/omnitrack_research_kit_logo.svg)
 
 ## Guides
-1. [[Installation Guide|Installation-Guide]]
-    1. [[Configuring Google Firebase Project|Configuring-Firebase-Project-for-OmniTrack-Backend]]
-    1. Appendix: Setting up cloud platform services for your server
-        1. [[Configuring Microsoft Azure VM as a server|Setting-up-an-Azure-server]]
 
-1. Managing the Server
-    1. [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
+1. Installation guide
+    - [[Part 0: Introduction|Installation-Guide:-Introduction]]
+    - [[Part 1: Platform Installation|Installation-Part-1:---Platform-Installation-and-Configuration]]
+    - [[Part 2: Configuring Firebase|Installation-Part-2:-Configuring-a-Firebase-Project]]
+    - [[Part 3: Building a master app|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App]]
 
-1. [[Sharing the platform with other researchers|Using-research-kit-with-other-researchers]]
-1. [[Starting New Experiment|Starting-New-Experiment]]
-    1. [[Build and Android Client for Experiment|Build-an-Android-App-for-Experiment]]
+1. Maintenance
+    - [[Starting New Experiment|Starting-New-Experiment]]
+    - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
+
+1. Misc
+    - [[A guide to set up the Azure server|Setting-up-an-Azure-server]]
 
 
 ## Platform Specification
