@@ -1,7 +1,7 @@
 
 #### Documentation
 1. Installation guide
-    - [[Introduction|Installation-Guide:-Introduction]]
+    - [[Part 0: Introduction|Installation-Guide:-Introduction]]
     - [[Part 1: Platform Installation|Installation-Part-1:---Platform-Installation-&-Configuration]]
     - [[Part 2: Configuring Firebase|Installation-Part-2:-Configuring-a-Firebase-Project]]
     - [[Part 3: Building a master app|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App]]
