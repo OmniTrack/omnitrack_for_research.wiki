@@ -6,9 +6,13 @@
     - [[Part 2: Configuring Firebase|Installation-Part-2:-Configuring-a-Firebase-Project]]
     - [[Part 3: Building a master app|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App]]
 
-    - Configuring Server with Commercial Cloud Services
-        - [[A guide to set up the Azure server|Setting-up-an-Azure-server]]
+1. Maintenance
     - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
+
+1. Misc
+    - [[A guide to set up the Azure server|Setting-up-an-Azure-server]]
+
+
 ---
 1. [[Starting New Experiment|Starting-New-Experiment]]
     - [[Building an Android Client for Experiment|Build-an-Android-App-for-Experiment]]
