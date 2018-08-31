@@ -251,3 +251,6 @@ Reload apache2 to apply changes:
 > sudo a2enmod rewrite && sudo a2enmod proxy && sudo a2enmod proxy_http
 > service apache2 reload
 ```
+
+---
+### Next: [[Part 2: Configuring Firebase|Installation-Part-2:-Configuring-a-Firebase-Project]]
