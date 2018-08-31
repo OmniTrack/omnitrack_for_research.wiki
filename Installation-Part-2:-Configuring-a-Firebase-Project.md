@@ -1,4 +1,4 @@
-This page describes how to manage Google Firebase Project paired with your OmniTrack backend server.
+## Step 1 - Configure a Firebase Project
 
 **Firebase** is an application back-end platform service by Google. The OmniTrack Research Kit makes use of Firebase under the hood, regarding the participants' **authentication**(sign in) via Gmail account, and **cloud messaging**.
 
@@ -45,5 +45,17 @@ To make your client apps independent each other (i.e., let the client device rec
     The browser will ask you to download a JSON file. Store the file in your private folder and archive it.<br>**You will need it on the _installation wizard_ of the OmniTrack backend server later.**
 
 
+## Step 2 - Complete an installation wizard
 
-> #### Wrap up: After you complete the above steps, **you should have a JSON file downloaded from the Admin SDK section.**
+On your web browser, connect to
+```web
+[SERVER_ADDRESS]
+```
+
+If everything was successful, you will see this screen:
+
+<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/installation_wizard.jpg"/>
+
+Follow and complete the steps on the server initialization panel.
+
+On the panel, you should use the JSON file you downloaded from the Firebase Admin SDK settings.
