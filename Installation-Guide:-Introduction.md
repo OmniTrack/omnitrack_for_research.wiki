@@ -18,7 +18,7 @@ For each experiment, the research kit yields (builds) an independent client app 
 ---
 Now, follow the list of guides step by step to configure your own OmniTrack platform.
 
-- [[Part 1: Platform Installation|Installation-Part-1:---Platform-Installation-&-Configuration]]
+- [[Part 1: Platform Installation|Installation-Part-1:---Platform-Installation-and-Configuration]]
 - [[Part 2: Configuring Firebase|Installation-Part-2:-Configuring-a-Firebase-Project]]
 - [[Part 3: Building a master app|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App]]
 
