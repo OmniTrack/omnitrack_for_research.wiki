@@ -14,6 +14,17 @@ For each experiment, the research kit yields (builds) an independent client app 
 
 <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_services.png"/>
 
+The OmniTrack Research Kit runs upon three independently-running OS-level services, which are functionally depending on each other. In this guide, you will learn how to configure these three services and keep running on your server machine.
+
+#### A. The MongoDB database
+  MongoDB is a JSON-based, non-relational database. All the data needed to manage the research platform (e.g., experiments, participants, app users, and self-tracking data) are stored in MongoDB installed in the server machine.
+
+#### B. An API back-end server
+
+
+#### C. A Front-end web server
+
+
 
 ---
 Now, follow the list of guides step by step to configure your own OmniTrack platform.
