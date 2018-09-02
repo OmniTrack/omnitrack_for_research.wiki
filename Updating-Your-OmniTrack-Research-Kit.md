@@ -45,6 +45,6 @@ If the console says **_Already up to date._** and nothing is downloaded, it mean
 
   - **PM2** (default in our guide):
     ```sh
-    > sh npm run backend-pm2
+    > npm run backend-pm2
     ```
   
