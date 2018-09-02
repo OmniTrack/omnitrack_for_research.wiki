@@ -1,6 +1,6 @@
 ## Step 1 - Prepare a server machine with a public IP 
 
-  OmniTrack backend server is tested on Windows, Mac OS, and Ubuntu. But we recommend to use **Ubuntu** as a live server OS.
+  OmniTrack backend server is tested on Windows, Mac OS, and Ubuntu. But we recommend using **Ubuntu** as a live server OS.
 
   * As a server machine, there are several choices you can choose:
 
@@ -152,17 +152,28 @@ The backend API server is a Node.js app built with [Express.js](http://expressjs
 
 Here we provide a guide to setup **PM2**.
 
-1. Install **PM2** using _NPM_.
+#### 4-1. Make sure the _MongoDB_ server is running in background.
+  ```sh
+  > sudo service mongod status
+  ```
+
+  If the console does NOT print **Active: active (running) since**, start **mongod** manually.
+
+  ```sh
+  > sudo service mongod start
+  ```
+
+#### 4-2. Install **PM2** using _NPM_.
   ```sh
   > sudo npm i -g pm2
   ```
 
-2. Run this command to start (or restart) a deamon.
+#### 4-3. Run this command to start (or restart) a daemon.
   ```sh
   > npm run backend-pm2
   ```
 
-3. If a deamon successfully started, you should see something like this:
+#### 4-4. If a daemon successfully started, you should see something like this:
 <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/screenshot-pm2-ran.png">
 
 ---
@@ -194,7 +205,7 @@ Here we provide a guide to setup **PM2**.
 
 **Your directory path to publish the frontend is _/home/YOUR_USERNAME/omnitrack_backend_server/dist/public_** 
 
-This is a set of pure HTML, CSS, and Javascript file which can be published via diverse web server.
+This is a set of pure HTML, CSS, and Javascript file which can be published via diverse web servers.
 
 Setup an HTTP server on the system to publish the code in /dist via 80 port.
 
