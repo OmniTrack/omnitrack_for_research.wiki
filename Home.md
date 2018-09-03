@@ -14,6 +14,7 @@
 
 1. Misc
     - [[A guide to set up the Azure server|Setting-up-an-Azure-server]]
+    - [[Getting a Google Maps API Key|Generating-an-API-key-for-Google-Maps]]
 
 
 ## Platform Specification
