@@ -181,27 +181,11 @@ Here we provide a guide to setup **PM2**.
 
 ### Step 5 - Publish the Angular front-end
 
-
-- Using the latest release version (Recommended, a quick way):
+  Run the shell script in the repository directory: 
   
-    Run the shell script in the repository directory: 
-    ```sh
-    > sh _refresh-frontend-release.sh
-    ```
-
-- Building a source code:
-  1. Install Angular CLI
-  
-    ```sh
-    > sudo npm install -g @angular/cli
-    ```
-
-  2. Build the Angular frontend
-
-    ```sh
-    > ng build --aot --prod
-    ```
-    This process may take tens of minutes by hanging on 92% (UglyfyJsPlugin). While waiting for the completion, you can go through **Step 6** in advance to save your time.
+  ```sh
+  > sh _refresh-frontend-release.sh
+  ```
 
 **Your directory path to publish the frontend is _/home/YOUR_USERNAME/omnitrack_backend_server/dist/public_** 
 
