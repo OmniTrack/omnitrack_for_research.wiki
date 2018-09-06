@@ -19,12 +19,6 @@ If the console says **_Already up to date._** and nothing is downloaded, it mean
   > npm install
   ```
 
-  The console may say that you should fix the audits from the dependencies. If then, use the command:
-  
-  ```sh
-  > npm audit fix
-  ```
-
 #### 4. Rebuild the front-end web app
   Run the predefined script to rebuild the web app and restart the web server.
   
