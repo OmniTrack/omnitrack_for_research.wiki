@@ -11,7 +11,17 @@ To update your research kit to the latest version, first connect to the server w
   ```sh
   > git pull
   ```
-If the console says **_Already up to date._** and nothing is downloaded, it means that you are already running the latest version of the OmniTrack. Skip the rest of the steps.
+
+If the pull process fails with messages like 
+```
+error: Your local changes to the following files would be overwritten by merge:
+  package-lock.json
+```
+Then, checkout current repository and pull it again.
+```sh
+> git checkout .
+> git pull 
+```
 
 #### 3. Update dependencies
 
