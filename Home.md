@@ -8,8 +8,11 @@
     - [[Part 2: Configuring Firebase|Installation-Part-2:-Configuring-a-Firebase-Project]]
     - [[Part 3: Building a master version of the OmniTrack mobile app|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App]]
 
-1. Maintenance
+1. Conducting a Research
     - [[Starting New Experiment|Starting-New-Experiment]]
+    - [[Combining OmniTrack items with the External Survey Website|]]
+
+1. Maintenance
     - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
 
 1. Misc
