@@ -19,7 +19,7 @@
     <table>
       <tr>
         <th>RAM</th>
-        <td> >= 2Gb </td>
+        <td> >= 4Gb </td>
       </tr>
       <tr>
         <th>HDD/SSD</th>
