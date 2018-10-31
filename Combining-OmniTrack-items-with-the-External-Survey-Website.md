@@ -25,7 +25,7 @@ The redirection URL can be any arbitrary one, including a survey link of **Qualt
 
   When opening the survey webpage from the OmniTrack input screen, OmniTrack also sends _the item's metadata_ via [Query string](https://en.wikipedia.org/wiki/Query_string) appended to the _survey URL_. The metadata is also stored in the OmniTrack server and can be accessed in the researcher web. Many survey services support receiving Query string when accessing their survey page: For example, Qualtrics support such feature named the [Embedded Data](https://www.qualtrics.com/support/survey-platform/survey-module/survey-flow/standard-elements/embedded-data/). To display the Embedded data sent from OmniTrack in the Qualtrics answer list, you must define fields you will receive in Qualtrics settings.
 
-Here are list of metadata fields that an OmniTrack item may contain:
+Here are list of metadata fields that each OmniTrack item contains:
 
 |Field|Type|Description|
 |---|---|---|
