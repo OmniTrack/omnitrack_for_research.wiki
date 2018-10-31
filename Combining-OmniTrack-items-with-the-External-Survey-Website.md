@@ -35,7 +35,7 @@ Here are list of metadata fields that each OmniTrack item contains:
 |**screenAccessedAt**|`Long`|Always|The Unix timestamp when the input screen was opened.|
 |**reservedAt**|`Long`|When _pairedToReminder_ is `true`|The unix timestamp when the reminder was reserved to be fired.|
 |**actuallyFiredAt**|`Long`|When _pairedToReminder_ is `true`|The unix timestamp when the reminder was actually fired.|
-|**conditionType**|`String`<br>("sampling"\\|"alarm"\\|"interval")|When _pairedToReminder_ is `true`|The type of the reminder paired to the tracker.|
+|**conditionType**|`String`<br>("sampling"\\|<br>"alarm"\\|<br>"interval")|When _pairedToReminder_ is `true`|The type of the reminder paired to the tracker.|
 |**pivotDate**|`Date String`<br>(YYYY-MM-DD)|When _conditionType_ is `sampling`|The pivot date of the time window which the current reminder alert belongs to.|
 |**pingIndex**|`Integer`|When _conditionType_ is `sampling`|A **zero-based** index of the sampling alert within the time window.|
 
