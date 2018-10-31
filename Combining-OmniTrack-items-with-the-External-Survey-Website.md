@@ -27,7 +27,16 @@ The redirection URL can be any arbitrary one, including a survey link of **Qualt
 
 Here are list of metadata fields that each OmniTrack item contains:
 
-|Field|Type|Description|
-|---|---|---|
-|**itemId**|`String`|The ID of the corresponding OmniTrack item. Use this value to pair the survey answer with the OmniTrack item.|
-|**userId**|`String`|The ID of the OmniTrack user.|
+|Field|Type|Condition|Description|
+|---|---|---|---|
+|**itemId**|`String`|Always|The ID of the corresponding OmniTrack item. Use this value to pair the survey answer with the OmniTrack item.|
+|**userId**|`String`|Always|The ID of the OmniTrack user.|
+|**pairedToReminder**|`Boolean` ("true"\\|"false")|Always|Whether the item input screen was accessed via its tracker's reminder notification.|
+|**screenAccessedAt**|`Long`|Always|The Unix timestamp when the input screen was opened.|
+|**reservedAt**|`Long`|When _pairedToReminder_ is `true`|The unix timestamp when the reminder was reserved to be fired.|
+|**actuallyFiredAt**|`Long`|When _pairedToReminder_ is `true`|The unix timestamp when the reminder was actually fired.|
+|**conditionType**|`String`("sampling"\\|"alarm"\\|"interval")|When _pairedToReminder_ is `true`|The type of the reminder paired to the tracker.|
+|**pivotDate**|`Date String`(YYYY-MM-DD)|When _conditionType_ is `sampling`|The pivot date of the time window which the current reminder alert belongs to.|
+|**pingIndex**|`Integer`|When _conditionType_ is `sampling`|A **zero-based** index of the sampling alert within the time window.|
+
+
