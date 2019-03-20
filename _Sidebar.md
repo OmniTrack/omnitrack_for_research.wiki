@@ -9,7 +9,7 @@
 ##### Experiment guide
   - [[Designig the Tracking Scenario of Participants|Deciding-the-Tracking-Scenario-of-Participants]]
 
-##### Sytem Maintenance
+##### System Maintenance
   - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
 
 ##### Misc
