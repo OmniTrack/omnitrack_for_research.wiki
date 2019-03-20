@@ -6,7 +6,10 @@
   - [[Part 2: Configuring Firebase|Installation-Part-2:-Configuring-a-Firebase-Project]]
   - [[Part 3: Building a master app|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App]]
 
-##### Maintenance
+##### Experiment guide
+  - [[Designig the Tracking Scenario of Participants|Deciding-the-Tracking-Scenario-of-Participants]]
+
+##### Sytem Maintenance
   - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
 
 ##### Misc
