@@ -1,4 +1,4 @@
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/omnitrack_research_kit_logo.svg)
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_kit_logo.svg)
 
 ## Guides
 
