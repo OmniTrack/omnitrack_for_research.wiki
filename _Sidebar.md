@@ -7,7 +7,7 @@
   - [[Part 3: Building a master app|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App]]
 
 ##### Experiment guide
-  - [[Designig the Tracking Scenario of Participants|Deciding-the-Tracking-Scenario-of-Participants]]
+  - [[Deciding Tracking Scenarios|Deciding-Tracking-Scenarios]]
 
 ##### System Maintenance
   - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
