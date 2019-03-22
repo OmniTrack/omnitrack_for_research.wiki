@@ -10,8 +10,10 @@
 
 1. Conducting an Experiment
     - [[Starting New Experiment|Starting-New-Experiment]]
-    - [[Combining OmniTrack items with the External Survey Website|]]
     - [[Deciding Tracking Scenarios|Deciding-Tracking-Scenarios]]
+
+1. Conducting and Experiment - Advanced
+    - [[Combining OmniTrack items with the External Survey Website|]]
 
 1. Maintenance
     - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
