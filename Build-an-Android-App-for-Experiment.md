@@ -1,3 +1,5 @@
+Client apps are ones used by **study participants**. Unlike the master app, **client apps have unique package identities**, dedicated to the associated experiment. For example, if the same person participates in two experiments, he or she has *two distinct apps* on his or her smartphone. Most of the build configurations are similar to those of building the master app, but you need to setup some other features to build client apps.
+
 When you initialize the Android configuration on _Client Apps_ page, you can see the panels:
 
 # Build Configuration
