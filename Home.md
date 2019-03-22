@@ -11,7 +11,7 @@
 1. Conducting an Experiment
     - [[Starting New Experiment|Starting-New-Experiment]]
     - [[Combining OmniTrack items with the External Survey Website|]]
-    - [[Designing the Tracking Scenario of Participants|Deciding-the-Tracking-Scenario-of-Participants]]
+    - [[Deciding Tracking Scenarios|Deciding-Tracking-Scenarios]]
 
 1. Maintenance
     - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
