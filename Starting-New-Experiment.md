@@ -41,7 +41,3 @@ In the Experiment page, Go to **Client Apps**, and **Initialize** the platform y
   * A google-services.json file
 
   Both will be used for _Client app settings_ in the OmniTrack experiment.
-
-
-### Step 2-2. Follow the Guides for each platform you want to build:
-  - **Android**: [[Build an Android App for Experiment|Build-an-Android-App-for-Experiment]]
