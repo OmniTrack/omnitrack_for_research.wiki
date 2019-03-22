@@ -11,6 +11,7 @@
 1. Conducting an Experiment
     - [[Starting New Experiment|Starting-New-Experiment]]
     - [[Deciding Tracking Scenarios|Deciding-Tracking-Scenarios]]
+    - [[Building an Android Client for Experiment|Build-an-Android-App-for-Experiment]]
 
 1. Conducting and Experiment - Advanced
     - [[Combining OmniTrack items with the External Survey Website|]]
