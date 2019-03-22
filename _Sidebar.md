@@ -7,7 +7,9 @@
   - [[Part 3: Building a master app|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App]]
 
 ##### Experiment guide
-  - [[Deciding Tracking Scenarios|Deciding-Tracking-Scenarios]]
+  1. [[Starting New Experiment|Starting-New-Experiment]]
+  1. [[Deciding Tracking Scenarios|Deciding-Tracking-Scenarios]]
+  1. [[Building an Android Client for Experiment|Build-an-Android-App-for-Experiment]]
 
 ##### System Maintenance
   - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
@@ -16,8 +18,5 @@
   - [[A guide to set up the Azure server|Setting-up-an-Azure-server]]
   - [[Getting a Google Maps API Key|Generating-an-API-key-for-Google-Maps]]
 
----
-1. [[Starting New Experiment|Starting-New-Experiment]]
-    - [[Building an Android Client for Experiment|Build-an-Android-App-for-Experiment]]
 ---
 1. [[Sharing the platform with other researchers|Using-research-kit-with-other-researchers]]
