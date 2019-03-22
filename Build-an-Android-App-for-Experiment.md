@@ -2,30 +2,19 @@ Client apps are ones used by **study participants**. Unlike the master app, **cl
 
 When you initialize the Android configuration on _Client Apps_ page, you can see the panels:
 
-# Build Configuration
-
 <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/experiment_002.png">
 
-## Basic App Info
+## Step 1 - Configure Basic App Info
 
-- **App name**: The name displayed on the Android screen.
+- **App name**: You can override the name of the app displayed on an Android screen, instead of "OmniTrack."
 
-- **Package name**: 
+- **Package name**: Use **unique** package name dedicated for <u>this experiment</u>. One convention is to append an experiment-specific suffix to your master app's package.
 
-    The unique package name for your experiment app. **Insert the package name you set for the Firebase app**.
+  For example, if the master package name is **io.github.omnitrack.yhkim** and your package name could be **io.github.omnitrack.yhkim.ema**, with "ema" as an experiment-specific suffix.
 
-    The package name must follow below rules:
-    - It must have at least two segments (one or more dots).
-    - Each segment must start with a letter.
-    - All characters must be alphanumeric or an underscore [a-zA-Z0-9_].
+## Step 2 - Configure Functionality Locks
 
-
-- **Source code**:
-    
-    Configure the source code you will use to build an app. The default setting is configured to use the latest code in the _master_ branch of the official repository (https://github.com/muclipse/omnitrack_android).
-
-
-## Functionality Locks
+For client apps, you can disable partial features of the app to restrict unwanted flexibility of participants.
 
 - **Disable tracker creation** / **Disable trigger creation**
     
@@ -33,7 +22,7 @@ When you initialize the Android configuration on _Client Apps_ page, you can see
 
 - **Hide trigger list** / **Hide service list**
 
-    These settings hide corresponding tabs in the main screen of the app. 
+    These settings hide corresponding tabs in the main screen of the app. This feature is especially useful when your study does NOT involve any external services or triggers.  
 
     <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/client_build_config_lock_trigger_service_tab.jpg" width="400px">
 
@@ -44,51 +33,9 @@ When you initialize the Android configuration on _Client Apps_ page, you can see
     
     <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/client_build_config_show_tutorial.jpg" width="350px">
 
+## Step 3 - Registire a signing keystore file
+  You can use the alias same as one you've used for building a master app.
 
-## Android Build Settings
-
-- **google-services.json**
-
-    Upload the json file you downloaded from your **Firebase project** after you added a new Firebase App for this experiment.
-
-- **Keystore file**
-
-    To deploy the APK file to participants' Android devices, you should _sign_ the APK file  with your own keystore. The keystore file has (.jks) extension, and you can generate one on the keystore configuration panel by following the guide in [this step](https://github.com/OmniTrack/omnitrack_research_kit/wiki/Installation-Part-3%3A---Building-a-Master-Version-of-the-OmniTrack-App#step-4---configure-a-signing-keystore)).
-
-- **Keystore password** / **Keypair alias** / **Keypair password**
-  
-    Designate a key pair for signing this app.
-
-## Third-party service credentials
-
-Because the OmniTrack app makes use of other self-tracking services, you should insert your API key of these services if you want to integrate. If you do not set the API keys, such services will not be displayed in the app.
-
-One important API key you should add in most case is **Google Maps API key**, as the Location fields use a Google map view. You can get the Google Maps API key in their website (https://cloud.google.com/maps-platform).
-
----
-> When you are done with the settings, click **Start New Build** button to start build. The build process would take more than 15 minutes.
-
-
-# Registering the App Signature to Firebase app
-
-After you built your first app, go to **Server Settings** page.<br>
-
-1. On the **Certified Client Signatures** panel, you can find an entry with the **package name** of your experiment.<br>
-
-    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/experiment_003.png"><br>
-
-    **Copy the _Fingerprint_ string to the clipboard.**<br>
-
-
-1. In your Firebase project, go to **Project Settings** and find the app for this experiment.<br>
- There is a SHA certificate fingerprints_ section. Click **Add Fingerprint**.
-
-    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/experiment_004.png"><br><br>
-
-1. Paste the fingerprint copied in **1**, and save.
-
-   <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/experiment_005.png"><br><br>
-    
----
-
-To test the OmniTrack App is successfully connected to Firebase, install the app on your Android device and try signing in with Google. If it succeeds, the Firebase app is allowing your app to use the Google sign-in feature.
+## Step 4 - Register the Client App to Firebase Project
+  Because your experiment has a unique package name, you must register a new app for the firebase project.
+  Follow <a href="https://github.com/OmniTrack/omnitrack_research_kit/wiki/Installation-Part-3%3A---Building-a-Master-Version-of-the-OmniTrack-App#step-5---validate-the-keystore-information">Step 5 and Step 6 in the master app docs</a>.
