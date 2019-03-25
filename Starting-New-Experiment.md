@@ -1,43 +1,44 @@
 
-## Step 1 - Add a New OmniTrack Experiment
+## Step 1 - Adding a New OmniTrack Experiment
 
 To conduct new experiment, go to **Experiments** page and click **Add new experiment**.
  
-  <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/experiment_001.png">
+  <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/experiment_001.png"><br>
 
+## Step 2 - Experiment Dashboard
 
-## Step 2 - Managing Client Apps
+By clicking an experiment element in the list, you can enter the **Experiment Dashboard** page of the experiment.
 
-You can build a client application from server and deploy the download link to study participants.
+  <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/experiment_dashboard_first.png"><br>
 
-In the Experiment page, Go to **Client Apps**, and **Initialize** the platform you want to configure.
+On the left side, there is a sidebar navigation panel with links to subpages regarding the experiment. 
 
-### Step 2-1. Add an Experiment App Information to Firebase
+### Experiment
+This section covers features for **managing the progress of the experiment** or **on-site interventions**. This means that you don't have to visit these features before one or more participants join the experiment.
 
-#### Android:
-    
-1. On the _Project Overview_ page, Click **Add Firebase to your Android App**.<br>If you already have other apps, there is a **Add another app** button.
+  1. **Overview**: 
 
-    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_004.png"/><br><br>
+  1. **Captured Items**:
 
-1. On the _Register app_ step, configure **package name**.<br>Note the the package name is a **unique key** that the Android OS distinguishes the apps.
-<br>The convention is to **reverse the parts of the domain of an website of you or your affiliation**, and append the app-specific suffixes. For example, if your affiliation is _hcil.snu.ac.kr_ and your experiment nickname is the _patientEMA_, _**kr.ac.snu.hcil.omnitrack.patientema**_ would be reasonable unique package name.
-<br><br>Use the same package name for _client app settings_ in the corresponding OmniTrack experiment.
+  1. **Tracking Entity Status**:
 
-    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_005.png"/><br><br>
+  1. **Participants**:
 
-1. On the _Download config file_ step, click **Download google-services.json**. Keep the file on a safe place.<br>**You will need this file on the _Client app settings_ in the corresponding OmniTrack experiment**.
+  1. **Messaging**:
 
-    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_006.png"/><br><br>
-   
-    Ignore the description about putting the file in the Android source code directory.
+### Design
+This section covers features for **devising the experimental design**. 
 
-1. Skip step 3 and 4. The OmniTrack backend will handle this under the hood.
+  1. **Informed Consent**:
 
-    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_007.png"/><br><br>
+  1. **Groups**:
 
-> #### Wrap up: After you completed the above steps, you should keep two things:
-  * The package name
-  * A google-services.json file
+  1. **Invitations**:
 
-  Both will be used for _Client app settings_ in the OmniTrack experiment.
+  1. **Tracking Packages**:
+  
+### Settings
+
+  1. **Client Apps**:
+  
+  1. **Experiment Settings**:
