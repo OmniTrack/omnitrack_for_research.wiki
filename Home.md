@@ -10,7 +10,7 @@
 
 1. Conducting an Experiment
     - [[Starting New Experiment|Starting-New-Experiment]]
-    - [[Deciding Tracking Scenarios|Deciding-Tracking-Scenarios]]
+    - [[Configuring an Experiment|Configuring-an-Experiment]]
     - [[Building an Android Client for Experiment|Build-an-Android-App-for-Experiment]]
 
 1. Conducting and Experiment - Advanced
