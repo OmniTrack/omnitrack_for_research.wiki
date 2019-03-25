@@ -1,7 +1,7 @@
 Depending on the study design, you need to decide the participants' scenario of tracking. A typical scenario is where participants use a **predefined set** of trackers, triggers, and reminders. In other cases, **participants define their own trackers** on their own or in collaboration with other people. A scenario where a pair of a dietitian and a patient configure a tracker together to fit in the patient's lifestyle could be such case.
 
 <table>
-  <tr><td rowspan=2 colspan=2></td><td colspan=2><b>Will participants be partitioned into groups with different experience of tracking?</b></td></tr>
+  <tr><td rowspan=2 colspan=2 width=20%></td><td colspan=2><b>Will participants be partitioned into groups with different experience of tracking?</b></td></tr>
   <tr><td><b>Yes</b> (Multiple groups)</td><td><b>No</b> (No groups)</td></tr>
   <tr><td rowspan=2><b>Are participants to use predefined trackers?</b></td><td><b>Yes</b> (Participants are given predefined tracking entities to use)</td> 
   <td>
