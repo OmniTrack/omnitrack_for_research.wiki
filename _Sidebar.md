@@ -9,6 +9,7 @@
 ##### Experiment guide
   1. [[Starting New Experiment|Starting-New-Experiment]]
   1. [[Configuring an Experiment|Configuring-an-Experiment]]
+  1. [[Consenting Participants in App|Consenting-Participants-in-App]]
   1. [[Building an Android Client for Experiment|Build-an-Android-App-for-Experiment]]
 
 ##### System Maintenance
