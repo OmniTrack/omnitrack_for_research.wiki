@@ -11,8 +11,8 @@
 1. Conducting an Experiment
     - [[Starting New Experiment|Starting-New-Experiment]]
     - [[Configuring an Experiment|Configuring-an-Experiment]]
-    - [[Building an Android Client for Experiment|Build-an-Android-App-for-Experiment]]
     - [[Configuring In-app Consents|Configuring-In-app-Consents]]
+    - [[Building an Android Client for Experiment|Build-an-Android-App-for-Experiment]]
 
 1. Conducting and Experiment - Advanced
     - [[Combining OmniTrack items with the External Survey Website|]]
