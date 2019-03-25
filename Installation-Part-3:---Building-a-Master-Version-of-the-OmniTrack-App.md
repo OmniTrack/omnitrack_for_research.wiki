@@ -146,4 +146,5 @@ You can directly download the installation file, or copy a shortened URL to shar
 #### Do NOT share the master version of the OmniTrack app to study participants. When you conduct an experiment, you will build the experiment-specific version of the OmniTrack app and deploy it to your study participants.
 ---
 
+# Next Step
 > Now you are done with the installation. Refer to [[Starting New Experiment|Starting-New-Experiment]] to start your first experiment with OmniTrack!
