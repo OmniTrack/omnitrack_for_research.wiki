@@ -39,3 +39,7 @@ For client apps, you can disable partial features of the app to restrict unwante
 ## Step 4 - Register the Client App to Firebase Project
   Because your experiment has a unique package name, you must register a new app for the firebase project.
   Follow <a href="https://github.com/OmniTrack/omnitrack_research_kit/wiki/Installation-Part-3%3A---Building-a-Master-Version-of-the-OmniTrack-App#step-5---validate-the-keystore-information">Step 5 and Step 6 in the master app docs</a>.
+
+  - **App Version:** The version of the app. In used the official repository in Github, this version would be exactly the same as the one defined in version.properties of the app source code (https://github.com/muclipse/omnitrack_android/blob/master/version.properties).
+
+  - **Click to Publish:** The app does not be released unless you publish it by clicking this button. After new release is published, the participants who have been using the older version of the app will receive an update notification dialog in the application. 
