@@ -5,8 +5,8 @@ In OmniTrack, experiments can be designed by using two components: **participant
 To devise your experimental design, check these questions:
 
 1. **Are participants to use predefined trackers?**
-    - **Yes (Participants are given predefined tracking entities to use)**: Define tracking packages.
-    - **No (Participants are free to customize or create their own tracking entities)**: Skip defining tracking packages.
+    - **Yes (Participants are given predefined tracking entities to use)**: <br>🡒 Define tracking packages.
+    - **No (Participants are free to customize or create their own tracking entities)**: <br>🡒 Skip defining tracking packages.
 
 1. **Will participants be partitioned into groups with different experience of tracking?**
     - **Yes (Multiple groups):** Define multiple groups.
