@@ -17,6 +17,8 @@ For your OmniTrack server, you configure a Firebase project which is semanticall
 
 To make your client apps independent each other (i.e., let the client device recognize them as different apps if installed on the same device), you need multiple **Firebase Apps** (blue rectangles), each of which has a **unique package name**, defined in the Firebase project. 
 
+However, because Firebase apps in the Firebase project are managed under the hood programmatically, you don't need to care about it.
+
 ### Initial Configuration of Firebase Project
 
 1. Create new Firebase project at https://console.firebase.google.com
