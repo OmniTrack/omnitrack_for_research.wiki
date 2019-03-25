@@ -32,16 +32,42 @@ To devise your experimental design, check these questions:
 </table>
 -->
 
+
+***
+
+
 # Defining Tracking Packages
 
 > Skip this step if you do not need predefined tracking entities.
 
-If you want to define the tracking schema and associated triggers or reminders beforehand, you must use **Tracking Packages**, JSON schematics for trackers, triggers, and reminders. When a new participant joins the experiment, a designated tracking package populates the entities defined in it into the participant's account.
+If you want to define the tracking schema and associated triggers or reminders beforehand, you must use **Tracking Packages**, JSON schematics of a set of trackers, triggers, and reminders. For instance, a package for an experience sampling study may contain a tracker and an EMA reminder assigned to it. When a new participant joins the experiment, a designated tracking package populates the entities defined in it into the participant's account.
 
+Because tracking packages are pure OmniTrack entities, you can use the **master app** for designing and testing the tracking experience. From the master app, the entities can be exported as a tracking package into the experiment.
+
+### Exporting a Tracking Package from the Master App
+
+
+
+***
 
 # Configuring Participant Groups
 
+Participants can be partitioned into groups the experiment. Each group may hold one tracking package that will be populated into the group members' accounts when they first join the experiment. 
 
+**Note that a participant cannot switch into another group without dropping and rejoining the experiment.**
+
+In the **Groups** page, you can manage the group list of the experiment. By default, a default group is already defined when creating an experiment:
+
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/groups/experiment_group_list.png)
+
+By clicking **Add New Group** button, you can add a new group by name and tracking package:
+
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/groups/experiment_group_new.png)
+
+Group names and assigned tracking packages can be changed anytime. **Note that the change of assigned tracking package is applied to future participants.**
+
+
+***
 
 # Configuring Invitations
 
