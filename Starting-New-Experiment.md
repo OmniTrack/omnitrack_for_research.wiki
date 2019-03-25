@@ -16,29 +16,11 @@ On the left side, there is a sidebar navigation panel with links to subpages reg
 ### Experiment
 This section covers features for **managing the progress of the experiment** or **on-site interventions**. This means that you don't have to visit these features before one or more participants join the experiment.
 
-  1. **Overview**: 
-
-  1. **Captured Items**:
-
-  1. **Tracking Entity Status**:
-
-  1. **Participants**:
-
-  1. **Messaging**:
-
 ### Design
 This section covers features for **devising the experimental design**. 
-
-  1. **Informed Consent**:
-
-  1. **Groups**:
-
-  1. **Invitations**:
-
-  1. **Tracking Packages**:
-  
 ### Settings
 
-  1. **Client Apps**:
+  1. **Client Apps**: You can build and download client apps that will be used by study participants. For detailed guide to build a client app, see [[Build an Android App for Experiment|Build-an-Android-App-for-Experiment]].
   
-  1. **Experiment Settings**:
+
+  1. **Experiment Settings**: You can manage basic settings for the experiment, such as changing the name of the experiment, setting a finish date, or deleting the experiment. 
