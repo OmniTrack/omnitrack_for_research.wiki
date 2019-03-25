@@ -14,7 +14,7 @@
     - [[Configuring In-app Consents|Configuring-In-app-Consents]]
     - [[Building an Android Client for Experiment|Build-an-Android-App-for-Experiment]]
 
-1. Conducting and Experiment - Advanced
+1. Configuring an Experiment - Advanced
     - [[Combining OmniTrack items with the External Survey Website|]]
 
 1. Maintenance
