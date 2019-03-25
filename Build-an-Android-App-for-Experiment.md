@@ -47,3 +47,5 @@ After the build process finishes, you can see the client information on the _Cli
   - **App Version:** The version of the app. In used the official repository in Github, this version would be exactly the same as the one defined in version.properties of the app source code (https://github.com/muclipse/omnitrack_android/blob/master/version.properties).
 
   - **Click to Publish:** The app does not be released unless you publish it by clicking this button. After new release is published, the participants who have been using the older version of the app will receive an update notification dialog in the application. 
+
+Publish the application and send a link to participants.
