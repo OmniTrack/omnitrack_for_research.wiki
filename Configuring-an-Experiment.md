@@ -71,4 +71,4 @@ Group names and assigned tracking packages can be changed anytime. **Note that t
 
 # Configuring Invitations
 
-Invitations are entry points to an experiment, plus groups. 
+Invitations are **entry points** for study participants to an experiment, plus groups. Each invitation is <u>paired with a group</u> and has a **unique access code**.
