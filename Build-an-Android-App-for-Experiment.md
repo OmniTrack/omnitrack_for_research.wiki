@@ -48,4 +48,6 @@ After the build process finishes, you can see the client information on the _Cli
 
   - **Click to Publish:** The app does not be released unless you publish it by clicking this button. After new release is published, the participants who have been using the older version of the app will receive an update notification dialog in the application. 
 
+## Now you are ready to deploy the client app!
+
 Publish the application and send a link to participants.
