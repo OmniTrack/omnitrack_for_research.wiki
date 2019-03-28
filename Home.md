@@ -9,7 +9,7 @@
     - [[Part 3: Building a master version of the OmniTrack mobile app|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App]]
 
 1. Conducting an Experiment
-    - [[Starting New Experiment|Starting-New-Experiment]]
+    - [[Starting a New Experiment|Starting-a-New-Experiment]]
     - [[Configuring an Experiment|Configuring-an-Experiment]]
     - [[Configuring In-app Consents|Configuring-In-app-Consents]]
     - [[Building an Android Client for Experiment|Build-an-Android-App-for-Experiment]]
