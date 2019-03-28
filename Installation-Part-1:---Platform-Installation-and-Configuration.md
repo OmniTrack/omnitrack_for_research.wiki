@@ -46,7 +46,7 @@
 
 **2-1. MongoDB** - Install the latest version of MongoDB community edition.
 
-  * If you are using the GUI version of OS, visit [here](https://www.mongodb.com/download-center#community).
+  * If you are using the GUI version of OS, visit [here](https://www.mongodb.com/download-center#community) and choose **3.6.xx**.
   * Ubuntu : [Using Apt-get](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/#install-mongodb-community-edition)
 
       Installing MongoDB 3.6 on Ubuntu >=16.04 (Works on 18.x)
