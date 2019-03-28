@@ -59,6 +59,8 @@ Because tracking packages are pure OmniTrack entities, you can use the **master 
 
 5. In the dialog, choose **From Instant Share** and **insert the 4 digits** displayed on your master app screen. 
 
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/tracking_package/export_tracking_package_add.jpg)
+
 6. Click **Load** and **Add Tracking Package** to complete the creation process.
 
 ***
