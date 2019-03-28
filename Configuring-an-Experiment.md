@@ -46,7 +46,20 @@ Because tracking packages are pure OmniTrack entities, you can use the **master 
 
 ### Exporting a Tracking Package from the Master App
 
+1. In a master app, click a hambergur menu button at the top-left corner of the home screen.
+1. Click **Export Tracking Package**.
 
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/tracking_package/export_tracking_package_button.jpg)
+
+3. Select trackers, triggers, and reminders to export. You can select multiple entities at once. Click **Export** and choose **Instant Share to Research Kit**.
+
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/tracking_package/export_tracking_package.jpg)
+
+4. In experiment dashboard, go to **Tracking Packages** page and click **Add New Tracking Package**.
+
+5. In the dialog, choose **From Instant Share** and **insert the 4 digits** displayed on your master app screen. 
+
+6. Click **Load** and **Add Tracking Package** to complete the creation process.
 
 ***
 
