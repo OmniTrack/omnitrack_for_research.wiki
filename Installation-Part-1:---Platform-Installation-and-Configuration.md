@@ -47,6 +47,8 @@
 **2-1. MongoDB** - Install the latest version of MongoDB community edition.
 
   * If you are using the GUI version of OS, visit [here](https://www.mongodb.com/download-center#community) and choose **3.6.xx**.
+    If you are using Windows, create a directory C:\data\db.    
+
   * Ubuntu : [Using Apt-get](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/#install-mongodb-community-edition)
 
       Installing MongoDB 3.6 on Ubuntu >=16.04 (Works on 18.x)
@@ -78,7 +80,7 @@
       * [Ubuntu](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
         
         ```sh
-        > curl -sL https://deb.nodesource.com/setup_8.11.4 | sudo -E bash -
+        > curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
         > sudo apt-get install -y nodejs
         ```
         Make sure you are using the latest version of NPM (Node Package Manager)
