@@ -50,4 +50,4 @@ After the build process finishes, you can see the client information on the _Cli
 
 ## Now you are ready to deploy the client app!
 
-Publish the application and send a link to participants.
+Publish the application and send a link to participants. Also, don't forget to send an invitation code to them.
