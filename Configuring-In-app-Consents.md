@@ -24,3 +24,11 @@ Click **Define Questionnaires** on the *Preliminary Questionnaires* panel.
 Preliminary questionnaire is defined in JSON and it builds a form by [JsonForm](https://github.com/jsonform/jsonform) library. You can refer [JsonFrom Playground](https://jsonform.github.io/jsonform/playground/index.html) to learn what kinds of input forms can be configured. 
 
 The answer is stored in the participant's account.
+
+In client app, participants go through up to these three steps after the initial sign in.
+
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/consent/experiment_consent_process.jpg)
+
+1. First, an invitation code is required.
+1. If informed consent is configured, consent approval is asked.
+1. If preliminary questionnaire is configured, the questionnaire form is asked.
