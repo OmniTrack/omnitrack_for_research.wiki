@@ -71,7 +71,7 @@ Participants can be partitioned into groups the experiment. Each group may hold 
 
 **Note that a participant cannot switch into another group without dropping and rejoining the experiment.**
 
-In the **Groups** page, you can manage the group list of the experiment. By default, a default group is already defined when creating an experiment:
+In **Groups** page, you can manage the group list of the experiment. By default, a default group is already defined when creating an experiment:
 
 ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/groups/experiment_group_list.png)
 
@@ -87,3 +87,21 @@ Group names and assigned tracking packages can be changed anytime. **Note that t
 # Configuring Invitations
 
 Invitations are **entry points** for study participants to an experiment, plus groups. Each invitation is <u>paired with a group</u> and has a **unique access code**.
+
+There are two ways of connecting invitees to groups:
+- Assign invitees to specific group.
+- Assign invitees to randomly selected group.
+
+For example, if you experiment has two groups (A, B) defined, you can configure invitations by either of two options:
+- Make two invitations each of which assigns invitees to group A and B, respectively.
+- Use one intivation that randomly assigns invitees to either of the groups.
+
+To create new invitation, click **Add new invitation** in **Invitations** page.
+
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/invitation/experiment_invitation_new_dialog.png)
+
+**Invitation Code** is what participants should insert when they first sign in the client app. You can designate specific code or generate random string by leaving the form blank.
+
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/invitation/experiment_invitation_list.png)
+
+In the invitation list, you can copy the code and share it with associated participants.
