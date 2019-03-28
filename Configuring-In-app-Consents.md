@@ -25,6 +25,8 @@ Preliminary questionnaire is defined in JSON and it builds a form by [JsonForm](
 
 The answer is stored in the participant's account.
 
+***
+
 In client app, participants go through up to these three steps after the initial sign in.
 
 ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/consent/experiment_consent_process.jpg)
