@@ -3,7 +3,7 @@
 
 [[Home]]
 
-[[What is OmniTrack Research Kit?|What-is-OmniTrack-Research-Kit%3F]]
+[[What is OmniTrack Research Kit?|What-is-OmniTrack-Research-Kit?]]
 
 ##### Installation guide
   - [[Part 0: Introduction|Installation-Guide-Part-0:-Introduction]]
