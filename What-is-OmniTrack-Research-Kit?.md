@@ -1,0 +1,1 @@
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_flow.png)
