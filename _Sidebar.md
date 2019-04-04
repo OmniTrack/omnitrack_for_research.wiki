@@ -1,7 +1,7 @@
 
 #### Documentation
 
-[[Home|/]]
+[[Home]]
 
 ##### Installation guide
   - [[Part 0: Introduction|Installation-Guide-Part-0:-Introduction]]
