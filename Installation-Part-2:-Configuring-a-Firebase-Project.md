@@ -4,22 +4,11 @@
 
 Therefore, to allow your OmniTrack server to communicate with Firebase, you must **configure your own Firebase project** and make a connection with your OmniTrack server.
 
-
-### Relationship between Firebase and OmniTrack Research Server
-
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/omnitrack_research_structure.png"/>
-
-With a single instance of the OmniTrack platform, you can conduct an arbitrary number of experiments simultaneously (purple rectangles)
-
-For each experiment, you build an independent study app tailored to a single experiment (orange rectangles).
-
-For your OmniTrack platform, you should configure a Firebase project and connect it to your platform. 
-
 ### Initial Configuration of Firebase Project
 
 1. Create new Firebase project at https://console.firebase.google.com
 
-1. Go the the **Authentication** menu, and click **Set up sign-in method**.
+1. Go to the **Authentication** menu, and click **Set up sign-in method**.
 
     <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_001.png"/><br><br>
 
