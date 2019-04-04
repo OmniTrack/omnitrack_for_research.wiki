@@ -8,7 +8,7 @@ When you initialize the Android configuration on _Study Apps_ page, you can see 
 
 - **App name**: You can override the name of the app displayed on an Android screen, instead of "OmniTrack."
 
-- **Package name**: Use **unique** package name dedicated for <u>this experiment</u>. One convention is to append an experiment-specific suffix to your master app's package.
+- **Package name**: Use **unique** package name dedicated for **the current experiment**. One convention is to append an experiment-specific suffix to your master app's package.
 
   For example, if the master package name is **io.github.omnitrack.yhkim** and your package name could be **io.github.omnitrack.yhkim.ema**, with "ema" as an experiment-specific suffix.
 
