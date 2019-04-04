@@ -10,7 +10,7 @@
   1. [[Starting a New Experiment|Starting-a-New-Experiment]]
   1. [[Configuring an Experiment|Configuring-an-Experiment]]
   1. [[Configuring In-app Consents|Configuring-In-app-Consents]]
-  1. [[Building an Android Client for Experiment|Build-an-Android-App-for-Experiment]]
+  1. [[Building an Android App for a Study|Build-an-Android-App-for-a-Study]]
 
 ##### System Maintenance
   - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
