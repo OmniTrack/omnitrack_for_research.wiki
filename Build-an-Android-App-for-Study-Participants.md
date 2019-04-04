@@ -1,6 +1,6 @@
-Client apps are ones used by **study participants**. Unlike the master app, **client apps have unique package identities**, dedicated to the associated experiment. For example, if the same person participates in two experiments, he or she has *two distinct apps* on his or her smartphone. Most of the build configurations are similar to those of building the master app, but you need to configure some other features to build client apps.
+**Study apps** are clients used by **study participants**. Unlike the master app, **Study apps have unique package identities**, dedicated to the associated experiment. For example, if the same person participates in two experiments, he or she has *two distinct apps* on his or her smartphone. Most of the build configurations are similar to those of building the master app, but you need to configure some other features to build study apps.
 
-When you initialize the Android configuration on _Client Apps_ page, you can see the panels:
+When you initialize the Android configuration on _Study Apps_ page, you can see the panels:
 
 <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/experiment_002_cropped.jpg">
 
@@ -14,7 +14,7 @@ When you initialize the Android configuration on _Client Apps_ page, you can see
 
 ## Step 2 - Configure Functionality Locks
 
-For client apps, you can disable partial features of the app to restrict unwanted flexibility of participants.
+For study apps, you can disable partial features of the app to restrict unwanted flexibility of participants.
 
 - **Disable tracker creation** / **Disable trigger creation**
     
@@ -36,7 +36,7 @@ For client apps, you can disable partial features of the app to restrict unwante
 ## Step 3 - Register a signing keystore file
   You can use the alias same as the one you've used for building a master app.
 
-## Step 4 - Build a client app
+## Step 4 - Build a study app
   It takes about 5~10 minutes depending on the performance of the server machine.
 
 
@@ -44,10 +44,10 @@ After the build process finishes, you can see the client information on the _Cli
 
 <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/experiment_apps.png"/><br><br> 
 
-  - **App Version:** The version of the app. In used the official repository in Github, this version would be exactly the same as the one defined in version.properties of the app source code (https://github.com/muclipse/omnitrack_android/blob/master/version.properties).
+  - **App Version:** The version of the app. If you use the official Github repository, this version would be exactly the same as the one defined in version.properties of the app source code (https://github.com/muclipse/omnitrack_android/blob/master/version.properties).
 
   - **Click to Publish:** The app does not be released unless you publish it by clicking this button. After new release is published, the participants who have been using the older version of the app will receive an update notification dialog in the application. 
 
-## Now you are ready to deploy the client app!
+## Now you are ready to deploy the study app!
 
 Publish the application and send a link to participants. Also, don't forget to send an invitation code to them.
