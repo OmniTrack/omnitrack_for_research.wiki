@@ -10,19 +10,22 @@ Once you installed the research kit, **you can conduct multiple experiments** on
 
 For each experiment, the research kit yields (builds) an independent client app which is based on the OmniTrack mobile code, tailored to the experiment's configuration.
 
+
 ### Technical Architecture 
 
 <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_services.png"/>
 
-The OmniTrack Research Kit runs upon three independently-running OS-level services, which are functionally depending on each other. In this guide, you will learn how to configure these three services and keep running on your server machine.
+The OmniTrack Research Kit runs upon three persistent OS-level services, which are functionally depending on each other. In this guide, you will learn how to configure these three services and keep running on your server machine.
 
 #### A. The MongoDB database
-  MongoDB is a JSON-based, non-relational database. All the data needed to manage the research platform (e.g., experiments, participants, app users, and self-tracking data) are stored in MongoDB installed in the server machine.
+  MongoDB is a JSON-based, non-relational database. All the data needed to manage the research platform (e.g., experiments, participants, app users, and self-tracking data) are stored in MongoDB running on the server machine.
 
-#### B. An API back-end server
+#### B. OmniTrack backend server
+  The backend server is a Node.js application that manages the database (A) through REST API. By default, we use [[PM2|http://pm2.keymetrics.io/]] to make the server persistent.
 
+#### C. Research dashboard
+  Research dashboard is [[Angular|https://angular.io/]]-based web application that provides functionalities regarding the study. Most of the activities of researchers are done on the research dashboard.
 
-#### C. A Front-end web server
 
 
 
