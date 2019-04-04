@@ -1,4 +1,4 @@
-Using the Research Kit web, you can build and use your own OmniTrack app, connected to your server.
+Using the research dashboard, you can build and use your own OmniTrack app, connected to your server.
 
 This is the master version of OmniTrack, where the full functionalities are unlocked, and exclusive to researchers.
 
