@@ -1,5 +1,7 @@
 ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_kit_logo.svg)
 
+**[[What is OmniTrack Research Kit?|What-is-OmniTrack-Research-Kit?]]**
+
 ## Guides
 
 1. Installation guide
