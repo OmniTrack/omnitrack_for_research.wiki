@@ -29,16 +29,16 @@ Then, checkout current repository and pull it again.
   > npm install
   ```
 
-#### 4. Reload the front-end web app
-  Run the predefined script to download the latest release of the front-end code.
+#### 4. Reload the frontend code
+  Run the predefined script to download the latest release of the frontend code.
   
   ```sh
   > sh _refresh-frontend-release.sh
   ```
 
-#### 5. Refresh the API server
+#### 5. Refresh the backend server
 
-  Run the NPM command to rebuild the API server code and restart the service.
+  Run the NPM command to rebuild the backend server code and restart the service.
 
   - **PM2** (default in our guide):
     ```sh
