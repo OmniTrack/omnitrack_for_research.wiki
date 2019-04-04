@@ -1,20 +1,21 @@
+## What is a master app?
+
 Using the research dashboard, you can build and use your own OmniTrack app, connected to your server.
 
-This is the master version of OmniTrack, where the full functionalities are unlocked, and exclusive to researchers.
+This is the **master version** of OmniTrack, where the full functionalities are unlocked, and exclusive to researchers. We call this a **master app** hereinafter.
 
-with the master version of the OmniTrack app, you can do the following things:
+with the master app, you can do the following things:
 
   1. You can use every feature in OmniTrack.
-  2. You can participate in an arbitrary experiment with an invitation code for debugging purpose.
-  3. You can export the tracking entities designed in the app as a template, and use it for the experiment design to deploy the same tracking entities to the study participants. 
+  1. You can export the tracking components designed with the master app, and use them to define _tracking plans_ to be deployed to the study participants. 
 
 ## Step 1 - Go to server settings
 
-After signing in the Research website, go to **Settings** on the top navigation bar.
+After signing in the research dashboard, go to **Settings** on the top navigation bar.
   
 <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/building-master/building-master-001.png"/><br><br>
 
-## Step 2 - Initialize the Android Build Config
+## Step 2 - Initialize the Android build config
 
   On the _Unlocked OmnitTrack Apps_ panel, click **Initialize** to initialize a new build config for Android.
 
@@ -147,4 +148,4 @@ You can directly download the installation file, or copy a shortened URL to shar
 ---
 
 # Next Step
-> Now you are done with the installation. Refer to [[Starting New Experiment|Starting-New-Experiment]] to start your first experiment with OmniTrack!
+> Now you are done with the installation. Refer to [[Starting a New Experiment|Starting-a-New-Experiment]] to start your first experiment with OmniTrack!
