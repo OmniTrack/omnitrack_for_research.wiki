@@ -28,14 +28,6 @@ The OmniTrack Research Kit runs upon three persistent OS-level services, which a
 
 
 
-
-## Researcher's Flow to Conduct a Study
-
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_flow.png)
-
-
-
-
 ---
 Now, follow the list of guides step by step to configure your own OmniTrack platform.
 
