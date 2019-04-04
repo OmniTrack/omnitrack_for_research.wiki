@@ -20,7 +20,7 @@ This section covers features for **managing the progress of the experiment** or 
 This section covers features for **devising the experimental design**. 
 ### Settings
 
-  1. **Client Apps**: You can build and download client apps that will be used by study participants. For detailed guide to build a client app, see [[Build an Android App for Experiment|Build-an-Android-App-for-Experiment]].
+  1. **Study Apps**: You can build and download study apps that will be used by study participants. For a detailed guide to building a study app, see [[Build an Android App for a Study|Build-an-Android-App-for-a-Study]].
   
 
   1. **Experiment Settings**: You can manage basic settings for the experiment, such as changing the name of the experiment, setting a finish date, or deleting the experiment. 
