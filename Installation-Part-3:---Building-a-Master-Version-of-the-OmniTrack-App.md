@@ -33,13 +33,13 @@ After signing in the research dashboard, go to **Settings** on the top navigatio
 
   The default value is **io.github.omnitrack.[YOUR_EMAIL_ID]**. You can change this.
 
-#### Note that the master application is on a higher level than the experiments in your server. You should maintain only one package name for the master app on your server, and Do not put the experiment-specific suffix on the package name.
+#### Note that the master app is on a higher level than the experiments in your server. You should maintain only one package name for the master app on your server, and Do not put the experiment-specific suffix on the package name.
 
 
 ## Step 4 - Configure a Signing Keystore
 
   To deploy the APK file to participants' Android devices, you should _sign_ the APK file with your own keystore. 
-The keystore file usually has (.jks) extension, and **you can use a single keystore file in signing multiple apps**.
+The keystore file usually has (.jks) extension and **you can use a single keystore file in signing multiple apps**.
 
   <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/keystore_structure.png"/>
 
@@ -144,7 +144,7 @@ After the build process finishes, you can see the client information on the _Cli
 
 You can directly download the installation file, or copy a shortened URL to share it to you or colleagues.
 
-#### Do NOT share the master version of the OmniTrack app to study participants. When you conduct an experiment, you will build the experiment-specific version of the OmniTrack app and deploy it to your study participants.
+#### Do NOT share a master app to study participants. When you conduct an experiment, you will build the experiment-specific version of the OmniTrack app and deploy it to your study participants.
 ---
 
 # Next Step
