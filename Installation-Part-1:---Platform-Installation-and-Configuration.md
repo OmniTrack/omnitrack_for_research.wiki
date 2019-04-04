@@ -181,7 +181,7 @@ Here we provide a guide to setup **PM2**.
 ---
 
 
-### Step 5 - Run the frontend web server
+## Step 5 - Run the frontend web server
 
   Run the shell script in the repository directory: 
   
