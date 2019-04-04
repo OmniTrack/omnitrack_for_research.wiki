@@ -109,9 +109,9 @@
 
 ---
 
-## Step 3 - Setup a backend server and web frontend
+## Step 3 - Setup the OmniTrack backend and frontend web server
 
-#### 3-1. Clone _The OmniTrack backend server_ source code.
+#### 3-1. Clone the source code into your server machine.
 
   ```sh
   > cd ~/
@@ -125,7 +125,7 @@
 > sh ./_setup-ubuntu.sh
 ```
 
-To use a server-side build feature of the research platform, setup an **Android SDK** on the server.
+To build mobile apps with the research dashboard, setup an **Android SDK** on the server.
 
   ```sh
   > sh ./_setup-android-sdk-ubuntu.sh
@@ -146,11 +146,11 @@ To use a server-side build feature of the research platform, setup an **Android 
 
 ---
 
-## Step 4 - Run the API server
+## Step 4 - Run the OmniTrack backend server
 
-Along with the frontend Angular, you should keep the API backend server running. (e.g., automatically restart when the machine is rebooted.)
+Along with the frontend web server, you should keep the backend server running. (e.g., automatically restart when the machine is rebooted.)
 
-The backend API server is a Node.js app built with [Express.js](http://expressjs.com/), which officially provides several ways (Forever.js, PM2, and SystemD) to keep the server alive.
+The backend server is a Node.js app built with [Express.js](http://expressjs.com/), which officially provides several ways (Forever.js, PM2, and SystemD) to keep the server alive.
 
 Here we provide a guide to setup **PM2**.
 
@@ -181,7 +181,7 @@ Here we provide a guide to setup **PM2**.
 ---
 
 
-### Step 5 - Publish the Angular front-end
+### Step 5 - Run the frontend web server
 
   Run the shell script in the repository directory: 
   
