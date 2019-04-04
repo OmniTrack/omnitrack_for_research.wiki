@@ -9,15 +9,11 @@ Therefore, to allow your OmniTrack server to communicate with Firebase, you must
 
 <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/omnitrack_research_structure.png"/>
 
-On your OmniTrack backend server, you can conduct an arbitrary number of experiments simultaneously (purple rectangles)
+With a single instance of the OmniTrack platform, you can conduct an arbitrary number of experiments simultaneously (purple rectangles)
 
-For each experiment, you build an independent OmniTrack client app tailored to a single experiment (orange rectangles).
+For each experiment, you build an independent study app tailored to a single experiment (orange rectangles).
 
-For your OmniTrack server, you configure a Firebase project which is semantically paired to your server. 
-
-To make your client apps independent each other (i.e., let the client device recognize them as different apps if installed on the same device), you need multiple **Firebase Apps** (blue rectangles), each of which has a **unique package name**, defined in the Firebase project. 
-
-However, because Firebase apps in the Firebase project are managed under the hood programmatically, you don't need to care about it.
+For your OmniTrack platform, you should configure a Firebase project and connect it to your platform. 
 
 ### Initial Configuration of Firebase Project
 
