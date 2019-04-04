@@ -1,5 +1,8 @@
 
 #### Documentation
+
+[[Home:|]]
+
 ##### Installation guide
   - [[Part 0: Introduction|Installation-Guide-Part-0:-Introduction]]
   - [[Part 1: Platform Installation|Installation-Part-1:---Platform-Installation-and-Configuration]]
