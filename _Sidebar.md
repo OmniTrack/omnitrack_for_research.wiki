@@ -3,7 +3,7 @@
 
 [[Home]]
 
-[[What is OmniTrack Research Kit?|What-is-OmniTrack-Research-Kit?]]
+[[Researcher's Flow of Conducting a Study|Researcher's-Flow-of-Conducting-a-Study]]
 
 ##### Installation guide
   - [[Part 0: Introduction|Installation-Guide-Part-0:-Introduction]]
