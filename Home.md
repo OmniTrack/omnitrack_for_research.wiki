@@ -1,7 +1,18 @@
 ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_kit_logo.svg)
 
+***
 
-[[Researcher's Flow of Conducting a Study|Researcher's-Flow-of-Conducting-a-Study]]
+## Overview
+
+OmniTrack Research Kit is a research platform that enables researchers to conduct _in-situ_ data collection studies without programming. 
+
+The following diagram shows simplified flows starting from the installation of the platform to the deployment of a study app to study participants:
+
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_flow.png)
+
+The columns indicate where the interactions occur. The blue rectangles indicate the interactions of **administrator**, who holds the master privilege on handling the server machine. The green rectangles indicate the interactions of **experimenters**, who conduct studies using OmniTrack Research Kit.
+
+***
 
 ## Guides
 
