@@ -10,9 +10,10 @@ Note the vocabulary we use throughout this documentation:
 
 * **Platform dependencies**:
 
+
 ## Step 1 - Prepare a server machine with a public IP 
 
-  OmniTrack backend server is tested on Windows, Mac OS, and Ubuntu. But we recommend using **Ubuntu** as a live server OS.
+  **※OmniTrack backend server can run on various operating systems including Windows, MacOS, and Ubuntu Linux. If you  are not debugging the server, you probably choose Ubuntu Linux. Therefore, the rest of this page assumes that you are using Ubuntu.**
 
   * As a server machine, there are several choices you can choose:
 
@@ -56,51 +57,46 @@ Note the vocabulary we use throughout this documentation:
 
 ## Step 2 - Install platform dependencies on the server
 
-**2-1. MongoDB** - Install the latest version of MongoDB community edition.
-
+**2-1. MongoDB** - Install the latest version of MongoDB community edition ([Snippet from the official guide](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/#install-mongodb-community-edition)).
+<!--
   * If you are using the GUI version of OS, visit [here](https://www.mongodb.com/download-center#community) and choose **3.6.xx**.
     If you are using Windows, create a directory C:\data\db.    
+-->
 
-  * Ubuntu : [Using Apt-get](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/#install-mongodb-community-edition)
-
-      Installing MongoDB 3.6 on Ubuntu >=16.04 (Works on 18.x)
+  Installing MongoDB 3.6 on Ubuntu >=16.04 (Works on 18.x) 
        
-      ```sh
-      > sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 2930ADAE8CAF5059EE73BB4B58712A2291FA4AD5
-      > echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu xenial/mongodb-org/3.6 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.6.list
-      > sudo apt-get update
-      > sudo apt-get install -y mongodb-org
-      ```
+  ```sh
+  > sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 2930ADAE8CAF5059EE73BB4B58712A2291FA4AD5
+  > echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu xenial/mongodb-org/3.6 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.6.list
+  > sudo apt-get update
+  > sudo apt-get install -y mongodb-org
+  ```
      
-      Then, run MongoDB service:
-      ```sh
-      > sudo service mongod start
-      ```
+  Then, run MongoDB service:
+  ```sh
+  > sudo service mongod start
+  ```
 
-      Also, register MongoDB to restart on reboot:
-      ```sh
-      > sudo systemctl start mongod
-      ```
+  Also, register MongoDB to restart on reboot:
+  ```sh
+  > sudo systemctl start mongod
+  ```
+
+<!--  * MacOS : [Using Homebrew](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/) -->
 
 
-  * MacOS : [Using Homebrew](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/) 
-
-
-**2-2. Node.js** - Install Node.js.
-  * If you are using the GUI version of OS, visit [here](https://nodejs.org/en/download/).
-    * Recommended way: use a package manager.
-      * [Ubuntu](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
+**2-2. Node.js** - Install Node.js ([Snippet from the official guide](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions))
         
-        ```sh
-        > curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
-        > sudo apt-get install -y nodejs
-        ```
-        Make sure you are using the latest version of NPM (Node Package Manager)
-        ```sh
-        > sudo npm i -g npm
-        ```
-
-      * [MacOS](https://nodejs.org/en/download/package-manager/#macos) 
+  ```sh
+  > curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
+  > sudo apt-get install -y nodejs
+  ```
+  Make sure you are using the latest version of NPM (Node Package Manager)
+  ```sh
+  > sudo npm i -g npm
+  ```
+<!--
+  * [MacOS](https://nodejs.org/en/download/package-manager/#macos) 
 
         ```sh
         > brew install node
@@ -118,20 +114,24 @@ Note the vocabulary we use throughout this documentation:
 **2-4. (Windows / MacOS only) Java Development Kit (JDK)**
 
   [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-
+-->
 ---
 
 ## Step 3 - Setup the OmniTrack backend and frontend web server
 
-#### 3-1. Clone the source code into your server machine.
-
+#### 3-1. Go to home directory.
   ```sh
   > cd ~/
+  ```
+
+#### 3-2. Clone the source code into your server machine.
+
+  ```sh
   > git clone https://github.com/muclipse/omnitrack_backend_server
   > cd omnitrack_backend_server
   ```
 
-#### 3-2. (Ubuntu only) Run setup in the repository directory
+#### 3-3. Run setup in the repository directory.
 
 ```sh
 > sh ./_setup-ubuntu.sh
@@ -151,8 +151,8 @@ To build mobile apps with the research dashboard, setup an **Android SDK** on th
   > source ~/.bashrc
   ```
 
-#### 3-3. Install Node dependencies
-```console
+#### 3-4. Install Node dependencies.
+```sh
 > npm install
 ```
 
@@ -193,7 +193,7 @@ Here we provide a guide to setup **PM2**.
 ---
 
 
-## Step 5 - Run the frontend web server
+## Step 5 - Run the frontend web server for research dashboard
 
   Run the shell script in the repository directory: 
   
@@ -207,11 +207,10 @@ This is a set of pure HTML, CSS, and Javascript file which can be published via 
 
 Setup an HTTP server on the system to publish the code in /dist via 80 port.
 
-One recommended server solution is **Apache** - 
-[A tutorial for installing and configuring Apache on Ubuntu](https://tutorials.ubuntu.com/tutorial/install-and-configure-apache#0)
+Our official way is using **Apache**. 
 
-**(Ubuntu)**
-Install Apache2:
+### Installing Apache2 on Ubuntu ([Snippets from the official guide](https://tutorials.ubuntu.com/tutorial/install-and-configure-apache#0))
+
 ```sh
   > sudo apt-get update
   > sudo apt-get install apache2
@@ -260,6 +259,7 @@ Reload apache2 to apply changes:
 > sudo a2enmod rewrite && sudo a2enmod proxy && sudo a2enmod proxy_http
 > service apache2 reload
 ```
+
 
 ---
 ### Next: [[Part 2: Configuring Firebase|Installation-Part-2:-Configuring-a-Firebase-Project]]
