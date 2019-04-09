@@ -1,3 +1,15 @@
+## Grocery
+
+Note the vocabulary we use throughout this documentation:
+
+* **Server machine**:
+
+* **Terminal**: 
+
+* **OS (Operating System)**: 
+
+* **Platform dependencies**:
+
 ## Step 1 - Prepare a server machine with a public IP 
 
   OmniTrack backend server is tested on Windows, Mac OS, and Ubuntu. But we recommend using **Ubuntu** as a live server OS.
