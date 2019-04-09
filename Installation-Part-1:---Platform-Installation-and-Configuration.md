@@ -59,7 +59,7 @@ Note the vocabulary we use throughout this documentation:
 
 ---
 
-The rest of the steps assume that you are on the terminal that handles the server machine. Each line starting with **>** indicates the line of command you have to type in and press the enter key. Note that you don't type >.
+The rest of the steps assume that you are on the terminal that handles the server machine. Each line starting with **>** indicates the line of command you have to type in and press the enter key. Note that you don't type '>'.
 
 ```sh
 > command arg1 arg2 arg3... [press enter]
