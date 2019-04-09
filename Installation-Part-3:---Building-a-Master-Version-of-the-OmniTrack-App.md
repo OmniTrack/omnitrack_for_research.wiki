@@ -1,3 +1,9 @@
+This page covers the undimmed parts of the flow.
+
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_flow_master_app.png)
+
+
+
 ## What is a master app?
 
 Using the research dashboard, you can build and use your own OmniTrack app, connected to your server.
