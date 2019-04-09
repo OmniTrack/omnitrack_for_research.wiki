@@ -9,19 +9,19 @@ Note the vocabulary we use throughout this documentation:
 
 * **Server machine**: A server is a software program that receives requests and respond to callers properly. For consistency, the term **server machine** is used to indicate a computing system (whether it is a virtual machine or a physical computer) where you install the OmniTrack backend server and which is persistently running with network connection.
 
-* **Terminal (Command-line)**: a terminal is a text-based interface that allows to interact with system-level commands without GUI. Because the server machine is likely to exist remotly, you would mostly handle the server machine through a terminal emulator on your work computer. If your work computer is Windows, you can use [**putty**](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) or [**PowerShell**](https://docs.microsoft.com/en-us/powershell/scripting/getting-started/getting-started-with-windows-powershell?view=powershell-6). On MacOS, you can use a **Terminal** app, which is installed by default in _Applications/utilities_. You can access your server machine via [**SSH**](https://en.wikipedia.org/wiki/Secure_Shell) in terminal.
+* **Terminal (Command-line)**: a terminal is a text-based interface that allows to interact with system-level commands without GUI. Because the server machine is likely to exist remotely, you would mostly handle the server machine through a terminal emulator on your work computer. If your work computer is Windows, you can use [**putty**](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) or [**PowerShell**](https://docs.microsoft.com/en-us/powershell/scripting/getting-started/getting-started-with-windows-powershell?view=powershell-6). On MacOS, you can use the **Terminal** app, which is installed by default in _Applications/utilities_. You can access your server machine via [**SSH**](https://en.wikipedia.org/wiki/Secure_Shell) in terminal.
 
 
-* **OS (Operating System)**: OS is a system software what you interact to install and use other programs. Windows, MacOS, Linux, iOS, Android are all operating systems.
+* **OS (Operating System)**: OS is a system software what you interact with to install and use other programs. Windows, MacOS, Linux, iOS, Android are all operating systems.
 
 
 ## Step 1 - Prepare a server machine with a public IP 
 
-  **※OmniTrack backend server can run on various operating systems including Windows, MacOS, and Ubuntu Linux. If you  are not debugging the server, you probably choose Ubuntu Linux. Therefore, the rest of this page assumes that you are using Ubuntu.**
+  **※The OmniTrack backend server can run on various operating systems including Windows, MacOS, and Ubuntu Linux. If you are not debugging the server, you should probably choose Ubuntu Linux. Therefore, the rest of this page assumes that you are using Ubuntu.**
 
   * As a server machine, there are several choices you can choose:
 
-    **Option 1: Use your own facility (desktop or server computer) connected to the internet**<br>You can run the server on your own computer or one provided by your institute. However, make sure that you can keep the machine turning on 24/7, and the machine has a publicly available IP address. 
+    **Option 1: Use your own facility (desktop or server computer) connected to the internet**<br>You can run the server on your own computer or one provided by your institute. However, make sure that you can keep the machine turned on 24/7, and the machine has a publicly available IP address. 
    
     **Option 2: Use a commercial cloud computing platform**<br>You can use commercial cloud computing platforms which provide a server instance that can be accessed remotely. 
     
@@ -59,7 +59,7 @@ Note the vocabulary we use throughout this documentation:
 
 ---
 
-The rest of the steps assume that you are on the terminal that handles the server machine. Each line starting with **>** indicates the line of command you have to type in and press the enter key. Note that you don't type '>'.
+The rest of the steps assume that you are on the terminal that handles the server machine. Each line starting with **>** indicates a line of command you have to type in and press the enter key. Note that you don't type '>'.
 
 ```sh
 > command arg1 arg2 arg3... [press enter]
@@ -76,7 +76,7 @@ Replace [YOUR_USERNAME] and [SERVER_IP]. Do not include the brackets. For exampl
 > ssh yhkim@123.45.67.8
 ```
 
-Then the terminal will prompt you the password for the server. Type in the password and press the enter key (Mostly, you don't receive feedback on the password typing).
+Then the terminal will prompt you for the password for the server. Type in the password and press the enter key (Mostly, you don't receive feedback on the password typing).
 
 
 ---
