@@ -1,6 +1,6 @@
 This page covers the undimmed parts of the flow.
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_flow_master_app.png)
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_flow_build_master_app.png)
 
 
 
