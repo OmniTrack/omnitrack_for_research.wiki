@@ -10,11 +10,11 @@ The following diagram shows simplified flows starting from the installation of t
 
 ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_flow.png)
 
-The columns indicate where the interactions occur. The blue rectangles indicate the interactions of **administrator**, who holds the master privilege on handling the server machine. The green rectangles indicate the interactions of **experimenters**, who conduct studies using OmniTrack Research Kit.
+The columns indicate where the interactions occur. The blue rectangles indicate the interactions of **administrator**, who holds the master privilege on handling the server machine. The green rectangles indicate the interactions of **experimenters**, who conduct studies using the OmniTrack Research Kit.
 
 OmniTrack Research Kit was designed to minimize the role of experimenters regarding low-level tasks such as accessing Terminal for some programming work. Also, the role of the administrator was also minimized that the installation process can be done for less than 1~2 hours from scratch.
 
-Once the platform was installed, experimenters can do every task regarding conducting a study on a web-based research dashboard and the master app (the researcher's version of OmniTrack app). Experimenters can even deploy Android apps for their study without compiling the source code on their local computer.
+Once the platform is installed, experimenters can do every task regarding conducting a study on a web-based research dashboard and the master app (the researcher's version of OmniTrack app). Experimenters can even deploy Android apps for their study without compiling the source code on their local computer.
 
 
 ***
