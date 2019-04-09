@@ -1,3 +1,8 @@
+This page covers the following parts of the flow.
+
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_flow_platform.png)
+
+
 ## Grocery
 
 Note the vocabulary we use throughout this documentation:
