@@ -66,6 +66,18 @@ The rest of the steps assume that you are on the terminal that handles the serve
 > command arg1 arg2 arg3... [press enter]
 ```
 
+To connect to your server machine via SSH, use this command in a terminal on your work computer:
+
+```sh
+> ssh [YOUR_USERNAME]@[SERVER_IP]
+```
+Replace [YOUR_USERNAME] and [SERVER_IP]. Do not include the brackets. For example:
+```sh
+> ssh yhkim@123.45.67.8
+```
+
+Then the terminal will prompt you the password for the server. Type in the password and press the enter key (Mostly, you don't receive feedback on the password typing).
+
 
 ---
 
