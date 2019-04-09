@@ -1,3 +1,8 @@
+This page covers the undimmed parts of the flow.
+
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_flow_installation_wizard.png)
+
+
 ## Step 1 - Configure a Firebase Project
 
 **Firebase** is an application back-end platform service by Google. The OmniTrack Research Kit makes use of Firebase under the hood, regarding the participants' **authentication**(sign in) via Gmail account, and **cloud messaging**.
