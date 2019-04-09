@@ -35,8 +35,8 @@
     
     | Usage | Port |
     | ----- | ---- |
-    | API Backend (Node.js) | 3000 |
-    | Frontend Web (Angular) | 80 is used by default, but you can use any arbitrary port if you cannot get approval to open the port 80. |
+    | OmniTrack backend server (Node.js) | 3000 |
+    | Research dashboard (Angular) | 80 is used by default, but you can use any arbitrary port if you cannot get approval to open the port 80. |
   
   * (Optional) We strongly recommend encrypting the communication using **_HTTPS_**, because your server will receive critical credential information of researchers and study participants. <br>There are popular services that provide free HTTPS certificate, such as LetsEncrypt ([https://letsencrypt.org/](https://letsencrypt.org/)).
 
