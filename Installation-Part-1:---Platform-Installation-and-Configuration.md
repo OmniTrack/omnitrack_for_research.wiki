@@ -7,9 +7,10 @@ This page covers the undimmed parts of the flow.
 
 Note the vocabulary we use throughout this documentation:
 
-* **Server machine**: 
+* **Server machine**: A server is a software program that receives requests and respond to callers properly. For consistency, the term **server machine** is used to indicate a computing system (whether it is a virtual machine or a physical computer) where you install the OmniTrack backend server and which is persistently running with network connection.
 
-* **Terminal**: 
+* **Terminal (Command-line)**: a terminal is a text-based interface that allows to interact with system-level commands without GUI. Because the server machine is likely to exist remotly, you would mostly handle the server machine through a terminal emulator on your work computer. If your work computer is Windows, you can use [**putty**](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) or [**PowerShell**](https://docs.microsoft.com/en-us/powershell/scripting/getting-started/getting-started-with-windows-powershell?view=powershell-6). On MacOS, you can use a **Terminal** app, which is served by default in the utility folder. You can access your server machine via [**SSH**](https://en.wikipedia.org/wiki/Secure_Shell) in terminal.
+
 
 * **OS (Operating System)**: OS is a system software what you interact to install and use other programs. Windows, MacOS, Linux, iOS, Android are all operating systems.
 
@@ -30,22 +31,22 @@ Note the vocabulary we use throughout this documentation:
       1. Google Cloud Platform (https://cloud.google.com/compute/)
       1. DigitalOcean (https://www.digitalocean.com) 
 
-  * Recommended system specification
+    * Recommended system specification
     
-    <table>
-      <tr>
-        <th>RAM</th>
-        <td> >= 4Gb </td>
-      </tr>
-      <tr>
-        <th>HDD/SSD</th>
-        <td> >= 20Gb </td>
-      </tr>
-      <tr>
-        <th>OS</th>
-        <td> >= Ubuntu Linux 14.08 LTS </td>
-      </tr>
-    </table>
+      <table>
+        <tr>
+          <th>RAM</th>
+          <td> >= 4Gb </td>
+        </tr>
+        <tr>
+          <th>HDD/SSD</th>
+          <td> >= 20Gb </td>
+        </tr>
+        <tr>
+          <th>OS</th>
+          <td> >= Ubuntu Linux 14.08 LTS </td>
+        </tr>
+      </table>
 
   * Make sure the ports are permitted to be accessed from outside:
     
@@ -55,6 +56,16 @@ Note the vocabulary we use throughout this documentation:
     | Research dashboard (Angular) | 80 is used by default, but you can use any arbitrary port if you cannot get approval to open the port 80. |
   
   * (Optional) We strongly recommend encrypting the communication using **_HTTPS_**, because your server will receive critical credential information of researchers and study participants. <br>There are popular services that provide free HTTPS certificate, such as LetsEncrypt ([https://letsencrypt.org/](https://letsencrypt.org/)).
+
+---
+
+The rest of the steps assume that you are on the terminal that handles the server machine. Each line starting with **>** indicates the line of command you have to type in and press the enter key. Note that you don't type >.
+
+```sh
+> command arg1 arg2 arg3... [press enter]
+> command arg1 arg2 arg3... [press enter]
+```
+
 
 ---
 
