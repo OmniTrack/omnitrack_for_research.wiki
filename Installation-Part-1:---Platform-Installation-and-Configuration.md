@@ -2,13 +2,11 @@
 
 Note the vocabulary we use throughout this documentation:
 
-* **Server machine**:
+* **Server machine**: 
 
 * **Terminal**: 
 
-* **OS (Operating System)**: 
-
-* **Platform dependencies**:
+* **OS (Operating System)**: OS is a system software what you interact to install and use other programs. Windows, MacOS, Linux, iOS, Android are all operating systems.
 
 
 ## Step 1 - Prepare a server machine with a public IP 
