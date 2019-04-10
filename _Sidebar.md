@@ -17,6 +17,7 @@
 
 ##### OmniTrack App Specification
   - [[Trackers: Customizing Data Format and Input UIs|trackers:-Customizing-Data-Format-and-Input-UIs]]
+    - [[List of Supported Tracker Field Types|List-of-Supported-Tracker-Field-Types]]
 
 ##### System Maintenance
   - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
