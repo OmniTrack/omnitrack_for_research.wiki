@@ -1,8 +1,9 @@
-To update your research kit to the latest version, first connect to the server with SSH.
+To update your research kit to the latest version, first connect to the server machine with SSH.
 
-#### 1. Go to the directory of the research backend
+#### 1. Go to the directory root.
   
   ```sh
+  > cd ~/
   > cd omnitrack_backend_server
   ```
 
