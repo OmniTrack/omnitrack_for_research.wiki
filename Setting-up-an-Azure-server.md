@@ -2,7 +2,7 @@ This page describes a step-by-step guide to setup a cloud server on **Microsoft 
 
 1. Create a developer account in https://azure.microsoft.com (You can use the existing hotmail or outlook.com account)
 ---
-2. On a **dashboard** page, click a **Create resources** button.
+2. On a **dashboard** page, click the **Create resources** button.
     <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/azure-001.png"/>
 ---
 3. Select **Compute**, and Choose **Ubuntu Server**.
@@ -14,7 +14,7 @@ This page describes a step-by-step guide to setup a cloud server on **Microsoft 
     
     - For **Username**, the username will be used as the Ubuntu account name. You will use the username when you connect the server via SSH.
 
-    - For **Authentication type**, choose **Password** to conveniently access to the server console via username and password. If you already have a SSH public key or prefer to use it, setup the SSH public key.    
+    - For **Authentication type**, choose **Password** to conveniently access the server console via username and password. If you already have a SSH public key or prefer to use it, set up the SSH public key.    
 
     - Be careful when choosing **Location**. This is the location where your server will physically exist, and it affects the network speed if users are far away. Choose the nearest one to your study participants pool.
 
@@ -24,10 +24,10 @@ This page describes a step-by-step guide to setup a cloud server on **Microsoft 
 ---
 5. Choose VM size.
 
-    Remember to minimum requirement of the OmniTrack backend server: RAM >= 2Gb.
+    Remember the minimum requirement of the OmniTrack backend server: RAM >= 2Gb.
     Because Azure is a cloud computing platform, you can change the performance of server afterwards.
     
-    We recommend to start with a high performance machine with >=4Gb RAM, and downsize it after you finish the installation and build process, if your budget is not affordable to maintain it.
+    We recommend starting with a high performance machine with >=4Gb RAM, and downsize it after you finish the installation and build process if your budget is not affordable to maintain it.
 
     <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/azure-004.png"/>
 
@@ -48,7 +48,7 @@ This page describes a step-by-step guide to setup a cloud server on **Microsoft 
 
     We will configure the **Network security group** to open port 80 and 3000 for OmniTrack.
 
-    Set the group setting **Advanced**, and click **Network security group**.
+    Set the group setting to **Advanced**, and click **Network security group**.
         
     <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/azure-005.png"/>
 
@@ -59,7 +59,7 @@ This page describes a step-by-step guide to setup a cloud server on **Microsoft 
 
 
 
-    <br>Switch to **Basic** mode on _Add inbound security rule_ panel.
+    <br>Switch to **Basic** mode on the _Add inbound security rule_ panel.
 
     <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/azure-007.png"/>
 
@@ -82,16 +82,16 @@ This page describes a step-by-step guide to setup a cloud server on **Microsoft 
     
 9. Connect to the server via SSH
 
-    Using an arbitrary SSH application to connect the server you created.
+    Use an arbitrary SSH application to connect the server you created.
     
     <table>
       <tr><th>IP Address</th><td>The __public IP address__ in Section 8</td></tr>
       <tr><th>Username</th><td>The username you configured in Section 4</td></tr>
-      <tr><th>Password or Public key</th><td>The password or SSH public key you configured in Serction 4</td></tr>
+      <tr><th>Password or Public key</th><td>The password or SSH public key you configured in Section 4</td></tr>
     </table> 
    
-    - **Windows**: use a built-in **PowerShell**.
-    - **Mac OS**: use a built-in **Terminal** app.
+    - **Windows**: use the built-in **PowerShell**.
+    - **Mac OS**: use the built-in **Terminal** app.
 
         On terminal, use **ssh [username]@[address]** command to connect to the server:
         ```sh
