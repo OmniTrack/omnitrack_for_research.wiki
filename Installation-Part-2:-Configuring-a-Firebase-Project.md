@@ -50,6 +50,18 @@ If everything was successful, you will see this screen:
 
 Follow and complete the steps on the server initialization panel.
 
+1. **Register super-users.**
+  You can register e-mail addresses of whom will be administrators of the research dashboard, before they sign up. The system will automatically give super-user privileges to researcher accounts with the registered e-mails.
+
+    These are what super-users can do:
+    1. Approve or reject non-super-user researcher accounts.
+    1. Build and manage master apps (covered in the next step).
+    1. Explorer mobile app error logs.
+    
+    **Super-user researchers cannot see or access to the experiments that they are not participating in.**
+
+    **Note that you must register your e-mail account to use the research dashboard.**
+
 On the panel, you should use the JSON file you downloaded from the Firebase Admin SDK settings.
 
 ---
