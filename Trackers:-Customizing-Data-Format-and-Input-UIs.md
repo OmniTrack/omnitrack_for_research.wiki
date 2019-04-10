@@ -22,4 +22,15 @@ There are 9 types of fields in terms of data type and they can be configured to 
 For detailed description of the supported fields, refer to [[List of Supported Tracker Field Types|List-of-Supported-Tracker-Field-Types]].
 
 ### Policy on the On-the-go Modification of Fields
-During the data collection process, fields in a tracker can be modified, removed, or added at any time, regardless of the existence of dataset. Because the field values are 
+During the data collection process, fields in a tracker can be edited, removed, or added at any time, regardless of the existence of dataset. 
+
+When fields in a tracker were modified, the previous tracker items *do not affected in terms of their raw data*. However, the way how they are displayed in item lists follows the latest schema of the tracker.
+
+#### When properties in a field were modified:
+Values of the modified field are reformatted according to the property configuration. Note that the reformatting is reversible because raw values are not affected by the property modification.
+
+#### When a field was removed:
+Values of the removed field are not displayed to the user.
+
+#### When a new field was added:
+For previous items, values of the newly-added field are displayed as *empty*.
