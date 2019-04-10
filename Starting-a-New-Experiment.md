@@ -1,7 +1,7 @@
 
 ## Step 1 - Adding a New OmniTrack Experiment
 
-To conduct new experiment, go to **Experiments** page and click **Add new experiment**.
+To conduct a new experiment, go to **Experiments** page and click **Create new Experiment**.
  
   <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/experiment_001.png"><br>
 
