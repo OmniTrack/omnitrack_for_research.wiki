@@ -8,7 +8,7 @@ To devise your experimental design, check these questions:
     - **Yes (Participants are given predefined tracking components to use)**: <br>🡒 Define tracking plans.
     - **No (Participants are free to customize or create their own trackers)**: <br>🡒 Skip defining tracking plans.
 
-1. **Will participants be partitioned into groups with different experience of tracking?**
+1. **Will participants be partitioned into groups with different experiences of tracking?**
     - **Yes (Multiple groups):** Define multiple groups.
     - **No (No groups):** Use a default group.
 
@@ -46,7 +46,7 @@ Because tracking plans consist of pure OmniTrack components, you can use the **m
 
 ### Exporting a Tracking Plan from the Master App
 
-1. In a master app, click a hambergur menu button at the top-left corner of the home screen.
+1. In the master app, click the hamburger menu button at the top-left corner of the home screen.
 1. Click **Export a Tracking Plan**.
 
 ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/tracking_package/export_tracking_package_button.jpg)
@@ -55,7 +55,7 @@ Because tracking plans consist of pure OmniTrack components, you can use the **m
 
 ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/tracking_package/export_tracking_package.jpg)
 
-4. In experiment dashboard, go to **Tracking Plans** page and click **Add New Tracking Plan**.
+4. In the experiment dashboard, go to the **Tracking Plans** page and click **Add New Tracking Plan**.
 
 5. In the dialog, choose **From Instant Share** and **insert the 4 digits** displayed on your master app screen. 
 
@@ -86,7 +86,7 @@ Group names and assigned tracking plans can be changed anytime. **Note that the 
 
 # Configuring Invitations
 
-Invitations are **entry points** for study participants to an experiment, plus groups. Each invitation is <u>paired with a group</u> and has a **unique access code**.
+Invitations are **entry points** for study participants to an experiment, plus groups. Each invitation is <u>paired with a group</u> and has a **unique access code**. <!-- Each participant in the group should receive the same access code.--> 
 
 There are two ways of connecting invitees to groups:
 - Assign invitees to specific group.
@@ -94,13 +94,13 @@ There are two ways of connecting invitees to groups:
 
 For example, if you experiment has two groups (A, B) defined, you can configure invitations by either of two options:
 - Make two invitations each of which assigns invitees to group A and B, respectively.
-- Use one intivation that randomly assigns invitees to either of the groups.
+- Use one invitation that randomly assigns invitees to either of the groups.
 
-To create new invitation, click **Add new invitation** in **Invitations** page.
+To create a new invitation, click **Add new invitation** in the **Invitations** page.
 
 ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/invitation/experiment_invitation_new_dialog.png)
 
-**Invitation Code** is what participants should insert when they first sign in the client app. You can designate specific code or generate random string by leaving the form blank.
+The **Invitation Code** is what participants should insert when they first sign in the client app. You can designate a specific code or generate a random string by leaving the form blank.
 
 ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/invitation/experiment_invitation_list.png)
 
