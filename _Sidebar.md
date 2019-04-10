@@ -15,6 +15,9 @@
   1. [[Configuring In-app Consents|Configuring-In-app-Consents]]
   1. [[Building an Android App for Study Participants|Build-an-Android-App-for-Study-Participants]]
 
+##### OmniTrack App Specification
+  - [[Trackers: Customizing Data Format and Input UIs|trackers:-Customizing-Data-Format-and-Input-UIs]]
+
 ##### System Maintenance
   - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
 
