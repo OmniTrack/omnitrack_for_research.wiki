@@ -62,7 +62,14 @@ Follow and complete the steps on the server initialization panel.
 
     **Note that you must register your e-mail account to use the research dashboard.**
 
-On the panel, you should use the JSON file you downloaded from the Firebase Admin SDK settings.
+
+1. **Set JWT secret.**
+  JWT secret is an arbitrary text that is used to securely generated private keys in the authorization process. Insert any arbitrary text you want to use.
+
+1. **Register Firebase admin certificate.**
+  Register the JSON file you downloaded from the Firebase Admin SDK settings.
+
+After completing the installation wizard, sign up the research dashboard with the e-mail you registered as a super-user, and sign in.
 
 ---
 
