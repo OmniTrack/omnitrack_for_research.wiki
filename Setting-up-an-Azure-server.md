@@ -100,4 +100,3 @@ This page describes a step-by-step guide to setup a cloud server on **Microsoft 
 ---
 
 ### Now you are done with Azure!
-Go Back to [[The installation guide|Installation-Guide]] to proceed installation.
