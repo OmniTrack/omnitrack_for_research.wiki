@@ -42,7 +42,7 @@ To devise your experimental design, check these questions:
 
 If you want to define the tracking schema and associated triggers or reminders beforehand, you must use **Tracking plans**, JSON documents defining a set of trackers, triggers, and reminders. For instance, a plan for an experience sampling study may consist of a tracker and an EMA reminder assigned to it. When a new participant joins the experiment, a designated tracking plan populates the components defined in it into the participant's account.
 
-Because tracking plans consist of pure OmniTrack components, you can use the **master app** for designing and testing the tracking experience. From the master app, you can select specific components and export them as a tracking plan into the experiment.
+Tracking plans can be exported from the master app: After you use the **master app** for designing and testing the tracking experience, you can select specific components and export them as a tracking plan into the experiment.
 
 ### Exporting a Tracking Plan from the Master App
 
@@ -66,6 +66,8 @@ Because tracking plans consist of pure OmniTrack components, you can use the **m
 ***
 
 # Configuring Participant Groups
+
+> Use the default group if you do not need multiple participant groups.
 
 Participants can be partitioned into groups the experiment. Each group may hold one tracking plan that will be populated into the group members' accounts when they first join the experiment. 
 
