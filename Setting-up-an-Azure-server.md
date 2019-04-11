@@ -99,4 +99,4 @@ This page describes a step-by-step guide to setup a cloud server on **Microsoft 
         ```
 ---
 
-### Now you are done with Azure!
+### Now your Azure server machine is ready!
