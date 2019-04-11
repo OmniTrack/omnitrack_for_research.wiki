@@ -18,7 +18,14 @@ Receives long open-ended text answer.
 Receives a numeric input. The value is handled as _BigDecimal_ so it can represent almost infinite range of real number.
 
 #### Properties
-TBA
+| Property | Description |
+|:------------|:-------------------|
+| **Unit position** | None \| Front \| Rear. Defines the positions of the unit text relative to the digits.|
+| **Unit text** | The name of the unit.|
+| **Pluralize unit** | If turned on, the unit text is pluralized based on the [evo-inflector](https://github.com/atteo/evo-inflector) library. For example, if the unit text is *step*, it will be displayed as 'step' or 'steps' depending on the value. |
+| **Show commas** | Defines whether to put commas for every 3 digits. |
+| **Show fractional part** | Defines whether the value is treated as an integer or a decimal. |
+| **Inc/dec unit** | Designates the amount of increase and decrease in the value when pressed the arrow buttons. |
 
 #### Supported Widgets
 * Single-line number form with inc/dec arrow buttons
