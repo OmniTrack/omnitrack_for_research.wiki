@@ -36,7 +36,7 @@ For study apps, you can disable partial features of the app to restrict unwanted
 ## Step 3 - Register a signing keystore file
   You can use the same alias as the one you've used for building a master app. 
 
-  Refer to *Step 4* in [[the master app build guide|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App#step-4---configure-a-signing-keystore]].
+  Refer to **Step 4** in [[the master app build guide|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App#step-4---configure-a-signing-keystore]].
 
 ## Step 4 - Build a study app
   It takes about 5~10 minutes depending on the performance of the server machine.
