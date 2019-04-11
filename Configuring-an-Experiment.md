@@ -86,11 +86,11 @@ Group names and assigned tracking plans can be changed anytime. **Note that the 
 
 # Configuring Invitations
 
-Invitations are **entry points** for study participants to an experiment, plus groups. Each invitation is <u>paired with a group</u> and has a **unique access code**. <!-- Each participant in the group should receive the same access code.--> 
+Invitations are **entry points** for study participants to an experiment, plus groups. Each invitation has a **unique access code** that is required to activate the participant account in app. <!-- Each participant in the group should receive the same access code.--> 
 
 There are two ways of connecting invitees to groups:
-- Assign invitees to specific group.
-- Assign invitees to randomly selected group.
+- Assign invitees to a specific group.
+- Assign invitees to a randomly selected group.
 
 For example, if you experiment has two groups (A, B) defined, you can configure invitations by either of two options:
 - Make two invitations each of which assigns invitees to group A and B, respectively.
