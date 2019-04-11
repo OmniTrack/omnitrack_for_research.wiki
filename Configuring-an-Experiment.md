@@ -49,7 +49,7 @@ Tracking plans can be exported from the master app: After you use the **master a
 1. In the master app, click the hamburger menu button at the top-left corner of the home screen.
 1. Click **Export a Tracking Plan**.
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/tracking_plan/export_tracking_plan_button.jpg)
+<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/tracking_plan/export_tracking_plan_button.jpg" width=80%>
 
 3. Select trackers, triggers, and reminders to export. You can select multiple components at once. Click **Export** and choose **Instant Share to Research Kit**.
 
