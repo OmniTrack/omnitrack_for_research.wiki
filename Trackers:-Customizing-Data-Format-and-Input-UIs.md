@@ -10,8 +10,9 @@
 
 In the OmniTrack app, a user can manage multiple trackers at once, producing multiple data tables semantically.
 
-
 ## Fields
+
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/amination/anim_app_tracker_field_composition.gif)
 
 **Field** is a construct of data schema, which stands for one variable and populates an input widget. A combination of fields forms the schema of the tracker and the structure of the input page.
 
