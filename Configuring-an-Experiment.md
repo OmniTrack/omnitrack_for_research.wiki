@@ -49,7 +49,7 @@ Tracking plans can be exported from the master app: After you use the **master a
 1. In the master app, click the hamburger menu button at the top-left corner of the home screen.
 1. Click **Export a Tracking Plan**.
 
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/tracking_plan/export_tracking_plan_button.jpg" width=80%>
+<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/tracking_plan/export_tracking_plan_button.jpg" width=80%><br>
 
 3. Select trackers, triggers, and reminders to export. You can select multiple components at once. Click **Export** and choose **Instant Share to Research Kit**.
 
@@ -69,7 +69,7 @@ Tracking plans can be exported from the master app: After you use the **master a
 
 > Use the default group if you do not need multiple participant groups.
 
-Participants can be partitioned into groups the experiment. Each group may hold one tracking plan that will be populated into the group members' accounts when they first join the experiment. 
+Participants can be partitioned into groups in the experiment. Each group may hold one tracking plan that will be populated into the group members' accounts when they first join the experiment. 
 
 **Note that a participant cannot switch into another group without dropping and rejoining the experiment.**
 
