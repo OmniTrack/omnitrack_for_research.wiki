@@ -33,4 +33,4 @@ Values of the modified field are reformatted according to the property configura
 Values of the removed field are not displayed to the user.
 
 #### When a new field was added:
-For previous items, values of the newly-added field are displayed as *empty*.
+For previous items, values of the newly-added field are displayed as *empty*. Note that adding a new field with the same name as the field that had been removed before will not restore the removed field.
