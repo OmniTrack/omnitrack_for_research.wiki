@@ -34,9 +34,9 @@ Once the platform is installed, experimenters can do every task regarding conduc
   1. [[Building an Android App for Study Participants|Build-an-Android-App-for-Study-Participants]]
 
 ##### OmniTrack App Specification
-  - [[Trackers: Customizing Data Format and Input UIs|trackers:-Customizing-Data-Format-and-Input-UIs]]
-    - [[List of Supported Tracker Field Types|List-of-Supported-Tracker-Field-Types]]
-  - [[Value-Connection: Automating Field Inputs|Value-Connection:-Automating-Field-Inputs]]
+  - [[Trackers and Fields|Trackers-and-Fields]]
+    - [[List of Supported Field Types|List-of-Supported-Tracker-Field-Types]]
+  - [[Value Connection: Automating Field Inputs|Value-Connection:-Automating-Field-Inputs]]
 
 ##### System Maintenance
   - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
@@ -45,6 +45,8 @@ Once the platform is installed, experimenters can do every task regarding conduc
   - [[A guide to set up the Azure server|Setting-up-an-Azure-server]]
   - [[Getting a Google Maps API Key|Generating-an-API-key-for-Google-Maps]]
 
+---
+1. [[Sharing the platform with other researchers|Using-research-kit-with-other-researchers]]
 ***
 
 ## Frequently Asked Questions
