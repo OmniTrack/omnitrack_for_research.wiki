@@ -19,6 +19,8 @@ Once the platform is installed, experimenters can do every task regarding conduc
 
 ***
 
+## Table of Contents
+
 ##### Installation guide
   - [[Part 0: Introduction|Installation-Guide-Part-0:-Introduction]]
   - [[Part 1: Platform Installation|Installation-Part-1:---Platform-Installation-and-Configuration]]
