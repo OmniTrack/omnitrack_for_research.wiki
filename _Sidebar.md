@@ -17,7 +17,7 @@
 
 ##### OmniTrack App Specification
   - [[Trackers: Customizing Data Format and Input UIs|trackers:-Customizing-Data-Format-and-Input-UIs]]
-    - [[List of Supported Tracker Field Types|List-of-Supported-Tracker-Field-Types]]
+    - [[List of Supported Field Types|List-of-Supported-Tracker-Field-Types]]
   - [[Value-Connection: Automating Field Inputs|Value-Connection:-Automating-Field-Inputs]]
 
 ##### System Maintenance
