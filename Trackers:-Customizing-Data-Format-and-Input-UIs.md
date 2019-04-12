@@ -57,10 +57,10 @@ The shortcut panel can contain up to 5 trackers at once. Shortcut panel provides
 
  Each tracker area has two clickable regions that behave differently on click:
 
-1. **Tapping on a Name Region**: Screen Open is prioritized.
+1. **Tapping on a Name Region**: _Screen Open_ is prioritized.
     * **If the tracker contains one or more fields** => Screen Open
     * **If the tracker contains no fields** => Instant Logging
 
-1. **Clicking a Round Button**: Instant Logging is prioritized.
+1. **Clicking a Round Button**: _Instant Logging_ is prioritized.
     * **If the tracker contains no _required_ fields** => Instant Logging 
     * **If the tracker contains one or more _required_ fields** => Screen Open
