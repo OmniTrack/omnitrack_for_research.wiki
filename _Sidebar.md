@@ -1,5 +1,5 @@
 
-## Table of Contents
+### Table of Contents
 
 [[Home]]
 
@@ -15,17 +15,20 @@
   1. [[Configuring In-app Consents|Configuring-In-app-Consents]]
   1. [[Building an Android App for Study Participants|Build-an-Android-App-for-Study-Participants]]
 
-##### OmniTrack App Specification
-  - [[Trackers and Fields|Trackers-and-Fields]]
-    - [[List of Supported Field Types|List-of-Supported-Tracker-Field-Types]]
-  - [[Value Connection: Automating Field Inputs|Value-Connection:-Automating-Field-Inputs]]
-
 ##### System Maintenance
   - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
 
 ##### Misc
   - [[A guide to set up the Azure server|Setting-up-an-Azure-server]]
   - [[Getting a Google Maps API Key|Generating-an-API-key-for-Google-Maps]]
+
+---
+
+##### OmniTrack App Specification
+  - [[Trackers and Fields|Trackers-and-Fields]]
+    - [[List of Supported Field Types|List-of-Supported-Tracker-Field-Types]]
+  - [[Value Connection: Automating Field Inputs|Value-Connection:-Automating-Field-Inputs]]
+  - [[Reminders|Reminders]]
 
 ---
 1. [[Sharing the platform with other researchers|Using-research-kit-with-other-researchers]]
