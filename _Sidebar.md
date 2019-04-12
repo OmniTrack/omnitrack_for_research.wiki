@@ -29,6 +29,7 @@
     - [[List of Supported Field Types|List-of-Supported-Tracker-Field-Types]]
   - [[Value Connection: Automating Field Inputs|Value-Connection:-Automating-Field-Inputs]]
   - [[Reminders|Reminders]]
+  - [[Triggers|Triggers]]
   - [[Condition Settings for Triggers and Reminders|Condition-Settings-for-Triggers-and-Reminders]]
 
 ---
