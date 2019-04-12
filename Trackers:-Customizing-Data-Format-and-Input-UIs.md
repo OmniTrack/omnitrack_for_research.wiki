@@ -61,6 +61,6 @@ The shortcut panel can contain up to 5 trackers at once. Shortcut panel provides
     * **If the tracker contains one or more fields** => Screen Open
     * **If the tracker contains no fields** => Instant Logging
 
-1. **Clicking a Round Button: Instant Logging**: Instant Logging is prioritized.
+1. **Clicking a Round Button**: Instant Logging is prioritized.
     * **If the tracker contains no _required_ fields** => Instant Logging 
     * **If the tracker contains one or more _required_ fields** => Screen Open
