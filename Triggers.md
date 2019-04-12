@@ -1,0 +1,1 @@
+OmniTrack takes a *semi-automated tracking* approach by combining manual capture and automated capture using triggers. Once triggers are fired, OmniTrack retrieves tracking values from external services and automatically logs new tracker items.
