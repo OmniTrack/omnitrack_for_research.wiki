@@ -1,4 +1,4 @@
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/amination/anim_app_tracker_value_connection.gif)
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/animation/anim_app_tracker_value_connection.gif)
 
 For each tracker field, you can configure **Value Connection** to let the system insert the field value from other sources.
 Value connection can be configured in the field detail page. Once configured, a visual indicator is displayed under the field.
