@@ -1,0 +1,1 @@
+Triggers and reminders share the same conditioning logic for actuation.
