@@ -19,39 +19,30 @@ Once the platform is installed, experimenters can do every task regarding conduc
 
 ***
 
-## Guides
+##### Installation guide
+  - [[Part 0: Introduction|Installation-Guide-Part-0:-Introduction]]
+  - [[Part 1: Platform Installation|Installation-Part-1:---Platform-Installation-and-Configuration]]
+  - [[Part 2: Configuring Firebase|Installation-Part-2:-Configuring-a-Firebase-Project]]
+  - [[Part 3: Building a master app|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App]]
 
-1. Installation guide
-    - [[Part 0: Introduction|Installation-Guide-Part-0:-Introduction]]
-    - [[Part 1: Platform Installation|Installation-Part-1:---Platform-Installation-and-Configuration]]
-    - [[Part 2: Configuring Firebase|Installation-Part-2:-Configuring-a-Firebase-Project]]
-    - [[Part 3: Building a master version of the OmniTrack mobile app|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App]]
+##### Experiment guide
+  1. [[Starting a New Experiment|Starting-a-New-Experiment]]
+  1. [[Configuring an Experiment|Configuring-an-Experiment]]
+  1. [[Configuring In-app Consents|Configuring-In-app-Consents]]
+  1. [[Building an Android App for Study Participants|Build-an-Android-App-for-Study-Participants]]
 
-1. Conducting an Experiment
-    - [[Starting a New Experiment|Starting-a-New-Experiment]]
-    - [[Configuring an Experiment|Configuring-an-Experiment]]
-    - [[Configuring In-app Consents|Configuring-In-app-Consents]]
-    - [[Building an Android App for Study Participants|Build-an-Android-App-for-Study-Participants]]
+##### OmniTrack App Specification
+  - [[Trackers: Customizing Data Format and Input UIs|trackers:-Customizing-Data-Format-and-Input-UIs]]
+    - [[List of Supported Tracker Field Types|List-of-Supported-Tracker-Field-Types]]
+  - [[Value-Connection: Automating-Field-Inputs|Value-Connection:-Automating-Field-Inputs]]
 
-1. Configuring an Experiment - Advanced
-    - [[Combining OmniTrack items with the External Survey Website|]]
+##### System Maintenance
+  - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
 
-1. Maintenance
-    - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
+##### Misc
+  - [[A guide to set up the Azure server|Setting-up-an-Azure-server]]
+  - [[Getting a Google Maps API Key|Generating-an-API-key-for-Google-Maps]]
 
-1. Misc
-    - [[A guide to set up the Azure server|Setting-up-an-Azure-server]]
-    - [[Getting a Google Maps API Key|Generating-an-API-key-for-Google-Maps]]
-
-
-## Platform Specification
-
-### OmniTrack Client Base
-1. Field types
-2. Reminders
-3. Triggers
-4. Data synchronization
-5. Usage logs
 
 ## Frequently Asked Questions
 
