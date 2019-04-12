@@ -20,7 +20,17 @@ In the OmniTrack app, a user can manage multiple trackers at once, producing mul
 
 There are 9 types of fields in terms of data type and they can be configured to build 13 types of input widgets in terms of UI.
 
-For detailed description of the supported fields, refer to [[List of Supported Tracker Field Types|List-of-Supported-Tracker-Field-Types]].
+For a detailed description of the supported fields, refer to [[List of Supported Tracker Field Types|List-of-Supported-Tracker-Field-Types]].
+
+### Configuring Fields
+In _tracker details_ page, you can access to _field details_ page by either tapping on an input widget preview on each field or clicking a spanner button. 
+
+In _field details_ page, users can configure properties of the fields. The list of properties depends on the type of the field, but there are also common properties:
+
+  1. **Required:** If the field is set 'required', the user cannot insert a new item if this field value is empty. 
+  1. **Value Autocompletion:** Configures the **Value Connection** settings. See [[this guide|Value-Connection:-Automating-Field-Inputs]] for more information.
+  1. **Fallback Value Rule:** Defines a rule on a default value of the field. For example, a fallback rule of time point fields is set to be 'present time' by default. If value autocompletion is set, this rule is activated if the autocompletion fails.
+
 
 ### Policy on the On-the-go Modification of Fields
 During the data collection process, fields in a tracker can be edited, removed, or added at any time, regardless of the existence of dataset. 
