@@ -14,7 +14,7 @@ In the OmniTrack app, a user can manage multiple trackers at once, producing mul
 
 ## Fields
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/amination/anim_app_tracker_field_composition.gif)
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/animation/anim_app_tracker_field_composition.gif)
 
 **Field** is a construct of data schema, which stands for one variable and populates an input widget. A combination of fields forms the schema of the tracker and the structure of the input page.
 
@@ -61,11 +61,11 @@ The shortcut panel can contain up to 5 trackers at once. Shortcut panel provides
 
   1. **Screen Open**: The tracker input screen is opened immediately.
 
-      ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/amination/anim_app_tracker_shortcut_open.gif)
+      ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/animation/anim_app_tracker_shortcut_open.gif)
 
   1. **Instant Logging**: A new item is recorded immediately without opening the input screen. This functionality effectively reduces the capture burden of trackers with simple schema but requiring manual initiation (e.g., recording the time of allergic reactions). 
 
-      ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/amination/anim_app_tracker_shortcut_instant.gif)
+      ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/animation/anim_app_tracker_shortcut_instant.gif)
 
  Each tracker area has two clickable regions that behave differently on click:
 
