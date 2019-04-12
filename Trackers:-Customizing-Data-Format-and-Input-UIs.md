@@ -51,7 +51,7 @@ The shortcut panel can contain up to 5 trackers at once. Shortcut panel provides
 
       ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/amination/anim_app_tracker_shortcut_open.gif)
 
-  1. **Instant Logging**: A new item is recorded immediately without opening the input screen.
+  1. **Instant Logging**: A new item is recorded immediately without opening the input screen. This functionality effectively reduces the capture burden of trackers with simple schema but requiring manual initiation (e.g., recording the time of allergic reactions). 
 
       ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/amination/anim_app_tracker_shortcut_instant.gif)
 
