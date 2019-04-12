@@ -16,7 +16,7 @@
   1. [[Building an Android App for Study Participants|Build-an-Android-App-for-Study-Participants]]
 
 ##### OmniTrack App Specification
-  - [[Trackers: Customizing Data Format and Input UIs|trackers:-Customizing-Data-Format-and-Input-UIs]]
+  - [[Trackers and Fields|Trackers-and-Fields]]
     - [[List of Supported Field Types|List-of-Supported-Tracker-Field-Types]]
   - [[Value Connection: Automating Field Inputs|Value-Connection:-Automating-Field-Inputs]]
 
