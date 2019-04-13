@@ -1,5 +1,3 @@
-# Trackers and Fields: Customizing Data Format and Input UIs
-
 ## Overview
 
 **Tracker** is a unit of data collection in OmniTrack. A spreadsheet table is analogous to a tracker. Imagine you are collecting data points in an **Excel table**. At first, you would make columns each of which stands for a field of your data entry. When inserting a data point, you will append a row in the table. Configuring a tracker is similar to this. The following analogy would be intuitive for you:
