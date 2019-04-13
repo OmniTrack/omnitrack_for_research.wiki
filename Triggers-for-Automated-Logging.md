@@ -5,7 +5,7 @@ Triggers are managed in the **triggers tab** next to the trackers.
 ## When to Use Triggers?
 Triggers are used when you need to automate the entire input session. <!--This means that every field in the tracker should have proper fallback value rules or [[value connection|Value-Connection:-Automating-Field-Inputs]].--> The following are the example scenarios that triggers are useful:
 * Stamping GPS location (by location field) every 5 minutes.
-* Integrating multiple health services into a single tracker and collect daily health measures every night.
+* Integrating multiple health services into a single tracker and collecting daily health measures every night.
  
 
 ## Configuring Triggers
