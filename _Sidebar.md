@@ -3,28 +3,28 @@
 
 [[Home]]
 
-##### Installation guide
+#### Installation guide
   - [[Part 0: Introduction|Installation-Guide-Part-0:-Introduction]]
   - [[Part 1: Platform Installation|Installation-Part-1:---Platform-Installation-and-Configuration]]
   - [[Part 2: Configuring Firebase|Installation-Part-2:-Configuring-a-Firebase-Project]]
   - [[Part 3: Building a master app|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App]]
 
-##### Experiment guide
+#### Experiment guide
   1. [[Starting a New Experiment|Starting-a-New-Experiment]]
   1. [[Configuring an Experiment|Configuring-an-Experiment]]
   1. [[Configuring In-app Consents|Configuring-In-app-Consents]]
   1. [[Building an Android App for Study Participants|Build-an-Android-App-for-Study-Participants]]
 
-##### System Maintenance
+#### System Maintenance
   - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
 
-##### Misc
+#### Misc
   - [[A guide to set up the Azure server|Setting-up-an-Azure-server]]
   - [[Getting a Google Maps API Key|Generating-an-API-key-for-Google-Maps]]
 
 ---
 
-##### OmniTrack App Specification
+#### OmniTrack App Specification
   - [[Trackers and Manual Logging|Trackers-and-Manual-Logging]]
     - [[Supported Field Types|List-of-Supported-Tracker-Field-Types]]
   - [[Value Connection: Automating Field Inputs|Value-Connection:-Automating-Field-Inputs]]
