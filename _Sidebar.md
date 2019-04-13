@@ -26,7 +26,7 @@
 
 ##### OmniTrack App Specification
   - [[Trackers and Manual Logging|Trackers-and-Manual-Logging]]
-    - [[List of Supported Field Types|List-of-Supported-Tracker-Field-Types]]
+    - [[Supported Field Types|List-of-Supported-Tracker-Field-Types]]
   - [[Value Connection: Automating Field Inputs|Value-Connection:-Automating-Field-Inputs]]
   - [[Reminders|Reminders]]
   - [[Triggers for Automated Logging|Triggers-for-Automated-Logging]]
