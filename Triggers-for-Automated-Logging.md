@@ -12,3 +12,6 @@ If turned on, the trigger sends a notification when it is fired and record a new
 
 ### Assigned Trackers
 Manages a list of trackers that are assigned to the trigger. When the trigger is fired, the assigned trackers are recorded simultaneously.
+
+## Mechanism of Logging by Trigger
+Basically, a trigger logs a new item just like the **Instant Logging** in [[Trackers and Manual Logging|Trackers-and-Manual-Logging#shortcut-panel-to-lower-the-capture-burden]] page.
