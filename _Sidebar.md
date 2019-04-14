@@ -12,6 +12,7 @@
 
 > ##### Advanced Topics
 > - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
+> - [[Getting a Google Maps API Key|Generating-an-API-key-for-Google-Maps]]
 
 #### Experiment guide
   1. [[Starting a New Experiment|Starting-a-New-Experiment]]
@@ -22,9 +23,6 @@
 > ##### Advanced Topics
 > - [[Controlling Participant-side Modification (TBA)|Controlling-Participant-side-Modification]]
 > - [[Combining OmniTrack items with the External Survey Website|Combining-OmniTrack-items-with-the-External-Survey-Website]]
-
-#### Misc
-  - [[Getting a Google Maps API Key|Generating-an-API-key-for-Google-Maps]]
 
 ---
 
