@@ -10,6 +10,9 @@
   - [[Part 2: Configuring Firebase|Installation-Part-2:-Configuring-a-Firebase-Project]]
   - [[Part 3: Building a master app|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App]]
 
+> ##### Advanced Topics
+> - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
+
 #### Experiment guide
   1. [[Starting a New Experiment|Starting-a-New-Experiment]]
   1. [[Configuring an Experiment|Configuring-an-Experiment]]
@@ -19,9 +22,6 @@
 > ##### Advanced Topics
 > - [[Controlling Participant-side Modification (TBA)|Controlling-Participant-side-Modification]]
 > - [[Combining OmniTrack items with the External Survey Website|Combining-OmniTrack-items-with-the-External-Survey-Website]]
-
-#### System Maintenance
-  - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
 
 #### Misc
   - [[Getting a Google Maps API Key|Generating-an-API-key-for-Google-Maps]]
