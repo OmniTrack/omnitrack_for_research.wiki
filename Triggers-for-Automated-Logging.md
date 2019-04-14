@@ -23,14 +23,14 @@ Manages a list of trackers that are assigned to the trigger. When the trigger is
 
 **If no trackers are assigned, the trigger switch will not be turned on**.
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/app/trigger_switch_fail.jpg)
+<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/app/trigger_switch_fail.jpg" width=450>
 
 
 ## Mechanism of Logging by Trigger
 
 Triggers are activated only **when the switch is on**.
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/app/trigger_switch.jpg)
+<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/app/trigger_switch.jpg" width=450>
 
 
 
