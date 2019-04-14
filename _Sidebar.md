@@ -17,7 +17,7 @@
   1. [[Building an Android App for Study Participants|Build-an-Android-App-for-Study-Participants]]
 
 #### Experiment guide - Advanced Topic
-  - 
+  - [[Combining OmniTrack items with the External Survey Website|Combining-OmniTrack-items-with-the-External-Survey-Website]]
 
 #### System Maintenance
   - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
