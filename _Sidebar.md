@@ -17,6 +17,7 @@
   1. [[Building an Android App for Study Participants|Build-an-Android-App-for-Study-Participants]]
 
 #### Experiment guide - Advanced Topic
+  - [[Controlling Participant-side Modification (TBA)|Controlling-Participant-side-Modification]]
   - [[Combining OmniTrack items with the External Survey Website|Combining-OmniTrack-items-with-the-External-Survey-Website]]
 
 #### System Maintenance
