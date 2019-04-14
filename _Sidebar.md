@@ -16,9 +16,9 @@
   1. [[Configuring In-app Consents|Configuring-In-app-Consents]]
   1. [[Building an Android App for Study Participants|Build-an-Android-App-for-Study-Participants]]
 
-  ##### Advanced Topics
-  - [[Controlling Participant-side Modification (TBA)|Controlling-Participant-side-Modification]]
-  - [[Combining OmniTrack items with the External Survey Website|Combining-OmniTrack-items-with-the-External-Survey-Website]]
+> ##### Advanced Topics
+> - [[Controlling Participant-side Modification (TBA)|Controlling-Participant-side-Modification]]
+> - [[Combining OmniTrack items with the External Survey Website|Combining-OmniTrack-items-with-the-External-Survey-Website]]
 
 #### System Maintenance
   - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
