@@ -44,6 +44,8 @@ If you want to define the tracking schema and associated triggers or reminders b
 
 Tracking plans can be exported from the master app: After you use the **master app** for designing and testing the tracking experience, you can select specific components and export them as a tracking plan into the experiment.
 
+> For a detailed description on OmniTrack mobile experience, see **OmniTrack App Specification** section in the sidebar.
+
 ### Exporting a Tracking Plan from the Master App
 
 1. In the master app, click the hamburger menu button at the top-left corner of the home screen.
