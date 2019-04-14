@@ -5,8 +5,8 @@
 
 #### Installation guide
   - [[Part 0: Introduction|Installation-Guide-Part-0:-Introduction]]
-    - [[Setting up the Azure VM|Setting-up-an-Azure-server]]
   - [[Part 1: Platform Installation|Installation-Part-1:---Platform-Installation-and-Configuration]]
+    - [[Setting up the Azure VM|Setting-up-an-Azure-server]]
   - [[Part 2: Configuring Firebase|Installation-Part-2:-Configuring-a-Firebase-Project]]
   - [[Part 3: Building a master app|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App]]
 
@@ -15,6 +15,9 @@
   1. [[Configuring an Experiment|Configuring-an-Experiment]]
   1. [[Configuring In-app Consents|Configuring-In-app-Consents]]
   1. [[Building an Android App for Study Participants|Build-an-Android-App-for-Study-Participants]]
+
+#### Experiment guide - Advanced Topic
+  - 
 
 #### System Maintenance
   - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
