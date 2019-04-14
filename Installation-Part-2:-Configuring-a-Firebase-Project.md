@@ -12,6 +12,8 @@ Therefore, to allow your OmniTrack server to communicate with Firebase, you must
 ### Initial Configuration of Firebase Project
 
 1. Create new Firebase project at https://console.firebase.google.com
+  
+    ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_000.png)
 
 1. Go to the **Authentication** menu, and click **Set up sign-in method**.
 
