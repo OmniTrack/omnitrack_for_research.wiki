@@ -12,16 +12,16 @@
 
 > ##### Advanced Topics
 > - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
-> - [[Using research dashboard with other researchers|Using-research-kit-with-other-researchers]]
 > - [[Getting a Google Maps API Key|Generating-an-API-key-for-Google-Maps]]
 
-#### Experiment guide
+#### Researcher guide
   1. [[Starting a New Experiment|Starting-a-New-Experiment]]
   1. [[Configuring an Experiment|Configuring-an-Experiment]]
   1. [[Configuring In-app Consents|Configuring-In-app-Consents]]
   1. [[Building an Android App for Study Participants|Build-an-Android-App-for-Study-Participants]]
 
 > ##### Advanced Topics
+> - [[Researcher Authentication|Researcher-Authentication]]
 > - [[Controlling Participants' Modification (TBA)|Controlling-Participants'-Modification]]
 > - [[Combining OmniTrack items with the External Survey Website|Combining-OmniTrack-items-with-the-External-Survey-Website]]
 
