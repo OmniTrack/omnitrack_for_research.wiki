@@ -1,5 +1,41 @@
-Multiple researchers can use the research platform on the same server, with their own exclusive experiments, or collaborating together.
+A research dashboard can be used by multiple researchers, handling multiple exclusive experiments at once. Also, multiple researchers can collaborate within an experiment.
 
-## (New researcher) register on the research platform
+## Types of researcher account
+### Super-user researchers
+Super-user researchers are those who were given the permissions from the installation process by the server administrator.
 
-## (Super-user researcher) approve them on a server settings page.
+These are what super-users can do:
+
+1. Approve or reject normal researcher accounts.
+1. Build and manage master apps (covered in the next step).
+1. Explorer mobile app error logs.
+
+**Super-user researchers cannot see or access to the experiments that they are not participating in.**
+
+### Normal researchers 
+Normal researchers are those who use the research dashboard for their studies. **Normal researchers must be approved by super-users to use features of research dashboard**.
+
+## Registration as a Normal Researcher
+1. In the **Sign In** page, click **Create a Researcher Account**.
+
+    ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/authentication/create_new_account.jpg)
+
+1. Register a new account.
+
+    ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/authentication/researcher_sign_up.jpg)
+
+1. Until the account is approved by super-users, the message "Your account is not approved by the server admistrators" is shown.
+
+    ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/authentication/unapproved.jpg)
+
+## Super-user: Approving a Newcomer Account
+
+1. In the research dashboard, go to the **Settings** page.
+
+1. In the **Researchers** panel, accounts that waits for the approval have an **approve** button on it.
+
+    ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/authentication/researcher_list.jpg)
+
+1. When clicking the **approve** button, the account status will change:
+
+    ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/authentication/researcher_list_approved.jpg)
