@@ -12,6 +12,7 @@
 
 > ##### Advanced Topics
 > - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
+> - [[Using research dashboard with other researchers|Using-research-kit-with-other-researchers]]
 > - [[Getting a Google Maps API Key|Generating-an-API-key-for-Google-Maps]]
 
 #### Experiment guide
@@ -36,4 +37,3 @@
   - [[Condition Settings for Triggers and Reminders|Condition-Settings-for-Triggers-and-Reminders]]
 
 ---
-1. [[Sharing the platform with other researchers|Using-research-kit-with-other-researchers]]
