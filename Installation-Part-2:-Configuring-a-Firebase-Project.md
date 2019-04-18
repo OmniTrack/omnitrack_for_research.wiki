@@ -48,19 +48,19 @@ On your web browser, connect to
 
 If everything was successful, you will see this screen:
 
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/installation_wizard.jpg"/>
+<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/installation_wizard.png"/>
 
 Follow and complete the steps on the server initialization panel.
 
-1. **Register super-users.**
-  You can register e-mail addresses of whom will be administrators of the research dashboard, before they sign up. The system will automatically give super-user privileges to researcher accounts with the registered e-mails.
+1. **Register admin researchers.**
+  You can register e-mail addresses of whom will be administrators of the research dashboard, before they sign up. The system will automatically give the admin privileges to researcher accounts with the registered e-mails.
 
-    These are what super-users can do:
-    1. Approve or reject non-super-user researcher accounts.
+    These are what admin researchers can do:
+    1. Approve or reject normal researcher accounts.
     1. Build and manage master apps (covered in the next step).
     1. Explorer mobile app error logs.
     
-    **Super-user researchers cannot see or access to the experiments that they are not participating in.**
+    **Admin researchers cannot see or access to the experiments that they are not participating in.**
 
     **Note that you must register your e-mail account to use the research dashboard.**
 
