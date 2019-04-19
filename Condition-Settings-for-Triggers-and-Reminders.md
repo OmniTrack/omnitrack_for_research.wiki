@@ -23,3 +23,5 @@ The condition is actuated at random-sampled moments of the day. This type of con
 **The repeat property is always on for this type.**
 
 ## Data-driven Condition
+
+![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/app/conditions/data-driven-condition.png)
