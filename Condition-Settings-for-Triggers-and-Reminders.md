@@ -16,6 +16,7 @@ The condition is actuated once a day, at the designated time. The minimum time u
 The condition is repeatedly actuated based on the interval length of time. An hour-unit time window can be designated to limit the range of actuation within the day.
 
 ### At random moments (Sampling)
-
+The condition is actuated at random-sampled moments of the day. This type of configuration is especially helpful for implementing the **Experience Sampling** mechanisms.
+**The repeat property is always on for this type.**
 
 ## Data-driven Condition
