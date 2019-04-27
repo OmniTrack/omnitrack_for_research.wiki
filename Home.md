@@ -20,26 +20,34 @@ Once the platform is installed, experimenters can do every task regarding conduc
 ***
 
 
-## Table of Contents
+
+### Table of Contents
 
 #### Installation guide
   - [[Part 0: Introduction|Installation-Guide-Part-0:-Introduction]]
   - [[Part 1: Platform Installation|Installation-Part-1:---Platform-Installation-and-Configuration]]
+    - [[Setting up the Azure VM|Setting-up-an-Azure-server]]
   - [[Part 2: Configuring Firebase|Installation-Part-2:-Configuring-a-Firebase-Project]]
   - [[Part 3: Building a master app|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App]]
 
-#### Experiment guide
+> ##### Advanced Topics
+> - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
+> - [[Getting a Google Maps API Key|Generating-an-API-key-for-Google-Maps]]
+
+#### Study guide
   1. [[Starting a New Experiment|Starting-a-New-Experiment]]
   1. [[Configuring an Experiment|Configuring-an-Experiment]]
   1. [[Configuring In-app Consents|Configuring-In-app-Consents]]
   1. [[Building an Android App for Study Participants|Build-an-Android-App-for-Study-Participants]]
 
-#### System Maintenance
-  - [[Updating your OmniTrack Research Kit|Updating-Your-OmniTrack-Research-Kit]]
+> ##### Advanced Topics
+> - [[Controlling Participants' Modification (TBA)|Controlling-Participants'-Modification]]
+> - [[Combining OmniTrack items with the External Survey Website|Combining-OmniTrack-items-with-the-External-Survey-Website]]
 
-#### Misc
-  - [[A guide to set up the Azure server|Setting-up-an-Azure-server]]
-  - [[Getting a Google Maps API Key|Generating-an-API-key-for-Google-Maps]]
+---
+
+#### Research Dashboard
+  - [[Researcher Authentication|Researcher-Authentication]]
 
 ---
 
@@ -53,8 +61,6 @@ Once the platform is installed, experimenters can do every task regarding conduc
   - [[Condition Settings for Triggers and Reminders|Condition-Settings-for-Triggers-and-Reminders]]
 
 ---
-1. [[Sharing the platform with other researchers|Using-research-kit-with-other-researchers]]
-***
 
 ## Frequently Asked Questions
 
