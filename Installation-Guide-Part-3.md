@@ -1,6 +1,8 @@
+# Building a Master App
+
 This page covers the undimmed parts of the flow.
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_flow_build_master_app.png)
+![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/omnitrack_research_flow_build_master_app.png)
 
 
 
@@ -19,17 +21,17 @@ With the master app, you can do the following things:
 
 After signing in the research dashboard, go to **Settings** on the top navigation bar.
   
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/building-master/building-master-001.png"/><br><br>
+<img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/building-master/building-master-001.png"/><br><br>
 
 ## Step 2 - Initialize the Android build config
 
   On the _Unlocked OmnitTrack Apps_ panel, click **Initialize** to initialize a new build config for Android.
 
-  <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/building-master/building-master-002.png"/><br><br>
+  <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/building-master/building-master-002.png"/><br><br>
 
   Then, a configuration panel will be initialized.
 
-  <!--<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/building-master/building-master-003.png"/><br><br>-->
+  <!--<img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/building-master/building-master-003.png"/><br><br>-->
 
 
 ## Step 3 - Check Package Name
@@ -47,7 +49,7 @@ After signing in the research dashboard, go to **Settings** on the top navigatio
   To deploy the APK file to participants' Android devices, you should _sign_ the APK file with your own keystore. 
 The keystore file usually has (.jks) extension and **you can use a single keystore file in signing multiple apps**.
 
-  <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/keystore_structure.png"/>
+  <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/keystore_structure.png"/>
 
   A keystore file contains one or more _keypairs_, and each keypair is used for signing an Android app. However, you can use a single keypair for signing all of your OmniTrack android apps, including the master app and the experiment apps.
   
@@ -55,11 +57,11 @@ The keystore file usually has (.jks) extension and **you can use a single keysto
 
   1. Click **Create New Keystore** button.
 
-      <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/keytool_01.jpg" width="400px">
+      <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/keytool_01.jpg" width="400px">
 
   1. Fill form cells in the dialog, and click **Generate & Download** to generate the keystore file and download. 
 
-      <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/keytool_02.jpg" width="600px">
+      <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/keytool_02.jpg" width="600px">
 
       You must **memorize the following three variables:**
         1. **Keystore password (or store password)**: A main password for the keystore itself. 
@@ -73,16 +75,16 @@ The keystore file usually has (.jks) extension and **you can use a single keysto
 
   After configuring the keystore information, click **Save Changes & Validate the Keystore**:
 
-  <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/building-master/building-master-004.png"/><br><br>
+  <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/building-master/building-master-004.png"/><br><br>
 
 
   If the information is all set and valid, the button will be replaced with this message:
 
-  <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/building-master/master_keystore_validation_valid.jpg" width="500"/><br>
+  <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/building-master/master_keystore_validation_valid.jpg" width="500"/><br>
 
   If the information is incomplete or invalid, the panel will notify this:
   
-  <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/building-master/master_keystore_validation_invalid.jpg" width="500"/><br>
+  <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/building-master/master_keystore_validation_invalid.jpg" width="500"/><br>
 
   You cannot start a build process until the keystore settings are verified. 
 
@@ -94,25 +96,25 @@ The keystore file usually has (.jks) extension and **you can use a single keysto
 
   1. In _Project Overview_ page, click **Add new Android App**:
 
-      <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_004.png"/><br><br>
+      <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/firebase/firebase_004.png"/><br><br>
 
       In the creation panel, copy and paste the **package name** and **signing certificate** from the dialog in **8-6**.
 
       For app nickname, use a name which clearly explains that the app is the master app.
 
-      <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/building-master/building-master-006.png"/><br><br> 
+      <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/building-master/building-master-006.png"/><br><br> 
 
   1. Click **Register app** to proceed to the next step.
 
   1. On the _Download config file_ step, click **Download google-services.json**.
 
-      <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_006.png"/><br><br>
+      <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/firebase/firebase_006.png"/><br><br>
    
   1. Ignore the description about putting the file in the Android source code directory.
 
   1. Skip the step **Add Firebase SDK** and **Run your app to verify installation**. The OmniTrack backend will handle this under the hood.
 
-      <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/firebase/firebase_007.png"/><br><br>
+      <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/firebase/firebase_007.png"/><br><br>
 
 
 ## Step 7 - Register google-services.json to the Build Config
@@ -128,7 +130,7 @@ One important API key you should add in most cases is the **Google Maps API key*
 
 Register the API keys in the _Third-party service credentials_ pane:
 
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/building-master/building-master-007.png"/><br><br> 
+<img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/building-master/building-master-007.png"/><br><br> 
 
 
 ## Step 7 - Build the Master App
@@ -139,14 +141,14 @@ The build process will take about 5 ~ 10 minutes depending on the performance of
 
 On the panel, you can check whether the build process is ongoing or not:
 
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/building-master/building-master-009.png"/><br><br>
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/building-master/building-master-010.png"/><br><br> 
+<img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/building-master/building-master-009.png"/><br><br>
+<img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/building-master/building-master-010.png"/><br><br> 
 
 ## Step 8 - Download the Master App and Test on Your Device
 
 After the build process finishes, you can see the client information on the _Client Binaries_ list:
 
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/building-master/building-master-008.png"/><br><br> 
+<img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/building-master/building-master-008.png"/><br><br> 
 
 You can directly download the installation file, or copy a shortened URL to share with you or colleagues.
 

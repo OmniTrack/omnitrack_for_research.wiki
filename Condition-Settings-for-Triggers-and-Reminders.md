@@ -2,7 +2,7 @@ Triggers and reminders share the same conditioning logic for actuation. A basic 
 
 ## Time-based Condition
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/app/conditions/time_condition_overview.jpg)
+![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/app/conditions/time_condition_overview.jpg)
 
 The time-based condition has three types that can be selected with the topmost combobox.
 
@@ -17,11 +17,11 @@ The condition is repeatedly actuated based on the interval length of time. An ho
 
 ### At random moments (Sampling)
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/app/conditions/random-sampling-points.png)
+![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/app/conditions/random-sampling-points.png)
 
 The condition is actuated at random-sampled moments of the day. This type of configuration is especially helpful for implementing the **Experience Sampling** mechanisms.
 **The repeat property is always on for this type.**
 
 ## Data-driven Condition
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/app/conditions/data-driven-condition.png)
+![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/app/conditions/data-driven-condition.png)

@@ -18,15 +18,15 @@ Normal researchers are those who use the research dashboard for their studies. *
 ## Registration as a Normal Researcher
 1. In the **Sign In** page, click **Create a Researcher Account**.
 
-    ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/authentication/create_new_account.jpg)
+    ![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/authentication/create_new_account.jpg)
 
 1. Register a new account.
 
-    ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/authentication/researcher_sign_up.jpg)
+    ![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/authentication/researcher_sign_up.jpg)
 
 1. Until the account is approved by admin researcehrs, the message "Your account is not approved by the server admistrators" is shown.
 
-    ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/authentication/unapproved.jpg)
+    ![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/authentication/unapproved.jpg)
 
 ## Admin Researchers: Approving a Newcomer Account
 
@@ -34,8 +34,8 @@ Normal researchers are those who use the research dashboard for their studies. *
 
 1. In the **Researchers** panel, accounts that waits for the approval have an **approve** button on it.
 
-    ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/authentication/researcher_list.jpg)
+    ![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/authentication/researcher_list.jpg)
 
 1. When clicking the **approve** button, the account status will change:
 
-    ![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/authentication/researcher_list_approved.jpg)
+    ![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/authentication/researcher_list_approved.jpg)

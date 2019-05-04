@@ -1,6 +1,8 @@
+# Platform Installation and Configuration
+
 This page covers the undimmed parts of the flow.
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/omnitrack_research_flow_platform.png)
+![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/omnitrack_research_flow_platform.png)
 
 
 ## Grocery
@@ -170,7 +172,7 @@ To build mobile apps with the research dashboard, setup an **Android SDK** on th
   ```
   During the process, the console may ask you to choose one of the Java development kit version from the installed list. Insert the index of **Java 8**.
 
-  <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/choose-jdk-version.png">
+  <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/choose-jdk-version.png">
 
   Finally, run **source** command as the prompt says:
   ```sh
@@ -214,7 +216,7 @@ Here we provide a guide to setup **PM2**.
   ```
 
 #### 4-4. If a daemon successfully started, you should see something like this:
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/screenshot-pm2-ran.png">
+<img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/screenshot-pm2-ran.png">
 
 ---
 

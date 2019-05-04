@@ -2,7 +2,7 @@
 
 When you initialize the Android configuration on _Study Apps_ page, you can see the panels:
 
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/experiment_002_cropped.jpg">
+<img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/experiment_002_cropped.jpg">
 
 ## Step 1 - Configure Basic App Info
 
@@ -24,14 +24,14 @@ For study apps, you can disable partial features of the app to restrict unwanted
 
     These settings hide corresponding tabs in the main screen of the app. This feature is especially useful when your study does NOT involve any external services or triggers.  
 
-    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/client_build_config_lock_trigger_service_tab.jpg" width="400px">
+    <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/client_build_config_lock_trigger_service_tab.jpg" width="400px">
 
 
 - **Show tutorials**
 
     When this flag is on, the app shows tutorial popups describing the functionality of the app. This feature is mostly targeted on the scenario where participants are allowed to use OmniTrack's flexible features as they want.
     
-    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/client_build_config_show_tutorial.jpg" width="350px">
+    <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/client_build_config_show_tutorial.jpg" width="350px">
 
 ## Step 3 - Register a signing keystore file
   You can use the same alias as the one you've used for building a master app. 
@@ -43,7 +43,7 @@ For study apps, you can disable partial features of the app to restrict unwanted
 
 After the build process finishes, you can see the client information on the _Client Binaries_ list:
 
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/experiment_apps.png"/><br><br> 
+<img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/experiment_apps.png"/><br><br> 
 
   - **App Version:** The version of the app. If you use the official Github repository, this version would be exactly the same as the one defined in version.properties of the app source code (https://github.com/muclipse/omnitrack_android/blob/master/version.properties).
 

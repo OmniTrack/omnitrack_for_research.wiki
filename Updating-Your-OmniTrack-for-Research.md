@@ -1,6 +1,6 @@
 When you sign in the research dashboard, you will sometimes see a notification like this:
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/new_version_notification.png)
+![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/new_version_notification.png)
 
 This indicates that we released the newer version of research dashboard. 
 

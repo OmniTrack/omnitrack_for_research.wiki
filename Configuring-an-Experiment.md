@@ -51,17 +51,17 @@ Tracking plans can be exported from the master app: After you use the **master a
 1. In the master app, click the hamburger menu button at the top-left corner of the home screen.
 1. Click **Export a Tracking Plan**.
 
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/tracking_plan/export_tracking_plan_button.jpg" width=80%><br>
+<img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/tracking_plan/export_tracking_plan_button.jpg" width=80%><br>
 
 3. Select trackers, triggers, and reminders to export. You can select multiple components at once. Click **Export** and choose **Instant Share to Research Kit**.
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/tracking_plan/export_tracking_plan.jpg)
+![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/tracking_plan/export_tracking_plan.jpg)
 
 4. In the experiment dashboard, go to the **Tracking Plans** page and click **Add New Tracking Plan**.
 
 5. In the dialog, choose **From Instant Share** and **insert the 4 digits** displayed on your master app screen. 
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/tracking_plan/export_tracking_plan_add.jpg)
+![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/tracking_plan/export_tracking_plan_add.jpg)
 
 6. Click **Load** and **Add Tracking Plan** to complete the creation process.
 
@@ -77,11 +77,11 @@ Participants can be partitioned into groups in the experiment. Each group may ho
 
 In **Groups** page, you can manage the group list of the experiment. By default, a default group is already defined when creating an experiment:
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/groups/experiment_group_list.png)
+![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/groups/experiment_group_list.png)
 
 By clicking **Add New Group** button, you can add a new group with name and a tracking plan:
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/groups/experiment_group_new.png)
+![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/groups/experiment_group_new.png)
 
 Group names and assigned tracking plans can be changed anytime. **Note that the change of assigned tracking plan is applied to future participants.**
 
@@ -102,10 +102,10 @@ For example, if you experiment has two groups (A, B) defined, you can configure 
 
 To create a new invitation, click **Add new invitation** in the **Invitations** page.
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/invitation/experiment_invitation_new_dialog.png)
+![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/invitation/experiment_invitation_new_dialog.png)
 
 The **Invitation Code** is what participants should insert when they first sign in the client app. You can designate a specific code or generate a random string by leaving the form blank.
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/experiment/invitation/experiment_invitation_list.png)
+![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/invitation/experiment_invitation_list.png)
 
 In the invitation list, you can copy the code and share it with associated participants.

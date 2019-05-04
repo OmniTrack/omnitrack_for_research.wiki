@@ -19,18 +19,18 @@ If turned on, the trigger sends a notification when it is fired and record a new
 ### Assigned Trackers
 Manages a list of trackers that are assigned to the trigger. When the trigger is fired, the assigned trackers are recorded simultaneously.
 
-  <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/app/trigger_config.jpg" width=450>
+  <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/app/trigger_config.jpg" width=450>
 
 **If no trackers are assigned, the trigger switch will not be turned on**.
 
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/app/trigger_switch_fail.jpg" width=450>
+<img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/app/trigger_switch_fail.jpg" width=450>
 
 
 ## Mechanism of Logging by Trigger
 
 Triggers are activated only **when the switch is on**.
 
-<img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/app/trigger_switch.jpg" width=450>
+<img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/app/trigger_switch.jpg" width=450>
 
 
 

@@ -2,7 +2,7 @@ Those who are already using external tracking devices, such as _Fitbit_, _Misfit
 
 In the **Services** tab of the home screen, users can choose and activate the external services that they are currently using.
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/animation/anim_app_service_activation.gif)
+![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/animation/anim_app_service_activation.gif)
 
 ***
 

@@ -21,10 +21,10 @@ To make use of the **Location fields** in the OmniTrack for Android, you must re
 
 1. Click **Maps SDK for Android** in the gallery.
   
-    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/google-maps/google-maps-001.png"/>
+    <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/google-maps/google-maps-001.png"/>
 
 1. Click **Enable**.
 
 1. On the Maps API dashboard, go to **Credentials** tab, and **copy your API key**.
 
-    <img src="https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/google-maps/google-maps-002.png"/>
+    <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/google-maps/google-maps-002.png"/>

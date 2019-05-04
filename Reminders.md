@@ -1,6 +1,6 @@
 **Reminders** are used to inform users to input a new tracking entry, delivered as a system notification. Reminder is a useful technique when the tracker need to be manually recorded punctually, periodically, or around specific moments.
 
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/animation/anim_app_reminder_setting.gif)
+![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/animation/anim_app_reminder_setting.gif)
 
 ## Configuring a Reminder
 
@@ -18,7 +18,7 @@ By default, a reminder notification says 'Please log the [tracker name] entry.' 
 By default, reminder notifications remain on the notification drawer until a new item is logged for the tracker. To make notifications from the reminder expire after some time, configure this property.
 
 ## Behaviors of Reminder Notifications
-![](https://github.com/OmniTrack/omnitrack_research_kit/blob/master/resources/app/reminder_notification.jpg)
+![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/app/reminder_notification.jpg)
 
 ### Basic Behaviors
 * Only one latest notification remains for each tracker.
