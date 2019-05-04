@@ -4,7 +4,7 @@
 
 ## Overview
 
-OmniTrack for Research is a research platform that enables researchers to conduct _in-situ_ data collection studies without programming. 
+OmniTrack For Research is a research platform that enables researchers to conduct _in-situ_ data collection studies without programming. 
 
 The following diagram shows simplified flows starting from the installation of the platform to the deployment of a study app to study participants:
 
