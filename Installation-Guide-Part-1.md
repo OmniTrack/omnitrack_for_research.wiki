@@ -290,4 +290,4 @@ Reload apache2 to apply changes:
 
 
 ---
-### Next: [[Part 2: Configuring Firebase|Installation-Part-2:-Configuring-a-Firebase-Project]]
+### Next: [[Part 2: Configuring Firebase|Installation-Guide-Part-2]]
