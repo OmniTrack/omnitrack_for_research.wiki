@@ -77,4 +77,4 @@ After completing the installation wizard, sign up the research dashboard with th
 
 ---
 
-### Next: [[Part 3: Building a master app|Installation-Part-3:---Building-a-Master-Version-of-the-OmniTrack-App]]
+### Next: [[Part 3: Building a master app|Installation-Guide-Part-3]]
