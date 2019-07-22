@@ -1,2 +1,2 @@
 ---
-Questions, collaboration: omnitrackapp@gmail.com
+Questions, collaboration: omnitrack4research@gmail.com
