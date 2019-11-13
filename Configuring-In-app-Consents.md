@@ -1,6 +1,6 @@
 **Informed consent** is a process for getting permission before conducting a human-subject intervention study. Through informed consent, researchers ensure that participants voluntarily participate in the study, by describing what information will be collected and how it will be reported. If you are going to use OmniTrack for **research purposes** and are employed by an **academic institution**, your study probably must be approved by the Institutional Review Board (IRB).
 
-To ease the process of obtaining informed consent from participants, OmniTrack For Research supports **in-app consenting**. 
+To ease the process of obtaining informed consent from participants, O4R supports **in-app consenting**. 
 
 ### **If you plan to use paper-based consents in person, you may skip this page.**
 
