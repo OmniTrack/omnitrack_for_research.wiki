@@ -2,7 +2,11 @@
 
 To ease the process of obtaining informed consent from participants, OmniTrack For Research supports **in-app consenting**. 
 
-In the **Informed Consent** page of an experiment dashboard, You can configure a consent document and preliminary questionnaire. By default, neither are defined and nothing is asked at the initial signup process.
+### **If you plan to use paper-based consents in person, you may skip this page.**
+
+
+
+In the **Informed Consent** page of an experiment dashboard, You can configure a consent document and preliminary questionnaire. By default, neither is defined and nothing is asked at the initial signup process.
 
 ![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/consent/experiment_consent_page.png)
 
