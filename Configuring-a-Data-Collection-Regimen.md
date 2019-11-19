@@ -65,6 +65,8 @@ Tracking plans can be exported from the master app: After you use the **master a
 
 6. Click **Load** and **Add Tracking Plan** to complete the creation process.
 
+> You can enable participants a certain level of customization for their tracker settings. Refer to the [[Controlling Participant-side Customization|Controlling-Participant-side-Customization]] page.
+
 ***
 
 # Configuring Participant Groups
