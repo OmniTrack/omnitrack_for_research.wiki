@@ -16,7 +16,7 @@
 
 #### Study guide
   1. [[Starting a New Experiment|Starting-a-New-Experiment]]
-  1. [[Configuring an Experiment|Configuring-an-Experiment]]
+  1. [[Configuring a Data Collection Regimen|Configuring-a-Data-Collection-Regimen]]
   1. [[Configuring In-app Consents|Configuring-In-app-Consents]]
   1. [[Building an Android App for Study Participants|Build-an-Android-App-for-Study-Participants]]
 
