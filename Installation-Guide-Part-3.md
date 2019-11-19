@@ -153,6 +153,19 @@ After the build process finishes, you can see the client information on the _Cli
 You can directly download the installation file, or copy a shortened URL to share with you or colleagues.
 
 #### Do NOT share a master app with study participants. When you conduct an experiment, you will build the experiment-specific version of the OmniTrack app and deploy it to your study participants.
+
+
+## Step 9 - Registering a Master App Account 
+
+To use the master app, install the app on your Android device and run the app.
+
+<img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/building-master/master_app_signin.jpg"/><br><br> 
+
+* **(a):** This is the first screen you will see. Tap "Create New Account" to create a new account. 
+* **(b):** You can register the account using an arbitrary username, but **use the e-mail address that you use for the research dashboard.**
+* **(c):** After you successfully create an account, you can use all the features of the OmniTrack app.
+
+
 ---
 
 # Next Step
