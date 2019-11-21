@@ -7,7 +7,7 @@ For participant account for using the study app, the app asks participants the f
 1. **Email**: The e-mail address is only used for sending a password reset link upon the participant's request. Participants may create a secondary e-mail for registering an account.
 
 
-## Creation of Participant Accounts
+## Creation of participant accounts
 
 OmniTrack for Research provides two ways to create a user account:
 1. A researcher may create accounts on behalf of the participants in the experiment dashboard.
