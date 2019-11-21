@@ -1,3 +1,49 @@
 In some cases, you may want to allow the study participants to modify their trackers or create new trackers as they want. By default, participants cannot modify their tracker setup.
 
-To modify the customization settings, you should use the **Plan Builder** in the experiment dashboard.
+To modify the customization permission settings, you should use the **Plan Builder** in the experiment dashboard.
+
+1. In the experiment dashboard, go to the **Tracking Plans** page.
+
+1. In the tracking plans list, open a *plan builder* by clicking the **pencil icon** on the plan you want to edit.
+    <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/tracking_plan/open_plan_builder.jpg">
+
+1. In the plan builder, you can configure the permissions of customization for each entity level: app-level, tracker-level, trigger/reminder-level, and field-level.
+
+***
+
+## App-level Customization Permissions
+
+The app-level permissions cover the settings that are applied to the application level. Each tracking plan can have its own settings.
+
+To configure the app-level permissions, click the **Configure..** button on the leftmost panel.
+  <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/tracking_plan/app_level_permission_button.jpg">
+
+
+You will see the panel showing the list of the permissions.
+
+  <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/tracking_plan/app_level_permissions.jpg">
+
+
+
+### Add new trackers
+Allows participants to create new trackers as they want. The users possess full authority on the trackers that they created, although those trackers will also be shown in the tracking data list.
+
+### Access the triggers tab
+Displays the *Triggers* tab on the main page of the application. If participants don't have to manage their own triggers, this permission need not be allowed.
+
+### Access the services tab
+Displays the *Services* tab on the main page of the application. If participants don't have to manage external services, this permission need not be allowed.
+
+### Use the shortcut panel
+A shortcut panel for bookmarked trackers is displayed on the notification drawer. If not allowed, participants cannot use the shortcut panel. Even if it is allowed, participants are able to disable the shortcut from the app settings or the entire notification for OmniTrack in the system settings.
+
+### Use screen widgets
+Allows participants to place a shortcut panel as a screen widget on the Android home screen.
+
+***
+
+## Tracker-level Customization Permissions
+
+Each tracker in a plan holds its own permission settings. The tracker-level permissions can be configured by clicking the **Configure..** button on the tracker detail panel:
+
+  <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/tracking_plan/tracker_level_permission_button.jpg">
