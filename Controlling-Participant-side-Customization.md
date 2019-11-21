@@ -72,3 +72,14 @@ Allows participants to open the visualization page for the tracker.
 
 ### Manual input without receiving a reminder
 If allowed, participants can tap on the tracker in the list, and record an item whenever they want. If this permission is disallowed, participants cannot manually access the tracker input screen.
+
+***
+
+## Trigger- and Reminder-level Permissions
+
+Each trigger or reminder in a plan holds its own permission settings.
+
+<img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/tracking_plan/trigger_level_permissions.jpg">
+
+### Visible to participants
+Allows this trigger/reminder to be shown on the list. Even if the trigger or reminder is shown to the participant, the participant cannot turn off the switch of it.
