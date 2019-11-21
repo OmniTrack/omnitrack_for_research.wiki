@@ -10,5 +10,12 @@ For participant account for using the study app, the app asks participants the f
 ## Creation of participant accounts
 
 OmniTrack for Research provides two ways to create a user account:
-1. A researcher may create accounts on behalf of the participants in the experiment dashboard.
 1. Any potential participants may register an account from the study app.
+1. A researcher may create accounts on behalf of the participants in the experiment dashboard.
+
+
+### 1. Participant-side Account Creation
+Under construction.
+
+### 2. Researcher-side Account Creation
+Under construction.
