@@ -47,3 +47,28 @@ Allows participants to place a shortcut panel as a screen widget on the Android 
 Each tracker in a plan holds its own permission settings. The tracker-level permissions can be configured by clicking the **Configure..** button on the tracker detail panel:
 
   <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/tracking_plan/tracker_level_permission_button.jpg">
+
+
+You will see the panel showing the list of the permissions.
+
+  <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/experiment/tracking_plan/tracker_level_permissions.jpg">
+
+
+### Visible to participants
+Allows this tracker to be shown on the list. Useful when you want to hide the tracker from participants. Even if the tracker is hidden, participants can log the items when they receive a reminder on it. Also, the tracker item is logged if it is attached to a trigger. 
+
+> If **Visible to participants** is disallowed, all other permissions are automatically disallowed because participants cannot access the tracker manually.
+
+### Access the item list
+Allows participants to access the item list of the tracker. Disallow this permission if you want to prevent participants from browsing the items they recorded.
+
+### Modify the items
+Allows participants to modify the items they recorded. If allowed, participants may remove items or edit the item content after logging. 
+
+> If **Access the item list** is disallowed, **Modify the items** is automatically disallowed because participants cannot access any items.
+
+### Access the visualization page
+Allows participants to open the visualization page for the tracker.
+
+### Manual input without receiving a reminder
+If allowed, participants can tap on the tracker in the list, and record an item whenever they want. If this permission is disallowed, participants cannot manually access the tracker input screen.
