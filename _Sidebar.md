@@ -19,6 +19,7 @@
   1. [[Configuring a Data Collection Regimen|Configuring-a-Data-Collection-Regimen]]
   1. [[Configuring In-app Consents|Configuring-In-app-Consents]]
   1. [[Building an Android App for Study Participants|Build-an-Android-App-for-Study-Participants]]
+  1. [[Managing Participant Accounts|Managing-Participant-Accounts]]
 
 > ##### Advanced Topics
 > - [[Controlling Participant-side Customization|Controlling Participant-side Customization]]
