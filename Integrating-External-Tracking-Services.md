@@ -13,7 +13,7 @@ In the current version of OmniTrack, external services are used in two parts:
 1. **To feed measured values to tracker fields**
 
      Measures provided by external services can be attached to **tracker fields** to autocomplete their values. For example, Fitbit step count can feed number fields, and Fitbit sleep duration can feed time range fields. 
-    > See [[Value Connection|Value-Connection:-Automating-Field-Inputs]] for detailed information. 
+    > See [[Value Connection|Automating-Field-Inputs-through-Value-Connection]] for detailed information. 
 
 1. **As a parameter of data-driven condition logic**
     
