@@ -17,19 +17,6 @@ Therefore, to allow your OmniTrack server to communicate with Firebase, you must
   
     ![](https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/firebase/firebase_000.png)
 
-1. Go to the **Authentication** menu, and click **Set up sign-in method**.
-
-    <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/firebase/firebase_001.png"/><br><br>
-
-1. Currently, OmniTrack Android app supports Google sign-in only. **Choose Google** as a sign-in provider.
-
-    <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/firebase/firebase_002.png"/><br><br>
-
-
-1. (1) Enable the provider, (2) select your email, (3) and save.
-
-    <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/firebase/firebase_003.png"/><br><br>
-
 1. Now click the cog button beside the Project Overview, and go to **Project settings**.
 
     <img src="https://github.com/OmniTrack/omnitrack_for_research/blob/master/resources/firebase/firebase_008.png"/><br><br>
