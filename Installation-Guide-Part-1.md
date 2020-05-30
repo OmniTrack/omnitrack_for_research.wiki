@@ -107,6 +107,7 @@ Then the terminal will prompt you for the password for the server. Type in the p
 
   Also, register MongoDB to restart on reboot:
   ```sh
+  > sudo systemctl enable mongod.service
   > sudo systemctl start mongod
   ```
 
