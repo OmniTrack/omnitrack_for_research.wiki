@@ -19,7 +19,7 @@ Once the platform is installed, experimenters can do every task regarding conduc
 
 ***
 
-**OmniTrack for Android works on smartphones that runs Google Play. This may affect your study plan especially if you are planning to run a study in some regions such as China.**
+**OmniTrack for Android works on smartphones that run Google Play. This may affect your study plan especially if you are planning to run a study in some regions such as China.**
 
 
 
